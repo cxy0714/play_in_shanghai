@@ -11,7 +11,7 @@
   <header class="hero">
     <p class="eyebrow">更新日志 · 上海 &amp; 全国</p>
     <h1>本周上新</h1>
-    <p class="updated">近 7 天新增 203 个活动（上海 74 · 外地 129）· 下面时间线展示 403 张卡片 · 页面更新于 2026-11-26 15:22</p>
+    <p class="updated">近 7 天新增 226 个活动（上海 97 · 外地 129）· 下面时间线展示 415 张卡片 · 页面更新于 2026-11-30 14:55</p>
     <nav class="site-nav" aria-label="站点导航">
       <a href="index.html">🎫 活动清单</a>
       <a href="map.html">🗺 建筑地图</a>
@@ -19,12 +19,741 @@
     </nav>
   </header>
   <div class="chips" id="new-city-chips">
-    <span class="chip-label">城市</span>['<button class="chip active" data-city="all">全部城市<span class="n">403</span></button>', '<button class="chip" data-city="上海">上海<span class="n">351</span></button>', '<button class="chip" data-city="广州">广州<span class="n">15</span></button>', '<button class="chip" data-city="北京">北京<span class="n">5</span></button>', '<button class="chip" data-city="杭州">杭州<span class="n">4</span></button>', '<button class="chip" data-city="深圳">深圳<span class="n">3</span></button>', '<button class="chip" data-city="长春">长春<span class="n">3</span></button>', '<button class="chip" data-city="大连">大连<span class="n">2</span></button>', '<button class="chip" data-city="天津">天津<span class="n">2</span></button>', '<button class="chip" data-city="成都">成都<span class="n">2</span></button>', '<button class="chip" data-city="武汉">武汉<span class="n">2</span></button>', '<button class="chip" data-city="沈阳">沈阳<span class="n">2</span></button>', '<button class="chip" data-city="石家庄">石家庄<span class="n">2</span></button>', '<button class="chip" data-city="青岛">青岛<span class="n">2</span></button>', '<button class="chip" data-city="南宁">南宁<span class="n">1</span></button>', '<button class="chip" data-city="太原">太原<span class="n">1</span></button>', '<button class="chip" data-city="扬州">扬州<span class="n">1</span></button>', '<button class="chip" data-city="泉州">泉州<span class="n">1</span></button>', '<button class="chip" data-city="济南">济南<span class="n">1</span></button>', '<button class="chip" data-city="苏州">苏州<span class="n">1</span></button>', '<button class="chip" data-city="西安">西安<span class="n">1</span></button>', '<button class="chip" data-city="长沙">长沙<span class="n">1</span></button>']
+    <span class="chip-label">城市</span>['<button class="chip active" data-city="all">全部城市<span class="n">415</span></button>', '<button class="chip" data-city="上海">上海<span class="n">365</span></button>', '<button class="chip" data-city="广州">广州<span class="n">15</span></button>', '<button class="chip" data-city="北京">北京<span class="n">4</span></button>', '<button class="chip" data-city="杭州">杭州<span class="n">3</span></button>', '<button class="chip" data-city="深圳">深圳<span class="n">3</span></button>', '<button class="chip" data-city="长春">长春<span class="n">3</span></button>', '<button class="chip" data-city="大连">大连<span class="n">2</span></button>', '<button class="chip" data-city="天津">天津<span class="n">2</span></button>', '<button class="chip" data-city="成都">成都<span class="n">2</span></button>', '<button class="chip" data-city="武汉">武汉<span class="n">2</span></button>', '<button class="chip" data-city="沈阳">沈阳<span class="n">2</span></button>', '<button class="chip" data-city="石家庄">石家庄<span class="n">2</span></button>', '<button class="chip" data-city="青岛">青岛<span class="n">2</span></button>', '<button class="chip" data-city="南宁">南宁<span class="n">1</span></button>', '<button class="chip" data-city="太原">太原<span class="n">1</span></button>', '<button class="chip" data-city="扬州">扬州<span class="n">1</span></button>', '<button class="chip" data-city="泉州">泉州<span class="n">1</span></button>', '<button class="chip" data-city="济南">济南<span class="n">1</span></button>', '<button class="chip" data-city="苏州">苏州<span class="n">1</span></button>', '<button class="chip" data-city="西安">西安<span class="n">1</span></button>', '<button class="chip" data-city="长沙">长沙<span class="n">1</span></button>']
   </div>
   <div class="chips" id="new-cat-chips">
-    <span class="chip-label">类型</span>['<button class="chip active" data-cat="all">全部类型<span class="n">403</span></button>', '<button class="chip" data-cat="历史文物">历史文物<span class="n">10</span></button>', '<button class="chip" data-cat="现代艺术">现代艺术<span class="n">18</span></button>', '<button class="chip" data-cat="艺术家特展">艺术家特展<span class="n">10</span></button>', '<button class="chip" data-cat="数字沉浸">数字沉浸<span class="n">23</span></button>', '<button class="chip" data-cat="摄影影像">摄影影像<span class="n">10</span></button>', '<button class="chip" data-cat="设计工艺">设计工艺<span class="n">3</span></button>', '<button class="chip" data-cat="亲子动漫">亲子动漫<span class="n">3</span></button>', '<button class="chip" data-cat="建筑城市">建筑城市<span class="n">2</span></button>', '<button class="chip" data-cat="自然科技">自然科技<span class="n">2</span></button>', '<button class="chip" data-cat="其他展览">其他展览<span class="n">57</span></button>', '<button class="chip" data-cat="话剧">话剧<span class="n">111</span></button>', '<button class="chip" data-cat="音乐剧">音乐剧<span class="n">30</span></button>', '<button class="chip" data-cat="音乐会">音乐会<span class="n">50</span></button>', '<button class="chip" data-cat="舞蹈">舞蹈<span class="n">16</span></button>', '<button class="chip" data-cat="戏曲">戏曲<span class="n">18</span></button>', '<button class="chip" data-cat="脱口秀">脱口秀<span class="n">40</span></button>']
+    <span class="chip-label">类型</span>['<button class="chip active" data-cat="all">全部类型<span class="n">415</span></button>', '<button class="chip" data-cat="历史文物">历史文物<span class="n">10</span></button>', '<button class="chip" data-cat="现代艺术">现代艺术<span class="n">18</span></button>', '<button class="chip" data-cat="艺术家特展">艺术家特展<span class="n">10</span></button>', '<button class="chip" data-cat="数字沉浸">数字沉浸<span class="n">25</span></button>', '<button class="chip" data-cat="摄影影像">摄影影像<span class="n">10</span></button>', '<button class="chip" data-cat="设计工艺">设计工艺<span class="n">3</span></button>', '<button class="chip" data-cat="亲子动漫">亲子动漫<span class="n">4</span></button>', '<button class="chip" data-cat="建筑城市">建筑城市<span class="n">2</span></button>', '<button class="chip" data-cat="自然科技">自然科技<span class="n">2</span></button>', '<button class="chip" data-cat="其他展览">其他展览<span class="n">62</span></button>', '<button class="chip" data-cat="话剧">话剧<span class="n">115</span></button>', '<button class="chip" data-cat="音乐剧">音乐剧<span class="n">29</span></button>', '<button class="chip" data-cat="音乐会">音乐会<span class="n">52</span></button>', '<button class="chip" data-cat="舞蹈">舞蹈<span class="n">12</span></button>', '<button class="chip" data-cat="戏曲">戏曲<span class="n">16</span></button>', '<button class="chip" data-cat="脱口秀">脱口秀<span class="n">41</span></button>', '<button class="chip" data-cat="其他">其他<span class="n">4</span></button>']
   </div>
   <div class="timeline">
+    <section class="run" data-at="2026-11-30T14:55:04+08:00">
+      <header class="run-head">
+        <h2>2026年11月30日 14:55</h2>
+        <span class="run-stat">新增 122 个（外地 60 个）</span>
+      </header>
+      <p class="run-note">本轮新增 122 个，这里只展示最早开始的 40 个；完整清单可以在活动清单里切到「全国」按城市查看。</p>
+      <div class="run-cards">
+        
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="数字沉浸" data-group="展览" data-search="paradox museum悖论博物馆 paradox museum悖论博物馆 上海  猫眼评分 9.7 数字沉浸 展览 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">数字沉浸</span></span>
+        </div>
+        <h2>Paradox Museum悖论博物馆</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.09.11 - 12.31</span>
+          
+        </div>
+        <p class="meta">Paradox Museum悖论博物馆</p>
+        <p class="summary">猫眼评分 9.7</p>
+        <div class="card-bottom">
+          <span><span class="price">￥68起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/506649" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他展览" data-group="展览" data-search="[油罐艺术中心] 阿娜利亚·萨班：艺术机器 上海油罐艺术中心 上海  猫眼评分 0.0 其他展览 展览 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">其他展览</span></span>
+        </div>
+        <h2>[油罐艺术中心] 阿娜利亚·萨班：艺术机器</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.11.07 - 2027.02.28</span>
+          
+        </div>
+        <p class="meta">上海油罐艺术中心</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥30</span></span>
+          <a class="button" href="https://www.gewara.com/detail/516979" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他展览" data-group="展览" data-search="上海《魔法少女小圆》15周年纪念特展 e展空间 上海  猫眼评分 9.7 其他展览 展览 10:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">其他展览</span></span>
+        </div>
+        <h2>上海《魔法少女小圆》15周年纪念特展</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.11.30 - 2027.01.03</span>
+          <span class="when-time">10:0</span>
+        </div>
+        <p class="meta">e展空间</p>
+        <p class="summary">猫眼评分 9.7</p>
+        <div class="card-bottom">
+          <span><span class="price">￥98起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/508724" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他展览" data-group="展览" data-search="上海《魔法少女小圆》15周年纪念特展 e展空间 南京西路2号-68号上海新世界城11楼 上海 黄浦 0人参加 1人感兴趣 其他展览 展览 10:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">其他展览</span></span>
+        </div>
+        <h2>上海《魔法少女小圆》15周年纪念特展</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.11.30 - 2027.01.03</span>
+          <span class="when-time">10:0</span>
+        </div>
+        <p class="meta">e展空间 南京西路2号-68号上海新世界城11楼 · 黄浦</p>
+        <p class="summary">0人参加 1人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">98.0元</span></span>
+          <a class="button" href="https://www.douban.com/event/38074858/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="数字沉浸" data-group="展览" data-search="荒诞幽默沉浸剧《绝逗野马镇》【喝酒吃肉、斗舞决斗，解锁你的荒诞西部人生】【打工赚钱】【喝酒吃肉】【喜剧氛围】 暴风岛沉浸式体验馆-百联世纪店 世纪大道百联世纪购物中心三楼 上海 浦东 1人参加 2人感兴趣 数字沉浸 展览 13:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">数字沉浸</span></span>
+        </div>
+        <h2>荒诞幽默沉浸剧《绝逗野马镇》【喝酒吃肉、斗舞决斗，解锁你的荒诞西部人生】【打工赚钱】【喝酒吃肉】【喜剧氛围】</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.11.30 - 2027.01.11</span>
+          <span class="when-time">13:0</span>
+        </div>
+        <p class="meta">暴风岛沉浸式体验馆-百联世纪店 世纪大道百联世纪购物中心三楼 · 浦东</p>
+        <p class="summary">1人参加 2人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">498.00元</span></span>
+          <a class="button" href="https://www.douban.com/event/37317463/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他展览" data-group="展览" data-search="第54届不熟艺术书展上海站 上海世博展览馆 上海  猫眼评分 0.0 其他展览 展览 09:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">其他展览</span></span>
+        </div>
+        <h2>第54届不熟艺术书展上海站</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.12.04</span>
+          <span class="when-time">09:0</span>
+        </div>
+        <p class="meta">上海世博展览馆</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥19.9</span></span>
+          <a class="button" href="https://www.gewara.com/detail/495813" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他展览" data-group="展览" data-search="第54届不熟艺术书展上海站 上海世博展览馆 国展路1099号 上海 浦东 1人参加 0人感兴趣 其他展览 展览 09:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">其他展览</span></span>
+        </div>
+        <h2>第54届不熟艺术书展上海站</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.12.04</span>
+          <span class="when-time">09:0</span>
+        </div>
+        <p class="meta">上海世博展览馆 国展路1099号 · 浦东</p>
+        <p class="summary">1人参加 0人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">29.00元</span></span>
+          <a class="button" href="https://www.douban.com/event/37904063/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="亲子动漫" data-group="展览" data-search="cacg动漫游戏展 上海环球港b2-同人创作市集·二次元动漫展 上海  猫眼评分 0.0 亲子动漫 展览 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge exhibit">亲子动漫</span></span>
+        </div>
+        <h2>CACG动漫游戏展</h2>
+        <div class="when exhibit">
+          <span class="when-icon">📅</span>
+          <span class="when-date">2026.12.05 - 12.06</span>
+          
+        </div>
+        <p class="meta">上海环球港B2-同人创作市集·二次元动漫展</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥36起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/515670" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="南京东路爆款悬疑话剧｜沉浸式互动剧本杀《孤岛逃生》｜全员追凶｜轮回式结构｜观众决定剧情走向｜8种结局｜i人友好 咯吱沉浸剧场 上海  猫眼评分 9.9 话剧 话剧 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>南京东路爆款悬疑话剧｜沉浸式互动剧本杀《孤岛逃生》｜全员追凶｜轮回式结构｜观众决定剧情走向｜8种结局｜i人友好</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30 - 12.25</span>
+          
+        </div>
+        <p class="meta">咯吱沉浸剧场</p>
+        <p class="summary">猫眼评分 9.9</p>
+        <div class="card-bottom">
+          <span><span class="price">￥30起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/517371" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="南京路爆款｜首创科幻沉浸式悬疑话剧《人工智能杀人案》｜平行时空｜轮回式结构｜孤岛逃生｜人类结局由你定义 咯吱沉浸剧场 上海  猫眼评分 9.8 话剧 话剧 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>南京路爆款｜首创科幻沉浸式悬疑话剧《人工智能杀人案》｜平行时空｜轮回式结构｜孤岛逃生｜人类结局由你定义</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30 - 12.25</span>
+          
+        </div>
+        <p class="meta">咯吱沉浸剧场</p>
+        <p class="summary">猫眼评分 9.8</p>
+        <div class="card-bottom">
+          <span><span class="price">￥30起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/517389" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="爆款巡演|烧脑推理沉浸式《罪恶滔天》戏剧节金奖|深度互动|高能反转|上台审讯|i人友好|团建聚会 喜剧玩家 上海  猫眼评分 9.9 话剧 话剧 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>爆款巡演|烧脑推理沉浸式《罪恶滔天》戏剧节金奖|深度互动|高能反转|上台审讯|i人友好|团建聚会</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30 - 12.25</span>
+          
+        </div>
+        <p class="meta">喜剧玩家</p>
+        <p class="summary">猫眼评分 9.9</p>
+        <div class="card-bottom">
+          <span><span class="price">￥30起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/490431" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="环人广必看沉浸式戏剧 ｜沪版《沪闹厨房 》｜爆款热销｜喜人同款 半笑酒馆 上海 黄浦 猫眼评分 9.9 话剧 话剧 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>环人广必看沉浸式戏剧 ｜沪版《沪闹厨房 》｜爆款热销｜喜人同款</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30 - 12.15</span>
+          
+        </div>
+        <p class="meta">半笑酒馆 · 黄浦</p>
+        <p class="summary">猫眼评分 9.9</p>
+        <div class="card-bottom">
+          <span><span class="price">￥188起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/510408" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="开心麻花惊怂悬疑喜剧《出马》 虹桥艺术中心 上海  猫眼评分 9.7 话剧 话剧 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>开心麻花惊怂悬疑喜剧《出马》</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.02 - 12.27</span>
+          
+        </div>
+        <p class="meta">虹桥艺术中心</p>
+        <p class="summary">猫眼评分 9.7</p>
+        <div class="card-bottom">
+          <span><span class="price">￥180起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/519023" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="浸入式音乐秀《双城之战》immersive arcane 浸入式音乐秀《双城之战》immersive arcane 上海  猫眼评分 9.7 话剧 话剧 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>浸入式音乐秀《双城之战》Immersive Arcane</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.02 - 2027.01.03</span>
+          
+        </div>
+        <p class="meta">浸入式音乐秀《双城之战》Immersive Arcane</p>
+        <p class="summary">猫眼评分 9.7</p>
+        <div class="card-bottom">
+          <span><span class="price">￥380起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/455744" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="柏林剧团 奥利弗·里斯作品 《萨拉》sarah 2026秋是国际戏剧季autumn is young剧场 控江路1155号 上海 杨浦 1人参加 0人感兴趣 话剧 话剧 19:30">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>柏林剧团 奥利弗·里斯作品 《萨拉》Sarah 2026秋是国际戏剧季Autumn IS</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.04 - 12.06</span>
+          <span class="when-time">19:30</span>
+        </div>
+        <p class="meta">YOUNG剧场 控江路1155号 · 杨浦</p>
+        <p class="summary">1人参加 0人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">180.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/37991502/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="【39.9元秒杀】开心麻花爆笑舞台剧《飞谎腾达》 开心麻花剧场-上海南翔印象城mega店 上海  猫眼评分 0.0 话剧 话剧 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge drama">话剧</span></span>
+        </div>
+        <h2>【39.9元秒杀】开心麻花爆笑舞台剧《飞谎腾达》</h2>
+        <div class="when drama">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05 - 12.13</span>
+          
+        </div>
+        <p class="meta">开心麻花剧场-上海南翔印象城MEGA店</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥39.9起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/515560" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐剧" data-group="音乐剧" data-search="德语原版音乐剧《路德维希二世：国王归来》 上海文化广场 复兴中路597号 上海 黄浦 7人参加 1人感兴趣 音乐剧 音乐剧 19:30">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge musical">音乐剧</span></span>
+        </div>
+        <h2>德语原版音乐剧《路德维希二世：国王归来》</h2>
+        <div class="when musical">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.02 - 12.09</span>
+          <span class="when-time">19:30</span>
+        </div>
+        <p class="meta">上海文化广场 复兴中路597号 · 黄浦</p>
+        <p class="summary">7人参加 1人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">280.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/37902200/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="忧郁的排遣——安德烈亚斯·施泰尔羽管键琴独奏会丨上海交响乐团音乐季 上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 上海 徐汇 1人参加 0人感兴趣 音乐会 音乐会 19:15">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>忧郁的排遣——安德烈亚斯·施泰尔羽管键琴独奏会丨上海交响乐团音乐季</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30</span>
+          <span class="when-time">19:15</span>
+        </div>
+        <p class="meta">上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) · 徐汇</p>
+        <p class="summary">1人参加 0人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">80.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/37903368/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="皮奥特·安德谢夫斯基钢琴独奏会丨上海交响乐团音乐季 上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 上海 徐汇 3人参加 0人感兴趣 音乐会 音乐会 19:30">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>皮奥特·安德谢夫斯基钢琴独奏会丨上海交响乐团音乐季</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.02</span>
+          <span class="when-time">19:30</span>
+        </div>
+        <p class="meta">上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) · 徐汇</p>
+        <p class="summary">3人参加 0人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">100.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/38018572/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="2026东方市民音乐会：神奇的管风琴之旅——马丁·施梅丁管风琴音乐会 上海东方艺术中心 上海  猫眼评分 0.0 音乐会 音乐会 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>2026东方市民音乐会：神奇的管风琴之旅——马丁·施梅丁管风琴音乐会</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05</span>
+          
+        </div>
+        <p class="meta">上海东方艺术中心</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥50起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/481020" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="ace combat 三十周年纪念交响音乐会 北外滩友邦大剧院 东大名路889号 上海 虹口 1人参加 0人感兴趣 音乐会 音乐会 19:30">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>ACE COMBAT 三十周年纪念交响音乐会</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05 - 12.06</span>
+          <span class="when-time">19:30</span>
+        </div>
+        <p class="meta">北外滩友邦大剧院 东大名路889号 · 虹口</p>
+        <p class="summary">1人参加 0人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">180.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/38107414/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="奇妙嘿夜“爱乐之城”“自由探戈”世界影视作品曲目lalaland钢琴&amp;小提琴&amp;大提琴演奏 【奇妙嘿夜】-精品烛光音乐会 上海  猫眼评分 9.8 音乐会 音乐会 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>奇妙嘿夜“爱乐之城”“自由探戈”世界影视作品曲目LALALAND钢琴&amp;小提琴&amp;大提琴演奏</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05 - 2027.01.01</span>
+          
+        </div>
+        <p class="meta">【奇妙嘿夜】-精品烛光音乐会</p>
+        <p class="summary">猫眼评分 9.8</p>
+        <div class="card-bottom">
+          <span><span class="price">￥98起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/521569" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="奇妙嘿夜烛光音乐会“海上钢琴师”&amp;“汉斯季默”曲目钢琴&amp;小提琴&amp;大提琴三重奏百年历史建筑主题 【奇妙嘿夜】-精品烛光音乐会 上海  猫眼评分 9.8 音乐会 音乐会 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>奇妙嘿夜烛光音乐会“海上钢琴师”&amp;“汉斯季默”曲目钢琴&amp;小提琴&amp;大提琴三重奏百年历史建筑主题</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05 - 2027.01.01</span>
+          
+        </div>
+        <p class="meta">【奇妙嘿夜】-精品烛光音乐会</p>
+        <p class="summary">猫眼评分 9.8</p>
+        <div class="card-bottom">
+          <span><span class="price">￥98起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/521582" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="无声之声——张楚晗音画钢琴独奏音乐会 上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 上海 徐汇 1人参加 0人感兴趣 音乐会 音乐会 19:15">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>无声之声——张楚晗音画钢琴独奏音乐会</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05</span>
+          <span class="when-time">19:15</span>
+        </div>
+        <p class="meta">上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) · 徐汇</p>
+        <p class="summary">1人参加 0人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">80.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/38137205/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="未来大师：巴赫×苏轼 跨时空的邂逅——匡俊宏吉他独奏音乐会 上海东方艺术中心 丁香路425号(近世纪大道) 上海 浦东 0人参加 1人感兴趣 音乐会 音乐会 19:45">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>未来大师：巴赫×苏轼 跨时空的邂逅——匡俊宏吉他独奏音乐会</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05</span>
+          <span class="when-time">19:45</span>
+        </div>
+        <p class="meta">上海东方艺术中心 丁香路425号(近世纪大道) · 浦东</p>
+        <p class="summary">0人参加 1人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">80.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/37645274/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="海之花王添翼邓丽君金曲演唱会 宛平剧院 中山南二路859号 上海 徐汇 0人参加 1人感兴趣 音乐会 音乐会 19:30">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>海之花王添翼邓丽君金曲演唱会</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05</span>
+          <span class="when-time">19:30</span>
+        </div>
+        <p class="meta">宛平剧院 中山南二路859号 · 徐汇</p>
+        <p class="summary">0人参加 1人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">120.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/37881894/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="tsh48剧场公演 nsecosmos·演出售票 东长治路866号4层 上海 虹口 0人参加 1人感兴趣 音乐会 音乐会 13:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge concert">音乐会</span></span>
+        </div>
+        <h2>TSH48剧场公演</h2>
+        <div class="when concert">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.06</span>
+          <span class="when-time">13:0</span>
+        </div>
+        <p class="meta">NSECOSMOS·演出售票 东长治路866号4层 · 虹口</p>
+        <p class="summary">0人参加 1人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">128.0元</span></span>
+          <a class="button" href="https://www.douban.com/event/38102303/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="舞蹈" data-group="舞蹈" data-search="【全男班街舞舞剧】沉浸式驻场show musical《洗车行》 沉浸式全男班流行舞秀&lt;洗车行&gt;叶音导演 星空间 上海  猫眼评分 9.5 舞蹈 舞蹈 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge dance">舞蹈</span></span>
+        </div>
+        <h2>【全男班街舞舞剧】沉浸式驻场SHOW MUSICAL《洗车行》</h2>
+        <div class="when dance">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05 - 2027.01.02</span>
+          
+        </div>
+        <p class="meta">沉浸式全男班流行舞秀&lt;洗车行&gt;叶音导演 星空间</p>
+        <p class="summary">猫眼评分 9.5</p>
+        <div class="card-bottom">
+          <span><span class="price">￥299起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/443853" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="新编历史古装剧《许穆夫人》 天蟾逸夫舞台 上海  猫眼评分 0.0 戏曲 戏曲 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge opera">戏曲</span></span>
+        </div>
+        <h2>新编历史古装剧《许穆夫人》</h2>
+        <div class="when opera">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30</span>
+          
+        </div>
+        <p class="meta">天蟾逸夫舞台</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="status">已售罄</span><span class="price">￥80</span></span>
+          <a class="button" href="https://www.gewara.com/detail/519112" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="黄梅戏《名伶余三胜》 宛平剧院 上海  猫眼评分 0.0 戏曲 戏曲 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge opera">戏曲</span></span>
+        </div>
+        <h2>黄梅戏《名伶余三胜》</h2>
+        <div class="when opera">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.03 - 12.04</span>
+          
+        </div>
+        <p class="meta">宛平剧院</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥180起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/520130" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="昆剧《牡丹亭》 兰心大戏院 上海  猫眼评分 0.0 戏曲 戏曲 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge opera">戏曲</span></span>
+        </div>
+        <h2>昆剧《牡丹亭》</h2>
+        <div class="when opera">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05</span>
+          
+        </div>
+        <p class="meta">兰心大戏院</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥80起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/503208" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="海派新喜剧《欢乐三抢一》 上海保利云间剧院 上海  猫眼评分 0.0 戏曲 戏曲 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge opera">戏曲</span></span>
+        </div>
+        <h2>海派新喜剧《欢乐三抢一》</h2>
+        <div class="when opera">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05</span>
+          
+        </div>
+        <p class="meta">上海保利云间剧院</p>
+        <p class="summary">猫眼评分 0.0</p>
+        <div class="card-bottom">
+          <span><span class="price">￥80起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/507812" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="南京东路店人民广场脱口秀周一至周日｜综艺卡司｜吐槽爆笑大会｜开心互动｜[大笑喜剧] 即兴之夜精品秀 大笑脱口秀俱乐部-人民广场店 南京东路792号第一百货商场c馆二楼 上海 黄浦 1人参加 0人感兴趣 脱口秀 脱口秀 14:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge talk">脱口秀</span></span>
+        </div>
+        <h2>南京东路店人民广场脱口秀周一至周日｜综艺卡司｜吐槽爆笑大会｜开心互动｜[大笑喜剧] 即兴之夜精品秀</h2>
+        <div class="when talk">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30 - 12.31</span>
+          <span class="when-time">14:0</span>
+        </div>
+        <p class="meta">大笑脱口秀俱乐部-人民广场店 南京东路792号第一百货商场c馆二楼 · 黄浦</p>
+        <p class="summary">1人参加 0人感兴趣</p>
+        <div class="card-bottom">
+          <span><span class="price">5.0元起</span></span>
+          <a class="button" href="https://www.douban.com/event/38069986/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="魔都人民广场脱口秀｜喜剧部落精品场｜外滩网红周一到周日每天4场｜场场爆满｜轻松解压（人民广场店） 咯吱喜剧商店 上海  猫眼评分 9.9 脱口秀 脱口秀 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge talk">脱口秀</span></span>
+        </div>
+        <h2>魔都人民广场脱口秀｜喜剧部落精品场｜外滩网红周一到周日每天4场｜场场爆满｜轻松解压（人民广场店）</h2>
+        <div class="when talk">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.11.30</span>
+          
+        </div>
+        <p class="meta">咯吱喜剧商店</p>
+        <p class="summary">猫眼评分 9.9</p>
+        <div class="card-bottom">
+          <span><span class="price">￥69起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/508860" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="魔术脱口秀丨超沉浸微剧场「奇遇剧场」沉浸式解压爆笑近景魔术主题秀《旮旯秀》 魔术旮旯俱乐部 上海 浦东 猫眼评分 9.8 脱口秀 脱口秀 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge talk">脱口秀</span></span>
+        </div>
+        <h2>魔术脱口秀丨超沉浸微剧场「奇遇剧场」沉浸式解压爆笑近景魔术主题秀《旮旯秀》</h2>
+        <div class="when talk">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.04 - 12.31</span>
+          
+        </div>
+        <p class="meta">魔术旮旯俱乐部 · 浦东</p>
+        <p class="summary">猫眼评分 9.8</p>
+        <div class="card-bottom">
+          <span><span class="price">￥30起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/511734" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="『爆笑互动』【静安大悦城】上海话脱口秀丨上海人专属 · 笑侃80 · 90【银河喜剧】 银河喜剧脱口秀-静安大悦城店 上海 静安 猫眼评分 9.8 脱口秀 脱口秀 ">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge talk">脱口秀</span></span>
+        </div>
+        <h2>『爆笑互动』【静安大悦城】上海话脱口秀丨上海人专属 · 笑侃80 · 90【银河喜剧】</h2>
+        <div class="when talk">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.12.05 - 2027.01.03</span>
+          
+        </div>
+        <p class="meta">银河喜剧脱口秀-静安大悦城店 · 静安</p>
+        <p class="summary">猫眼评分 9.8</p>
+        <div class="card-bottom">
+          <span><span class="price">￥99起</span></span>
+          <a class="button" href="https://www.gewara.com/detail/360881" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他" data-group="其他" data-search="一起练功：工作坊 上海外滩美术馆 上海 黄浦 第一场：没有锐角的身体相遇 第二场：拿什么软化你我间的空气 现在身体太容易出各种小毛病啦，为了维护健康去运动，要花很多钱不说，还要面对很多评判的眼光，能不能自己diy养生呢？出门交朋友，好多都靠动嘴皮子，有没有不用先听怎么说、而先看怎么做的方法呢？“一起练功”的工作坊，就是为了回应这两个困扰我们已久的问题，它受到太极拳的启发，分成三部分： 首先是松身。我们将分享三个简单的动作，让你既可以随时随地松弛僵硬疲劳的四肢，又能练习自下而上地使用身体，把不同的身体部位连起来； 然后是站桩。学习大树扎根大地的同时，培育临危不乱的气场，稳定心神； 最后是推手。这是最多人喜欢的环节，当然要放到最后啦！在练习了“贯通”和“定神”的技术后，我们将通过推手来练习“韧性”：两两自由组合，脚不动、手搭手，在与他人的碰触中练习相互倾听和回应，输赢不是目的，但过程中不可避免会激发出每个人的应激反应（如愤怒、恐惧、逃避等），当它们出现时不是去压抑而是尝试转化。 这样练习久了，心态也会不自觉变化，从而影响与他人甚至与世界发生关系的方式。听起来很神奇对不对？那就赶快来试试吧！ 其他 其他 02:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge other">其他</span></span>
+        </div>
+        <h2>一起练功：工作坊</h2>
+        <div class="when other">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.06.01 - 06.19</span>
+          <span class="when-time">02:0</span>
+        </div>
+        <p class="meta">上海外滩美术馆 · 黄浦</p>
+        <p class="summary">第一场：没有锐角的身体相遇 第二场：拿什么软化你我间的空气 现在身体太容易出各种小毛病啦，为了维护健康去运动，要花很多钱不说，还要面对很多评判的眼光，能不能自己DIY养生呢？出门交朋友，好多都靠动嘴皮子，有没有不用先听怎么说、而先看怎么做的方法呢？“一起练功”的工作坊，就是为了回应这两个困扰我们已久的问题，它受到太极拳的启发，分成三部分： 首先是松身。我们将分享三个简单的动作，让你既可以随时随地松弛僵硬疲劳的四肢，又能练习自下而上地使用身体，把不同的身体部位连起来； 然后是站桩。学习大树扎根大地的同时，培育临危不乱的气场，稳定心神； 最后是推手。这是最多人喜欢的环节，当然要放到最后啦！在练习了“贯通”和“定神”的技术后，我们将通过推手来练习“韧性”：两两自由组合，脚不动、手搭手，在与他人的碰触中练习相互倾听和回应，输赢不是目的，但过程中不可避免会激发出每个人的应激反应（如愤怒、恐惧、逃避等），当它们出现时不是去压抑而是尝试转化。 这样练习久了，心态也会不自觉变化，从而影响与他人甚至与世界发生关系的方式。听起来很神奇对不对？那就赶快来试试吧！</p>
+        <div class="card-bottom">
+          <span><span class="price">以官方预约页面为准</span></span>
+          <a class="button" href="https://www.rockbundartmuseum.org/calendar/energy-waving-collective-what-can-ease-the-air-between-you-and-me" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他" data-group="其他" data-search="经验/建筑 上海外滩美术馆 上海 黄浦 本次工作坊通过对特定建筑空间的回望，重新辨认一种被空间塑造的身体经验。 我们通常将住宅理解为一种满足生活需求的物理空间：它提供庇护、划分功能、组织日常。但与此同时，建筑也在长期的使用过程中，以一种缓慢而隐秘的方式参与塑造我们的身体经验。门窗决定观看的方式，墙壁规定声音的传播，楼梯训练身体的移动方式；我们在反复经过、触摸和使用这些空间的过程中，也逐渐形成了对于世界的感知方式。 本次工作坊邀请参与者，通过写作、讨论与空间观察，重新回望那些沉积于建筑表面之下的个人经验。我们尝试将建筑理解为一个身体、记忆与时间共同生成的场域，并以空间记忆作为入口，探索个体经验如何与更大的社会历史背景发生关联。 其他 其他 06:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge other">其他</span></span>
+        </div>
+        <h2>经验/建筑</h2>
+        <div class="when other">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.08.22 - 09.19</span>
+          <span class="when-time">06:0</span>
+        </div>
+        <p class="meta">上海外滩美术馆 · 黄浦</p>
+        <p class="summary">本次工作坊通过对特定建筑空间的回望，重新辨认一种被空间塑造的身体经验。 我们通常将住宅理解为一种满足生活需求的物理空间：它提供庇护、划分功能、组织日常。但与此同时，建筑也在长期的使用过程中，以一种缓慢而隐秘的方式参与塑造我们的身体经验。门窗决定观看的方式，墙壁规定声音的传播，楼梯训练身体的移动方式；我们在反复经过、触摸和使用这些空间的过程中，也逐渐形成了对于世界的感知方式。 本次工作坊邀请参与者，通过写作、讨论与空间观察，重新回望那些沉积于建筑表面之下的个人经验。我们尝试将建筑理解为一个身体、记忆与时间共同生成的场域，并以空间记忆作为入口，探索个体经验如何与更大的社会历史背景发生关联。</p>
+        <div class="card-bottom">
+          <span><span class="price">以官方预约页面为准</span></span>
+          <a class="button" href="https://www.rockbundartmuseum.org/calendar/experience-architecture" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他" data-group="其他" data-search="王蕊讲座：中国现代性两个历史时刻中的静息之思 上海外滩美术馆 上海 黄浦 2026年晚夏课堂邀请《parapraxis》策划并带领一场集体实验。在这一实验中，参与者将进入一个以20世纪30年代加泰罗尼亚精神分析学家弗朗塞斯克·托斯凯耶斯提出的“机构心理治疗”理念为基础的临时集体，共同工作、学习，并参与集体的日常运作。今年的晚夏课堂汇聚了来自世界各地的艺术家、学者、诗人、策展人、社区工作者和学生。参与者将共同探索不同的路径，把托斯凯耶斯在法国南部圣阿尔邦医院的实践，与包括中国在内的其他精神分析历史和传统联系起来。 值此之际，我们很高兴宣布，学者王蕊将带来一场公开讲座。她将借助西格蒙德·弗洛伊德提出的“静息”（quiescence）概念，探讨中国在“进入”现代性过程中，不同历史变迁所诱发的一种介于生与死之间、充满不确定性的心理状态。她勾勒出了一条跨越南宋禅僧法常（牧溪）水墨画、鲁迅短篇小说《孤独者》（1925）以及贾樟柯电影《三峡好人》（2006）的精神分析脉络，据此提出了“静息”不仅提供了一种用以表达中国现代性进程中难以言表的体验框架，同时也引发了一种聆听社会历史的新视角。 本次讲座结束后，王蕊将与公共项目主管张耀南和馆长及首席策展人朱筱蕤展开对谈。本次活动将以英语进行，并提供中文同声传译。 其他 其他 10:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge other">其他</span></span>
+        </div>
+        <h2>王蕊讲座：中国现代性两个历史时刻中的静息之思</h2>
+        <div class="when other">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.08.27</span>
+          <span class="when-time">10:0</span>
+        </div>
+        <p class="meta">上海外滩美术馆 · 黄浦</p>
+        <p class="summary">2026年晚夏课堂邀请《Parapraxis》策划并带领一场集体实验。在这一实验中，参与者将进入一个以20世纪30年代加泰罗尼亚精神分析学家弗朗塞斯克·托斯凯耶斯提出的“机构心理治疗”理念为基础的临时集体，共同工作、学习，并参与集体的日常运作。今年的晚夏课堂汇聚了来自世界各地的艺术家、学者、诗人、策展人、社区工作者和学生。参与者将共同探索不同的路径，把托斯凯耶斯在法国南部圣阿尔邦医院的实践，与包括中国在内的其他精神分析历史和传统联系起来。 值此之际，我们很高兴宣布，学者王蕊将带来一场公开讲座。她将借助西格蒙德·弗洛伊德提出的“静息”（quiescence）概念，探讨中国在“进入”现代性过程中，不同历史变迁所诱发的一种介于生与死之间、充满不确定性的心理状态。她勾勒出了一条跨越南宋禅僧法常（牧溪）水墨画、鲁迅短篇小说《孤独者》（1925）以及贾樟柯电影《三峡好人》（2006）的精神分析脉络，据此提出了“静息”不仅提供了一种用以表达中国现代性进程中难以言表的体验框架，同时也引发了一种聆听社会历史的新视角。 本次讲座结束后，王蕊将与公共项目主管张耀南和馆长及首席策展人朱筱蕤展开对谈。本次活动将以英语进行，并提供中文同声传译。</p>
+        <div class="card-bottom">
+          <span><span class="price">以官方预约页面为准</span></span>
+          <a class="button" href="https://www.rockbundartmuseum.org/calendar/Amy-r-wong-lecture-reflections-on-quiescence-in-two-episodes-of-chinese-modernity" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="其他" data-group="其他" data-search="&quot;幽斯帕利斯&quot; 小小研究员计划 上海外滩美术馆 上海 黄浦 6月1日，展览“幽斯帕利斯”以扮演社会学校的身份诞生。它提问既有的教育与学习形式，思索美术馆的空间如何成为学校之外的课室和操场，也追问我们是否能够自己书写关于“如何长大”的规则。 经过三次由美术馆研究员带领的工作坊与研讨会，小小研究员们逐步了解展览、艺术家、作品及其背后的社会议题。通过阅读、观察、讨论与研究，他们将发展自己的问题与研究方向，同时学习如何寻找和使用资料、建立观点与论证，并进行批判性思考。 这里没有标准答案。重要的不是得出一个“正确”的结论，而是跟随自己的好奇心提出新的问题，并与他人一起寻找继续追问的方式。 其他 其他 04:0">
+        <div class="card-top">
+          <span class="badge-row"><span class="badge other">其他</span></span>
+        </div>
+        <h2>&quot;幽斯帕利斯&quot; 小小研究员计划</h2>
+        <div class="when other">
+          <span class="when-icon">🕒</span>
+          <span class="when-date">2026.09.13 - 09.27</span>
+          <span class="when-time">04:0</span>
+        </div>
+        <p class="meta">上海外滩美术馆 · 黄浦</p>
+        <p class="summary">6月1日，展览“幽斯帕利斯”以扮演社会学校的身份诞生。它提问既有的教育与学习形式，思索美术馆的空间如何成为学校之外的课室和操场，也追问我们是否能够自己书写关于“如何长大”的规则。 经过三次由美术馆研究员带领的工作坊与研讨会，小小研究员们逐步了解展览、艺术家、作品及其背后的社会议题。通过阅读、观察、讨论与研究，他们将发展自己的问题与研究方向，同时学习如何寻找和使用资料、建立观点与论证，并进行批判性思考。 这里没有标准答案。重要的不是得出一个“正确”的结论，而是跟随自己的好奇心提出新的问题，并与他人一起寻找继续追问的方式。</p>
+        <div class="card-bottom">
+          <span><span class="price">以官方预约页面为准</span></span>
+          <a class="button" href="https://www.rockbundartmuseum.org/calendar/young-researchers-for-the-youth-palace-enhibition" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+        </div>
+      </article>
+      </div>
+    </section>
     <section class="run" data-at="2026-11-26T15:22:47+08:00">
       <header class="run-head">
         <h2>2026年11月26日 15:22</h2>
@@ -1032,13 +1761,17 @@
         </div>
       </article>
       </div>
-    </section>
+    </section><p class="timeline-empty" id="timeline-empty" hidden>没有符合筛选条件的活动。</p></div>
+  
+  <details class="older">
+    <summary>更早的更新（28 次）</summary>
+    
     <section class="run" data-at="2026-11-23T14:20:46+08:00">
       <header class="run-head">
         <h2>2026年11月23日 14:20</h2>
-        <span class="run-stat">新增 97 个（外地 59 个）</span>
+        <span class="run-stat">新增 40 个（外地 2 个）</span>
       </header>
-      <p class="run-note">本轮新增 97 个，这里只展示最早开始的 40 个；完整清单可以在活动清单里切到「全国」按城市查看。</p>
+      <p class="run-note">本轮新增 40 个，这里只展示最早开始的 12 个；完整清单可以在活动清单里切到「全国」按城市查看。</p>
       <div class="run-cards">
         
       <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="数字沉浸" data-group="展览" data-search="消失的法老2：建造者之谜（上海·兴业太古汇） 博新全宇宙the vers沉浸式探索中心 上海  猫眼评分 9.0 数字沉浸 展览 ">
@@ -1203,42 +1936,6 @@
         </div>
       </article>
 
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="【年度爆笑重生｜笑回学生时代】开心麻花沉浸式复古爆笑互动喜剧《夏洛特烦恼》之逆转未来 开心麻花u空间 上海  猫眼评分 9.7 话剧 话剧 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge drama">话剧</span></span>
-        </div>
-        <h2>【年度爆笑重生｜笑回学生时代】开心麻花沉浸式复古爆笑互动喜剧《夏洛特烦恼》之逆转未来</h2>
-        <div class="when drama">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.28 - 12.13</span>
-          
-        </div>
-        <p class="meta">开心麻花U空间</p>
-        <p class="summary">猫眼评分 9.7</p>
-        <div class="card-bottom">
-          <span><span class="price">￥99起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/452966" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="话剧" data-group="话剧" data-search="国风悬疑舞台剧《清明上河图密码之作绝》 上海话剧艺术中心 上海  猫眼评分 0.0 话剧 话剧 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge drama">话剧</span></span>
-        </div>
-        <h2>国风悬疑舞台剧《清明上河图密码之作绝》</h2>
-        <div class="when drama">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2027.01.29 - 02.14</span>
-          
-        </div>
-        <p class="meta">上海话剧艺术中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥180起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/519809" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
       <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐剧" data-group="音乐剧" data-search="[必看爆款]近千场 沉浸式悬疑惊悚音乐剧《嗜血博士》 星空间1023号·涵金小剧场 上海  猫眼评分 9.3 音乐剧 音乐剧 ">
         <div class="card-top">
           <span class="badge-row"><span class="badge musical">音乐剧</span></span>
@@ -1254,276 +1951,6 @@
         <div class="card-bottom">
           <span><span class="price">￥199起</span></span>
           <a class="button" href="https://www.gewara.com/detail/381122" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐剧" data-group="音乐剧" data-search="〈环人广必吃榜〉双女主原创音乐剧《连璧》 星空间407号·她剧场 上海  猫眼评分 9.4 音乐剧 音乐剧 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge musical">音乐剧</span></span>
-        </div>
-        <h2>〈环人广必吃榜〉双女主原创音乐剧《连璧》</h2>
-        <div class="when musical">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.28 - 2027.01.03</span>
-          
-        </div>
-        <p class="meta">星空间407号·她剧场</p>
-        <p class="summary">猫眼评分 9.4</p>
-        <div class="card-bottom">
-          <span><span class="price">￥199起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/396827" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐剧" data-group="音乐剧" data-search="音乐剧《本杰明‧巴顿奇事》 上海共舞台 上海  猫眼评分 9.6 音乐剧 音乐剧 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge musical">音乐剧</span></span>
-        </div>
-        <h2>音乐剧《本杰明‧巴顿奇事》</h2>
-        <div class="when musical">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.28 - 12.13</span>
-          
-        </div>
-        <p class="meta">上海共舞台</p>
-        <p class="summary">猫眼评分 9.6</p>
-        <div class="card-bottom">
-          <span><span class="price">￥180起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/437922" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="可可和丹麦豆豆爵士三人行丨上海交响乐团音乐季 上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 上海 徐汇 2人参加 0人感兴趣 音乐会 音乐会 19:15">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>可可和丹麦豆豆爵士三人行丨上海交响乐团音乐季</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.28</span>
-          <span class="when-time">19:15</span>
-        </div>
-        <p class="meta">上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) · 徐汇</p>
-        <p class="summary">2人参加 0人感兴趣</p>
-        <div class="card-bottom">
-          <span><span class="price">180.0元起</span></span>
-          <a class="button" href="https://www.douban.com/event/38064302/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="古典乐巨匠之夜：贝多芬传世经典音乐会《命运交响曲》 上海东方艺术中心 上海  猫眼评分 0.0 音乐会 音乐会 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>古典乐巨匠之夜：贝多芬传世经典音乐会《命运交响曲》</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.13</span>
-          
-        </div>
-        <p class="meta">上海东方艺术中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥108起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/510943" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="《我相信》籁之音极光男声合唱团流行经典歌曲合唱音乐会 上海东方艺术中心 上海  猫眼评分 0.0 音乐会 音乐会 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>《我相信》籁之音极光男声合唱团流行经典歌曲合唱音乐会</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.18</span>
-          
-        </div>
-        <p class="meta">上海东方艺术中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥100起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/515603" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="【7.5折早鸟票】维也纳皇家交响乐团2027新年音乐会--上海站 上海东方艺术中心 上海  猫眼评分 0.0 音乐会 音乐会 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>【7.5折早鸟票】维也纳皇家交响乐团2027新年音乐会--上海站</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.20 - 2027.01.03</span>
-          
-        </div>
-        <p class="meta">上海东方艺术中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥180起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/490529" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="意大利安东尼亚诺小合唱团2027新年音乐会 上音歌剧院 上海  猫眼评分 0.0 音乐会 音乐会 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>意大利安东尼亚诺小合唱团2027新年音乐会</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.31 - 2027.01.03</span>
-          
-        </div>
-        <p class="meta">上音歌剧院</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥180起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/517411" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="闪耀2027——上海音乐厅新年音乐会：维也纳约翰施特劳斯管弦乐团® 凯迪拉克-上海音乐厅 上海  猫眼评分 0.0 音乐会 音乐会 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>闪耀2027——上海音乐厅新年音乐会：维也纳约翰施特劳斯管弦乐团®</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.31</span>
-          
-        </div>
-        <p class="meta">凯迪拉克-上海音乐厅</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥180起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/509310" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="《来自地球的钢琴诗》— 宋思衡多媒体钢琴音乐会 海心剧院 上海  猫眼评分 0.0 音乐会 音乐会 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>《来自地球的钢琴诗》— 宋思衡多媒体钢琴音乐会</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2027.01.03</span>
-          
-        </div>
-        <p class="meta">海心剧院</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥80起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/520258" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="音乐会" data-group="音乐会" data-search="【早鸟7折】《理想人声·阿卡贝拉音乐会》 久事·上海商城剧院 上海  猫眼评分 0.0 音乐会 音乐会 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge concert">音乐会</span></span>
-        </div>
-        <h2>【早鸟7折】《理想人声·阿卡贝拉音乐会》</h2>
-        <div class="when concert">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2027.01.23 - 01.24</span>
-          
-        </div>
-        <p class="meta">久事·上海商城剧院</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥80起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/509915" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="舞蹈" data-group="舞蹈" data-search="雷动天下现代舞团·舞蹈《永无止尽》 u12剧场 上海 浦东 猫眼评分 0.0 舞蹈 舞蹈 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge dance">舞蹈</span></span>
-        </div>
-        <h2>雷动天下现代舞团·舞蹈《永无止尽》</h2>
-        <div class="when dance">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.05 - 12.06</span>
-          
-        </div>
-        <p class="meta">U12剧场 · 浦东</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥50起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/517369" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="舞蹈" data-group="舞蹈" data-search="国风奇幻舞剧《上元诀》 人民大舞台 上海  猫眼评分 0.0 舞蹈 舞蹈 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge dance">舞蹈</span></span>
-        </div>
-        <h2>国风奇幻舞剧《上元诀》</h2>
-        <div class="when dance">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.11 - 12.13</span>
-          
-        </div>
-        <p class="meta">人民大舞台</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥144起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/520404" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="舞蹈" data-group="舞蹈" data-search="俄罗斯芭蕾国家剧院《天鹅湖》 上海国际舞蹈中心 上海  猫眼评分 0.0 舞蹈 舞蹈 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge dance">舞蹈</span></span>
-        </div>
-        <h2>俄罗斯芭蕾国家剧院《天鹅湖》</h2>
-        <div class="when dance">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.26 - 12.27</span>
-          
-        </div>
-        <p class="meta">上海国际舞蹈中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥80起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/509592" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="舞蹈" data-group="舞蹈" data-search="俄罗斯鞑靼国家模范剧院芭蕾舞剧《舞姬》交响乐团现场伴奏版 上海东方艺术中心 上海  猫眼评分 0.0 舞蹈 舞蹈 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge dance">舞蹈</span></span>
-        </div>
-        <h2>俄罗斯鞑靼国家模范剧院芭蕾舞剧《舞姬》交响乐团现场伴奏版</h2>
-        <div class="when dance">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.27</span>
-          
-        </div>
-        <p class="meta">上海东方艺术中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥180起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/499571" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="舞蹈" data-group="舞蹈" data-search="舞剧《永不消逝的电波》 上海大歌剧院 上海  猫眼评分 0.0 舞蹈 舞蹈 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge dance">舞蹈</span></span>
-        </div>
-        <h2>舞剧《永不消逝的电波》</h2>
-        <div class="when dance">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2027.01.16</span>
-          
-        </div>
-        <p class="meta">上海大歌剧院</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥180起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/520445" target="_blank" rel="noopener noreferrer">查看详情 →</a>
         </div>
       </article>
 
@@ -1545,114 +1972,6 @@
         </div>
       </article>
 
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="安徽省黄梅戏剧院·经典黄梅戏《女驸马》 大零号湾文化艺术中心 上海  猫眼评分 0.0 戏曲 戏曲 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge opera">戏曲</span></span>
-        </div>
-        <h2>安徽省黄梅戏剧院·经典黄梅戏《女驸马》</h2>
-        <div class="when opera">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.28</span>
-          
-        </div>
-        <p class="meta">大零号湾文化艺术中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥80起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/504571" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="任思媛2026京剧巡演上海站 京剧《包龙图》 天蟾逸夫舞台 上海  猫眼评分 0.0 戏曲 戏曲 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge opera">戏曲</span></span>
-        </div>
-        <h2>任思媛2026京剧巡演上海站 京剧《包龙图》</h2>
-        <div class="when opera">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.29</span>
-          
-        </div>
-        <p class="meta">天蟾逸夫舞台</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥80起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/505945" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="沉浸式越剧《牡丹亭》｜海上梨园驻场版 豫园·海上梨园 上海 黄浦 猫眼评分 0.0 戏曲 戏曲 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge opera">戏曲</span></span>
-        </div>
-        <h2>沉浸式越剧《牡丹亭》｜海上梨园驻场版</h2>
-        <div class="when opera">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.05 - 12.25</span>
-          
-        </div>
-        <p class="meta">豫园·海上梨园 · 黄浦</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥169.15起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/520713" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="2026年中国小剧场戏曲展演——越剧《御史来也》 宛平剧院 上海  猫眼评分 0.0 戏曲 戏曲 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge opera">戏曲</span></span>
-        </div>
-        <h2>2026年中国小剧场戏曲展演——越剧《御史来也》</h2>
-        <div class="when opera">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.21</span>
-          
-        </div>
-        <p class="meta">宛平剧院</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥100起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/520415" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="2026年中国小剧场戏曲展演——越剧《清·照》 宛平剧院 上海  猫眼评分 0.0 戏曲 戏曲 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge opera">戏曲</span></span>
-        </div>
-        <h2>2026年中国小剧场戏曲展演——越剧《清·照》</h2>
-        <div class="when opera">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.12.29</span>
-          
-        </div>
-        <p class="meta">宛平剧院</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥100起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/520427" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="戏曲" data-group="戏曲" data-search="越剧《梁山伯与祝英台》 九棵树（上海）未来艺术中心 上海  猫眼评分 0.0 戏曲 戏曲 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge opera">戏曲</span></span>
-        </div>
-        <h2>越剧《梁山伯与祝英台》</h2>
-        <div class="when opera">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2027.01.01</span>
-          
-        </div>
-        <p class="meta">九棵树（上海）未来艺术中心</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥80起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/519859" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
       <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="陈鸣飞单口喜剧专场《浊流》@肆笑南京东路店•实名入场需人、票、证一致 肆笑喜剧脱口秀丨南京东路外滩店 上海  猫眼评分 0.0 脱口秀 脱口秀 ">
         <div class="card-top">
           <span class="badge-row"><span class="badge talk">脱口秀</span></span>
@@ -1670,102 +1989,8 @@
           <a class="button" href="https://www.gewara.com/detail/516341" target="_blank" rel="noopener noreferrer">查看详情 →</a>
         </div>
       </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="肆笑喜剧 | 过把瘾吐槽秀 | 上海站@北外滩来福士店 肆笑喜剧脱口秀-北外滩来福士店 上海  猫眼评分 0.0 脱口秀 脱口秀 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge talk">脱口秀</span></span>
-        </div>
-        <h2>肆笑喜剧 | 过把瘾吐槽秀 | 上海站@北外滩来福士店</h2>
-        <div class="when talk">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.28</span>
-          
-        </div>
-        <p class="meta">肆笑喜剧脱口秀-北外滩来福士店</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="status">已售罄</span><span class="price">￥240起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/520517" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="多子宣、吴鼎、浪凡、张无为、三七、上漫喜剧｜大橙出品《向快乐出发》大咖拼盘脱口秀 上海保利云间剧院 人民南路6弄69号-1,地铁9号线醉白池2号出口 上海 松江 1人参加 0人感兴趣 脱口秀 脱口秀 14:30">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge talk">脱口秀</span></span>
-        </div>
-        <h2>多子宣、吴鼎、浪凡、张无为、三七、上漫喜剧｜大橙出品《向快乐出发》大咖拼盘脱口秀</h2>
-        <div class="when talk">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.29</span>
-          <span class="when-time">14:30</span>
-        </div>
-        <p class="meta">上海保利云间剧院 人民南路6弄69号-1,地铁9号线醉白池2号出口 · 松江</p>
-        <p class="summary">1人参加 0人感兴趣</p>
-        <div class="card-bottom">
-          <span><span class="price">180.0元起</span></span>
-          <a class="button" href="https://www.douban.com/event/38085030/" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="sh" data-city="上海" data-category="脱口秀" data-group="脱口秀" data-search="果汁&amp;辣条双拼互动秀《我的未来式》 | 超长爆笑互动即兴解压 | 幽默油条喜剧 喜联空间·新天地 上海  猫眼评分 0.0 脱口秀 脱口秀 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge talk">脱口秀</span></span>
-        </div>
-        <h2>果汁&amp;辣条双拼互动秀《我的未来式》 | 超长爆笑互动即兴解压 | 幽默油条喜剧</h2>
-        <div class="when talk">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.29</span>
-          
-        </div>
-        <p class="meta">喜联空间·新天地</p>
-        <p class="summary">猫眼评分 0.0</p>
-        <div class="card-bottom">
-          <span><span class="price">￥160起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/515753" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="national" data-city="北京" data-category="话剧" data-group="话剧" data-search="北京爆款喜剧《无耻之徒》大唐悬案 | 反转烧脑 | 真相等你揭开老少咸宜 中国木偶艺术剧院-黑猫剧场 北京  猫眼评分 9.9 话剧 话剧 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge drama">话剧</span></span>
-        </div>
-        <h2>北京爆款喜剧《无耻之徒》大唐悬案 | 反转烧脑 | 真相等你揭开老少咸宜</h2>
-        <div class="when drama">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.23 - 12.31</span>
-          
-        </div>
-        <p class="meta">北京 · 中国木偶艺术剧院-黑猫剧场</p>
-        <p class="summary">猫眼评分 9.9</p>
-        <div class="card-bottom">
-          <span><span class="price">￥188起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/519892" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
-
-      <article class="card" data-month="all" data-scope="national" data-city="杭州" data-category="话剧" data-group="话剧" data-search="《如梦上塘》古运河沉浸式夜游实景演艺 【演出售票】如梦上塘·古运河沉浸式夜游实景演艺 杭州  猫眼评分 8.9 话剧 话剧 ">
-        <div class="card-top">
-          <span class="badge-row"><span class="badge drama">话剧</span></span>
-        </div>
-        <h2>《如梦上塘》古运河沉浸式夜游实景演艺</h2>
-        <div class="when drama">
-          <span class="when-icon">🕒</span>
-          <span class="when-date">2026.11.23 - 11.30</span>
-          
-        </div>
-        <p class="meta">杭州 · 【演出售票】如梦上塘·古运河沉浸式夜游实景演艺</p>
-        <p class="summary">猫眼评分 8.9</p>
-        <div class="card-bottom">
-          <span><span class="price">￥69起</span></span>
-          <a class="button" href="https://www.gewara.com/detail/412671" target="_blank" rel="noopener noreferrer">查看详情 →</a>
-        </div>
-      </article>
       </div>
-    </section><p class="timeline-empty" id="timeline-empty" hidden>没有符合筛选条件的活动。</p></div>
-  
-  <details class="older">
-    <summary>更早的更新（27 次）</summary>
-    
+    </section>
     <section class="run" data-at="2026-11-19T14:29:33+08:00">
       <header class="run-head">
         <h2>2026年11月19日 14:29</h2>
