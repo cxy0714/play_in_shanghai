@@ -6,7 +6,7 @@
 
 另外还有：
 
-- **上海公共建筑地图**（`docs/map.html`）：把博物馆、纪念馆/故居、美术馆、剧院、会展中心、教堂、历史建筑、园林景点、文化场馆放在一张可筛选、可搜索的地图上，点列表或地图标记可以互相定位。
+- **上海公共建筑地图**（`docs/map.html`）：把博物馆、纪念馆/故居、美术馆、剧院、会展中心、教堂、历史建筑、园林景点、文化场馆和商场放在一张可筛选、可搜索的地图上，点列表或地图标记可以互相定位。
 - **本周上新**（`docs/new.html`）：每次自动更新新增了哪些活动的时间线，可以像活动清单一样按城市、类型筛选；主页顶部也有「本周上新」摘要和卡片上的 NEW 角标。
 - **全国范围**：历史文物类展览、音乐剧、话剧会额外抓取北京、广州、深圳、杭州、成都、南京、西安、武汉、苏州、天津、重庆、长沙等主要城市，详见下文「全国范围」。
 
@@ -127,7 +127,7 @@
 
 - `config/places.json` 是建筑清单。`places` 里每一项：
   - `name`：显示名称
-  - `category`：`museum` / `gallery` / `theater` / `church` / `landmark` / `garden` / `culture`
+  - `category`：`museum` / `memorial` / `gallery` / `theater` / `expo` / `church` / `landmark` / `garden` / `culture` / `mall`
   - `district`：所在区
   - `lat` / `lng`：WGS-84 坐标（OpenStreetMap 用的坐标系）
   - `address` / `intro`：地址和一句话介绍

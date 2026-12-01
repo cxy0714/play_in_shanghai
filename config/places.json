@@ -9,7 +9,8 @@
     {"key": "church", "label": "教堂寺庙", "color": "#16a085", "emoji": "⛪"},
     {"key": "landmark", "label": "历史建筑", "color": "#c0392b", "emoji": "🏙"},
     {"key": "garden", "label": "园林景点", "color": "#27ae60", "emoji": "🌳"},
-    {"key": "culture", "label": "文化场馆", "color": "#607d8b", "emoji": "📚"}
+    {"key": "culture", "label": "文化场馆", "color": "#607d8b", "emoji": "📚"},
+    {"key": "mall", "label": "商场", "color": "#b45309", "emoji": "🛍️"}
   ],
   "places": [
     {"slug": "shanghai-museum", "name": "上海博物馆（人民广场馆）", "category": "museum", "district": "黄浦区", "address": "黄浦区人民大道201号", "lat": 31.230158, "lng": 121.471, "intro": "以中国古代青铜器、陶瓷与书画收藏见长，天圆地方的建筑造型同样值得一看。", "query": "上海博物馆", "site": "https://www.shanghaimuseum.cn"},
@@ -208,6 +209,28 @@
     {"slug": "shanghai-international-convention-center", "name": "上海国际会议中心", "category": "expo", "district": "浦东新区", "address": "上海市浦东新区滨江大道2727号", "lat": 31.241495, "lng": 121.492444, "intro": "陆家嘴滨江的会议中心，APEC 等国际会议举办地。"},
     {"slug": "shanghai-auto-exhibition-center", "name": "上海汽车会展中心", "category": "expo", "district": "嘉定区", "address": "上海市嘉定区博园路7575号", "lat": 31.28, "lng": 121.165, "intro": "安亭汽车城旁的会展中心，车展与汽车活动多。"},
     {"slug": "shanghai-agricultural-exhibition-center", "name": "上海农业展览馆", "category": "expo", "district": "长宁区", "address": "上海市长宁区虹桥路2268号", "lat": 31.1975, "lng": 121.383, "intro": "虹桥的农业主题展馆，农产品展销与年货展。"},
-    {"slug": "shanghai-expo-center", "name": "上海世博中心", "category": "expo", "district": "浦东新区", "address": "上海市浦东新区世博大道1500号", "lat": 31.1878, "lng": 121.4875, "intro": "世博园区内的会议中心，大型会议与演出场地。"}
+    {"slug": "shanghai-expo-center", "name": "上海世博中心", "category": "expo", "district": "浦东新区", "address": "上海市浦东新区世博大道1500号", "lat": 31.1878, "lng": 121.4875, "intro": "世博园区内的会议中心，大型会议与演出场地。"},
+    {"slug": "shanghai-ifc-mall", "name": "上海国金中心商场（IFC）", "category": "mall", "district": "浦东新区", "address": "浦东新区世纪大道8号", "lat": 31.23824, "lng": 121.49792, "intro": "陆家嘴地铁站旁的高端购物中心，设有影院和餐厅。"},
+    {"slug": "super-brand-mall", "name": "正大广场", "category": "mall", "district": "浦东新区", "address": "浦东新区陆家嘴西路168号", "lat": 31.23868, "lng": 121.49472, "intro": "东方明珠和滨江步道之间的大型商场，餐饮和亲子业态集中。"},
+    {"slug": "taikoo-li-qiantan", "name": "前滩太古里", "category": "mall", "district": "浦东新区", "address": "浦东新区东育路500号", "lat": 31.15484, "lng": 121.47724, "intro": "东方体育中心旁的开放式购物街区，屋顶设有步道和运动空间。"},
+    {"slug": "shanghai-nextage", "name": "上海第一八佰伴", "category": "mall", "district": "浦东新区", "address": "浦东新区张杨路501号", "lat": 31.23037, "lng": 121.51259, "intro": "张杨路商圈的老牌百货，涵盖服饰、美妆和餐饮。"},
+    {"slug": "century-link-mall", "name": "世纪汇广场", "category": "mall", "district": "浦东新区", "address": "浦东新区世纪大道1192号", "lat": 31.2298, "lng": 121.52273, "intro": "世纪大道地铁站旁的购物中心，地下设有还原老上海街景的1192弄。"},
+    {"slug": "plaza-66", "name": "上海恒隆广场", "category": "mall", "district": "静安区", "address": "静安区南京西路1266号", "lat": 31.22974, "lng": 121.44888, "intro": "南京西路商圈的高端商场，聚集国际时装和珠宝品牌。"},
+    {"slug": "hkri-taikoo-hui", "name": "兴业太古汇", "category": "mall", "district": "静安区", "address": "静安区南京西路789号", "lat": 31.23253, "lng": 121.45806, "intro": "南京西路地铁站旁的购物中心，邻近张园，沿街有开放广场。", "site": "https://www.swireproperties.com/zh-cn/portfolio/current-developments/hkri-taikoo-hui/hkri-taikoo-hui-mall/"},
+    {"slug": "jing-an-kerry-centre", "name": "静安嘉里中心", "category": "mall", "district": "静安区", "address": "静安区南京西路1515号", "lat": 31.22591, "lng": 121.44462, "intro": "静安寺商圈的商业综合体，设有露天广场、餐厅和影院。"},
+    {"slug": "jing-an-joy-city", "name": "静安大悦城", "category": "mall", "district": "静安区", "address": "静安区西藏北路166号", "lat": 31.24657, "lng": 121.46754, "intro": "苏州河北岸的购物中心，北座屋顶设有摩天轮。"},
+    {"slug": "grand-gateway-66", "name": "港汇恒隆广场", "category": "mall", "district": "徐汇区", "address": "徐汇区虹桥路1号", "lat": 31.19608, "lng": 121.43231, "intro": "徐家汇地铁站旁的高端购物中心，商场与沿街商业相连。"},
+    {"slug": "metro-city", "name": "美罗城", "category": "mall", "district": "徐汇区", "address": "徐汇区肇嘉浜路1111号", "lat": 31.1949, "lng": 121.4352, "intro": "徐家汇以玻璃球形外立面著称的商场，设有影院和小剧场。"},
+    {"slug": "iapm-mall", "name": "环贸iapm商场", "category": "mall", "district": "徐汇区", "address": "徐汇区淮海中路999号", "lat": 31.21759, "lng": 121.45348, "intro": "陕西南路地铁站旁的购物中心，汇集时装、餐饮和影院。"},
+    {"slug": "gate-m-west-bund", "name": "西岸梦中心", "category": "mall", "district": "徐汇区", "address": "徐汇区龙腾大道2266号", "lat": 31.16422, "lng": 121.46156, "intro": "由滨江工业遗存改造的开放式商业街区，沿江分布餐饮和演出空间。"},
+    {"slug": "shanghai-shimao-festival-city", "name": "上海世茂广场", "category": "mall", "district": "黄浦区", "address": "黄浦区南京东路829号", "lat": 31.23637, "lng": 121.47121, "intro": "南京东路步行街西端的购物中心，靠近人民广场。"},
+    {"slug": "cloud-nine-zhongshan-park", "name": "中山公园龙之梦购物中心", "category": "mall", "district": "长宁区", "address": "长宁区长宁路1018号", "lat": 31.22093, "lng": 121.41203, "intro": "中山公园地铁站旁的大型购物中心，餐饮、超市和零售集中。"},
+    {"slug": "raffles-city-changning", "name": "长宁来福士", "category": "mall", "district": "长宁区", "address": "长宁区长宁路1123号", "lat": 31.21853, "lng": 121.41053, "intro": "中山公园商圈的购物中心，商场之间保留了原圣玛利亚女校的历史建筑。"},
+    {"slug": "global-harbor", "name": "上海环球港", "category": "mall", "district": "普陀区", "address": "普陀区中山北路3300号", "lat": 31.23509, "lng": 121.40795, "intro": "金沙江路地铁站旁的大型购物中心，室内设有欧式风格的长廊和中庭。"},
+    {"slug": "raffles-city-north-bund", "name": "北外滩来福士", "category": "mall", "district": "虹口区", "address": "虹口区东长治路505号", "lat": 31.25481, "lng": 121.50304, "intro": "提篮桥地铁站旁的购物中心，地下商业空间有老上海街景主题。"},
+    {"slug": "hopson-one-wujiaochang", "name": "五角场合生汇", "category": "mall", "district": "杨浦区", "address": "杨浦区翔殷路1099号", "lat": 31.30183, "lng": 121.51372, "intro": "五角场东北角的购物中心，涵盖零售、餐饮和潮流快闪活动。"},
+    {"slug": "mixc-shanghai", "name": "上海万象城", "category": "mall", "district": "闵行区", "address": "闵行区吴中路1599号", "lat": 31.17213, "lng": 121.36468, "intro": "紫藤路地铁站旁的购物中心，邻近上海地铁博物馆。"},
+    {"slug": "incity-mega-nanxiang", "name": "南翔印象城MEGA", "category": "mall", "district": "嘉定区", "address": "嘉定区陈翔公路2299号", "lat": 31.30691, "lng": 121.30155, "intro": "陈翔公路地铁站旁的大型购物中心，设有屋顶休闲空间。"},
+    {"slug": "bailian-outlets-qingpu", "name": "百联奥特莱斯广场（青浦）", "category": "mall", "district": "青浦区", "address": "青浦区沪青平公路2888号", "lat": 31.15828, "lng": 121.22486, "intro": "赵巷的开放式奥特莱斯，店铺沿步行街分布。"}
   ]
 }

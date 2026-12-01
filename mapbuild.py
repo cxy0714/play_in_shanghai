@@ -80,7 +80,7 @@ PLACES_PAGE_TEMPLATE = """<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>上海公共建筑地图 · 周末去哪玩</title>
-  <meta name="description" content="上海值得参观的公共建筑地图：博物馆、美术馆、剧院、教堂、历史建筑、园林景点与文化场馆，共 __COUNT__ 处。">
+  <meta name="description" content="上海值得参观的公共建筑地图：博物馆、美术馆、剧院、教堂、历史建筑、园林景点、文化场馆与商场，共 __COUNT__ 处。">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
@@ -134,8 +134,8 @@ PLACES_PAGE_TEMPLATE = """<!doctype html>
   </div>
 
   <footer class="map-footer">
-    <p>共收录 __COUNT__ 处公共建筑与景点。坐标整理自 OpenStreetMap，底图 © 高德地图 / © OpenStreetMap contributors。</p>
-    <p>开放时间、预约方式和临时闭馆请以官方公告为准；也欢迎补充还没收录的建筑。</p>
+    <p>共收录 __COUNT__ 处公共建筑、景点与商场。坐标整理自 OpenStreetMap，底图 © 高德地图 / © OpenStreetMap contributors。</p>
+    <p>开放时间和预约方式请以各场所公告为准。</p>
     <p><a href="index.html">← 回到本月展览 / 话剧 / 音乐剧</a></p>
   </footer>
 

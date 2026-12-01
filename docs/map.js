@@ -31,7 +31,7 @@
     bySlug[place.slug] = place;
   });
 
-  var state = { cat: "all", q: "", base: "amap", selected: null };
+  var state = { categories: new Set(), q: "", base: "amap", selected: null };
   var els = {
     list: document.getElementById("place-list"),
     empty: document.getElementById("place-empty"),
@@ -319,7 +319,7 @@
   function visiblePlaces() {
     var q = state.q.trim().toLowerCase();
     return PLACES.filter(function (place) {
-      var catOk = state.cat === "all" || place.category === state.cat;
+      var catOk = state.categories.size === 0 || state.categories.has(place.category);
       var searchOk = !q || place.searchText.indexOf(q) !== -1;
       return catOk && searchOk;
     });
@@ -404,13 +404,20 @@
     var chips = document.querySelectorAll(".place-chip");
     Array.prototype.forEach.call(chips, function (btn) {
       btn.addEventListener("click", function () {
+        var category = btn.getAttribute("data-cat");
+        if (category === "all") {
+          state.categories.clear();
+        } else if (state.categories.has(category)) {
+          state.categories.delete(category);
+        } else {
+          state.categories.add(category);
+        }
         Array.prototype.forEach.call(chips, function (other) {
-          other.classList.remove("active");
-          other.setAttribute("aria-pressed", "false");
+          var key = other.getAttribute("data-cat");
+          var active = key === "all" ? state.categories.size === 0 : state.categories.has(key);
+          other.classList.toggle("active", active);
+          other.setAttribute("aria-pressed", String(active));
         });
-        btn.classList.add("active");
-        btn.setAttribute("aria-pressed", "true");
-        state.cat = btn.getAttribute("data-cat");
         applyFilters(true);
       });
     });
