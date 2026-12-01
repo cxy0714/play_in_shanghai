@@ -2096,14 +2096,14 @@ def build_html(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>上海 &amp; 全国本月去哪玩</title>
+  <title>城市漫步 · 本月展演</title>
   <meta name="description" content="上海展览、话剧、音乐剧自动汇总，历史文物/音乐剧/话剧覆盖全国主要城市">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="hero">
-    <p class="eyebrow">周末去哪玩 · 上海 &amp; 全国</p>
-    <h1>本月展览 / 话剧 / 音乐剧</h1>
+    <p class="eyebrow">上海及全国展演</p>
+    <h1>城市漫步</h1>
     <p class="updated">{subtitle}</p>
     <nav class="site-nav" aria-label="站点导航">
       <a class="active" href="index.html" aria-current="page">🎫 活动清单</a>
@@ -2714,7 +2714,7 @@ def build_new_page(updates: dict, generated_at: datetime) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>本周上新 · 上海 &amp; 全国展演</title>
+  <title>本周上新 · 城市漫步</title>
   <meta name="description" content="每次自动更新新增了哪些展览、话剧和音乐剧">
   <link rel="stylesheet" href="style.css">
 </head>

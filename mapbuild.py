@@ -79,7 +79,7 @@ PLACES_PAGE_TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>上海公共建筑地图 · 周末去哪玩</title>
+  <title>上海建筑地图 · 城市漫步</title>
   <meta name="description" content="上海值得参观的公共建筑地图：博物馆、美术馆、剧院、教堂、历史建筑、园林景点、文化场馆与商场，共 __COUNT__ 处。">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
@@ -90,7 +90,7 @@ PLACES_PAGE_TEMPLATE = """<!doctype html>
 <body class="map-page">
   <header class="map-header">
     <div>
-      <p class="eyebrow">上海城市漫步 · 公共建筑</p>
+      <p class="eyebrow">上海公共建筑</p>
       <h1>值得进去看看的上海建筑</h1>
       <p class="updated">__SUMMARY__ · 更新于 __UPDATED__</p>
     </div>
