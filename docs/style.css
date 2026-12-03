@@ -20,6 +20,12 @@ body {
   line-height: 1.55;
 }
 .hero { padding: 26px 18px 14px; max-width: 980px; margin: 0 auto; }
+.site-credit {
+  display: flex; flex-wrap: wrap; gap: 4px 12px;
+  margin: 0 0 8px; color: var(--muted); font-size: 13px;
+}
+.site-credit a { color: inherit; text-underline-offset: 2px; }
+.site-credit a:hover { color: var(--text); }
 .eyebrow { margin: 0 0 4px; color: var(--accent); font-weight: 700; font-size: 13px; letter-spacing: .08em; }
 h1 { margin: 0; font-size: 30px; line-height: 1.2; }
 .updated { margin: 8px 0 0; color: var(--muted); font-size: 13px; }

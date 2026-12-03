@@ -90,6 +90,10 @@ PLACES_PAGE_TEMPLATE = """<!doctype html>
 <body class="map-page">
   <header class="map-header">
     <div>
+      <p class="site-credit">
+        <span lang="en">maintained by <a href="https://cxy0714.github.io/">cxy0714.github.io</a></span>
+        <a href="https://github.com/cxy0714/play_in_shanghai">GitHub 仓库</a>
+      </p>
       <p class="eyebrow">上海公共建筑</p>
       <h1>值得进去看看的上海建筑</h1>
       <p class="updated">__SUMMARY__ · 更新于 __UPDATED__</p>

@@ -1813,6 +1813,12 @@ body {
   line-height: 1.55;
 }
 .hero { padding: 26px 18px 14px; max-width: 980px; margin: 0 auto; }
+.site-credit {
+  display: flex; flex-wrap: wrap; gap: 4px 12px;
+  margin: 0 0 8px; color: var(--muted); font-size: 13px;
+}
+.site-credit a { color: inherit; text-underline-offset: 2px; }
+.site-credit a:hover { color: var(--text); }
 .eyebrow { margin: 0 0 4px; color: var(--accent); font-weight: 700; font-size: 13px; letter-spacing: .08em; }
 h1 { margin: 0; font-size: 30px; line-height: 1.2; }
 .updated { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
@@ -2102,6 +2108,10 @@ def build_html(
 </head>
 <body>
   <header class="hero">
+    <p class="site-credit">
+      <span lang="en">maintained by <a href="https://cxy0714.github.io/">cxy0714.github.io</a></span>
+      <a href="https://github.com/cxy0714/play_in_shanghai">GitHub 仓库</a>
+    </p>
     <p class="eyebrow">上海及全国展演</p>
     <h1>城市漫步</h1>
     <p class="updated">{subtitle}</p>
@@ -2720,6 +2730,10 @@ def build_new_page(updates: dict, generated_at: datetime) -> str:
 </head>
 <body>
   <header class="hero">
+    <p class="site-credit">
+      <span lang="en">maintained by <a href="https://cxy0714.github.io/">cxy0714.github.io</a></span>
+      <a href="https://github.com/cxy0714/play_in_shanghai">GitHub 仓库</a>
+    </p>
     <p class="eyebrow">更新日志 · 上海 &amp; 全国</p>
     <h1>本周上新</h1>
     <p class="updated">近 {NEW_DAYS} 天新增 {week_count} 个活动（上海 {week_sh} · 外地 {week_nat}）· 下面时间线展示 {len(shown_cards)} 张卡片 · 页面更新于 {generated_at.strftime("%Y-%m-%d %H:%M")}</p>
