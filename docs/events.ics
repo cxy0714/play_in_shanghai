@@ -7,7 +7,7 @@ X-WR-CALNAME:上海活动清单
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:604d226df80df83d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20250425
 DTEND;VALUE=DATE:20450426
 SUMMARY:勇毅前行——中国汽车拓疆者饶斌主题展
@@ -18,7 +18,7 @@ URL:https://www.shautomuseum.com/news/info/25043001
 END:VEVENT
 BEGIN:VEVENT
 UID:9bf70524e3e50e89@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20250627
 DTEND;VALUE=DATE:20270401
 SUMMARY:【后滩SK大厦】—MixWorld无象之境 VisionPro MR特展
@@ -29,7 +29,7 @@ URL:https://www.gewara.com/detail/416626
 END:VEVENT
 BEGIN:VEVENT
 UID:5bccc558d9fe5a2c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20251101
 DTEND;VALUE=DATE:20280101
 SUMMARY:沸腾之心——例数经典车上的发动机
@@ -40,7 +40,7 @@ URL:http://www.shautomuseum.com/news/info/lsjd
 END:VEVENT
 BEGIN:VEVENT
 UID:89e118a767209cc0@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20270101
 SUMMARY:《我与上海不可分割》建筑师俞挺空间概念展
@@ -52,7 +52,7 @@ URL:https://www.artmuseumonline.org/art/art/zlgz/zl/dqzl/2026/01/01/2c906d
 END:VEVENT
 BEGIN:VEVENT
 UID:0f3d8851f75a0619@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260212
 DTEND;VALUE=DATE:20270222
 SUMMARY:卡罗莱娜·凯塞多：鲸鱼的致敬
@@ -62,8 +62,19 @@ DESCRIPTION:展览 | 时间：2026.02.12 - 2027.02.21 | 场馆：浦东美术馆
 URL:https://www.museumofartpd.org.cn/exhibitiondetail?id=212
 END:VEVENT
 BEGIN:VEVENT
+UID:b956074726f98e49@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20270501
+SUMMARY:【上海】「消失的法老II:建造者之谜」沉浸式探索体验
+LOCATION:博新全宇宙The VERS沉浸式探索中心
+DESCRIPTION:展览 | 时间：2026.04.25 - 2027.04.30 | 场馆：博新全宇宙The VERS沉浸式探索中心 | 票价
+ ：￥198起 | 猫眼评分 9.0
+URL:https://www.gewara.com/detail/474157
+END:VEVENT
+BEGIN:VEVENT
 UID:68b13cc37e79c978@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20270223
 SUMMARY:暂得之乐：暂得楼捐赠明清瓷器展
@@ -74,7 +85,7 @@ URL:https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004245
 END:VEVENT
 BEGIN:VEVENT
 UID:98254974b350beef@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20270118
 SUMMARY:《史前星球：恐龙篇》沉浸式巨幕体验
@@ -85,7 +96,7 @@ URL:https://www.gewara.com/detail/490302
 END:VEVENT
 BEGIN:VEVENT
 UID:2b48b9c33114ace5@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20270104
 SUMMARY:中国国家地理·探索 极致发现科学艺术影像展
@@ -95,8 +106,18 @@ DESCRIPTION:展览 | 时间：2026.07.01 - 2027.01.03 | 场馆：「2026版」�
 URL:https://www.gewara.com/detail/491107
 END:VEVENT
 BEGIN:VEVENT
+UID:4f7b26fd748320a8@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20261211
+SUMMARY:《且看宋词》戴敦邦沉浸式国风艺术展 | 戴敦邦艺术馆首展
+LOCATION:戴敦邦艺术馆
+DESCRIPTION:展览 | 时间：2026.07.09 - 12.10 | 场馆：戴敦邦艺术馆 | 票价：￥49起 | 猫眼评分 9.5
+URL:https://www.gewara.com/detail/490629
+END:VEVENT
+BEGIN:VEVENT
 UID:211c457c3e46d6e5@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20271115
 SUMMARY:世界树之巅：美洲古代文明大展
@@ -106,19 +127,8 @@ DESCRIPTION:展览 | 时间：2026.07.09 - 2027.11.14 | 场馆：上海博物馆
 URL:https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004238
 END:VEVENT
 BEGIN:VEVENT
-UID:488ad4679cc7b735@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20260717
-DTEND;VALUE=DATE:20261207
-SUMMARY:塑我此生：贾科梅蒂艺术大展
-LOCATION:【上海民生现代美术馆】塑我此生：贾科梅蒂艺术大展
-DESCRIPTION:展览 | 时间：2026.07.17 - 12.06 | 场馆：【上海民生现代美术馆】塑我此生：贾科梅蒂艺术大展 | 票价：
- ￥50起 | 猫眼评分 9.4
-URL:https://www.gewara.com/detail/488413
-END:VEVENT
-BEGIN:VEVENT
 UID:fcd273151b54017c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20270301
 SUMMARY:“触探深海”远古生命演化特展
@@ -129,7 +139,7 @@ URL:https://www.gewara.com/detail/494912
 END:VEVENT
 BEGIN:VEVENT
 UID:fdd22c5f4eddb933@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20261214
 SUMMARY:Johnny Depp：2026上海“边缘形象”艺术展
@@ -140,7 +150,7 @@ URL:https://www.gewara.com/detail/495880
 END:VEVENT
 BEGIN:VEVENT
 UID:780c69ce7723ac00@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20261116
 SUMMARY:宝格丽“Kaleidos万花绮镜：色彩·文化·匠艺”特展
@@ -150,19 +160,8 @@ URL:https://www.powerstationofart.com/whats-on/exhibitions/bvlgari-kaleido
  s
 END:VEVENT
 BEGIN:VEVENT
-UID:a9294275a8c118e2@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20270101
-SUMMARY:Paradox Museum悖论博物馆
-LOCATION:Paradox Museum悖论博物馆
-DESCRIPTION:展览 | 时间：2026.09.11 - 12.31 | 场馆：Paradox Museum悖论博物馆 | 票价：￥68起 
- | 猫眼评分 9.7
-URL:https://www.gewara.com/detail/506649
-END:VEVENT
-BEGIN:VEVENT
 UID:c2d55b5240fcd9f8@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20270301
 SUMMARY:征途与山河：红色经典美术作品展
@@ -173,7 +172,7 @@ URL:http://www.thelongmuseum.org/exhibition-369/detail-2016.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e37a0c56ff5bc3c2@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20270119
 SUMMARY:金冠之下：新罗文物精华展
@@ -184,7 +183,7 @@ URL:https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005100
 END:VEVENT
 BEGIN:VEVENT
 UID:e24384a6a77a7251@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270125
 SUMMARY:《花砖街 11 号》黄油小熊艺术展・全球首站
@@ -195,7 +194,7 @@ URL:https://www.gewara.com/detail/502108
 END:VEVENT
 BEGIN:VEVENT
 UID:0d028d36f7e16a01@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270215
 SUMMARY:计算万千世界
@@ -205,19 +204,8 @@ DESCRIPTION:展览 | 时间：2026.09.24 - 2027.02.14 | 场馆：上海西岸美
 URL:https://www.gewara.com/detail/502124
 END:VEVENT
 BEGIN:VEVENT
-UID:5f5932df7e83ba9e@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20270406
-SUMMARY:[宝龙美术馆] 通票-快乐公式：史莱姆感官漫游记
-LOCATION:宝龙美术馆
-DESCRIPTION:展览 | 时间：2026.10.01 - 2027.04.05 | 场馆：宝龙美术馆 | 票价：￥158起 | 猫眼评分 9
- .3
-URL:https://www.gewara.com/detail/507143
-END:VEVENT
-BEGIN:VEVENT
 UID:7b48c97664cd4830@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20270125
 SUMMARY:[油罐艺术中心] 第25届中国上海国际艺术节X-TRA数字艺术项目 《新生之地》
@@ -228,7 +216,7 @@ URL:https://www.gewara.com/detail/515114
 END:VEVENT
 BEGIN:VEVENT
 UID:18775070cd84b86c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270222
 SUMMARY:洁宜黄：BANK-A-OKE
@@ -252,7 +240,7 @@ URL:https://www.rockbundartmuseum.org/exhibition/kit-yi-wong-bankaoke
 END:VEVENT
 BEGIN:VEVENT
 UID:89bad861402618d1@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270222
 SUMMARY:约塔·蒙巴萨：（在潮汐里）困于流动中
@@ -274,7 +262,7 @@ URL:https://www.rockbundartmuseum.org/exhibition/jota-mombaca-stuck-in-mov
 END:VEVENT
 BEGIN:VEVENT
 UID:2da0bf76b17b7bd1@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270104
 SUMMARY:罗曼·西格纳：影像 一九七五至一九八九和现在
@@ -285,7 +273,7 @@ URL:https://www.gewara.com/detail/513791
 END:VEVENT
 BEGIN:VEVENT
 UID:90b2ceca063d96eb@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270222
 SUMMARY:黄洁宜：TEM-PLE-OKE
@@ -307,7 +295,7 @@ URL:https://www.rockbundartmuseum.org/exhibition/wong-kit-yi-templeoke
 END:VEVENT
 BEGIN:VEVENT
 UID:f9482e3805a7e176@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270101
 SUMMARY:沉浸式金鱼剧场「千年千变」
@@ -318,7 +306,7 @@ URL:https://www.gewara.com/detail/494513
 END:VEVENT
 BEGIN:VEVENT
 UID:320bf6b731b5b430@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270222
 SUMMARY:“共此山河·中华五十六民族”陈海汶摄影作品展
@@ -330,7 +318,7 @@ URL:https://www.artmuseumonline.org/art/art/zlgz/zl/dqzl/2026/11/06/2c906d
 END:VEVENT
 BEGIN:VEVENT
 UID:eadb3a8b3fc32db5@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270408
 SUMMARY:墨韵星洲——新加坡艺术家林子平特展
@@ -342,7 +330,7 @@ URL:https://www.artmuseumonline.org/art/art/zlgz/zl/dqzl/2026/11/06/2c906d
 END:VEVENT
 BEGIN:VEVENT
 UID:389049762de292c2@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270301
 SUMMARY:[油罐艺术中心] 阿娜利亚·萨班：艺术机器
@@ -353,7 +341,7 @@ URL:https://www.gewara.com/detail/516979
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2aaa3f7041a1a9@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270222
 SUMMARY:大始——刘建华个展
@@ -365,7 +353,7 @@ URL:https://www.powerstationofart.com/whats-on/exhibitions/liu-jianhua-the
 END:VEVENT
 BEGIN:VEVENT
 UID:be69e978b7a4bdf3@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20270215
 SUMMARY:X美术馆 上海 | 王茜瑶：Nostos-归途
@@ -376,18 +364,18 @@ URL:https://www.gewara.com/detail/517694
 END:VEVENT
 BEGIN:VEVENT
 UID:da65b2b78f80907c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20270302
 SUMMARY:《我的世界-实境探险》
 LOCATION:我的世界·实境探险
 DESCRIPTION:展览 | 时间：2026.11.10 - 2027.03.01 | 场馆：我的世界·实境探险 | 票价：￥148起 | 猫眼
- 评分 9.4
+ 评分 8.5
 URL:https://www.gewara.com/detail/512947
 END:VEVENT
 BEGIN:VEVENT
 UID:35d45c4e422417fa@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270222
 SUMMARY:“再构香港：何藩与沙龙一代” Fotografiska影像艺术中心 | 单日全馆展览通票
@@ -398,7 +386,7 @@ URL:https://www.gewara.com/detail/307511
 END:VEVENT
 BEGIN:VEVENT
 UID:8f4c3ed77a84731b@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;TZID=Asia/Shanghai:20261111T073000
 DTEND;TZID=Asia/Shanghai:20270113T093000
 SUMMARY:“恕我们的债”表演讲座
@@ -416,7 +404,7 @@ URL:https://www.rockbundartmuseum.org/calendar/forgive-us-our-debts-lectur
 END:VEVENT
 BEGIN:VEVENT
 UID:d67e83b648a7a7f4@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270215
 SUMMARY:十年之路：1979-1989中国当代艺术
@@ -427,7 +415,7 @@ URL:http://www.thelongmuseum.org/exhibition-369/detail-2019.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ea855b9f79625db8@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:学者导览 | “（在潮汐里）困于流动中”
@@ -442,7 +430,7 @@ URL:https://www.rockbundartmuseum.org/calendar/specialist-walkthrough
 END:VEVENT
 BEGIN:VEVENT
 UID:f01d392f0d1794a3@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20270215
 SUMMARY:微暗的光：夏禹，一个人和一个时代
@@ -453,7 +441,7 @@ URL:http://www.thelongmuseum.org/exhibition-369/detail-2018.html
 END:VEVENT
 BEGIN:VEVENT
 UID:3fa10f55a759b4c5@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270301
 SUMMARY:江大海：隐蔽的结构
@@ -464,8 +452,19 @@ URL:https://www.powerstationofart.com/whats-on/exhibitions/jiang-dahai-str
  ucture-cachee
 END:VEVENT
 BEGIN:VEVENT
+UID:4564ab7459f4c2ee@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270301
+SUMMARY:“刘家琨：明月构想”
+LOCATION:上海当代艺术博物馆当季特展
+DESCRIPTION:展览 | 时间：2026.11.14 - 2027.02.28 11:0 | 场馆：上海当代艺术博物馆当季特展 | 票价：￥
+ 60 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/511648
+END:VEVENT
+BEGIN:VEVENT
 UID:65f5a2f04b1e92d6@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270301
 SUMMARY:刘家琨：明月构想
@@ -477,7 +476,7 @@ URL:https://www.powerstationofart.com/whats-on/exhibitions/liu-jiakun-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:1cbaa266e3b471c7@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270506
 SUMMARY:环宇璀璨：大都会艺术博物馆珠宝珍藏展
@@ -488,7 +487,7 @@ URL:https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004253
 END:VEVENT
 BEGIN:VEVENT
 UID:aee8a9808ce9d8e2@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270308
 SUMMARY:克里姆林宫瑰宝——从彼得一世到叶卡捷琳娜二世
@@ -500,7 +499,7 @@ URL:http://www.expo-museum.org/sbbwg/n281/n282/n330/n331/u1ai30416.html
 END:VEVENT
 BEGIN:VEVENT
 UID:4e12591c49aac994@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20270329
 SUMMARY:岁时寒玉：溥心畬书画特展
@@ -510,1069 +509,535 @@ DESCRIPTION:展览 | 时间：2026.11.24 - 2027.03.28 | 场馆：龙美术馆（
 URL:http://www.thelongmuseum.org/exhibition-369/detail-2020.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1437b50f0980178a@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261206
-SUMMARY:2026 中国（上海）国际稀有金属产业展览会
-LOCATION:上海浦东新国博览中心
-DESCRIPTION:展览 | 时间：2026.12.03 - 12.05 08:0 | 场馆：上海浦东新国博览中心 | 票价：免费 | 1人参加
-  0人感兴趣
-URL:https://www.douban.com/event/38034925/
-END:VEVENT
-BEGIN:VEVENT
-UID:db4daa48835d0923@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261206
-SUMMARY:2026上海国际钢丝绳及吊索具展览会
-LOCATION:上海浦东新国博览中心
-DESCRIPTION:展览 | 时间：2026.12.03 - 12.05 08:0 | 场馆：上海浦东新国博览中心 | 票价：免费 | 1人参加
-  0人感兴趣
-URL:https://www.douban.com/event/38034948/
-END:VEVENT
-BEGIN:VEVENT
-UID:c80fc3d6fc765261@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261203T193000
-DTEND;TZID=Asia/Shanghai:20261206T213000
-SUMMARY:童漠男脱口秀专场《寻找王医生·北下关特别版》丨笑果出品@上海
-LOCATION:交通银行前滩31演艺中心 高青西路777号
-DESCRIPTION:脱口秀 | 时间：2026.12.03 - 12.06 19:30 | 场馆：交通银行前滩31演艺中心 高青西路777号 |
-  票价：220.0元起 | 0人参加 1人感兴趣
-URL:https://www.douban.com/event/37899458/
-END:VEVENT
-BEGIN:VEVENT
-UID:fccb5513106f46b8@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261203T063000
-DTEND;TZID=Asia/Shanghai:20261205T083000
-SUMMARY:钢铁行业风向标—MTM2026金属世界博览会招展火热进行中！
-LOCATION:上海新国际博览中心
-DESCRIPTION:展览 | 时间：2026.12.03 - 12.05 06:30 | 场馆：上海新国际博览中心 | 票价：免费 | 1人参加
-  0人感兴趣
-URL:https://www.douban.com/event/37631729/
-END:VEVENT
-BEGIN:VEVENT
-UID:4bc3908dd92168b8@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:ea3405addaf4e9f6@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:.【南京东路店】人民广场脱口秀周一至周日｜综艺卡司｜吐槽爆笑大会｜开心互动｜【大笑喜剧】即兴之夜精品秀＞
 LOCATION:大笑喜剧-南京东路店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 | 场馆：大笑喜剧-南京东路店 | 票价：￥5起 | 猫眼评分 9.
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 | 场馆：大笑喜剧-南京东路店 | 票价：￥5起 | 猫眼评分 9.
  9
 URL:https://www.gewara.com/detail/498157
 END:VEVENT
 BEGIN:VEVENT
-UID:5a121c1f6b4d49b6@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:22d1cf9bb749be1b@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261228
 SUMMARY:C罗博物馆
 LOCATION:C罗博物馆
-DESCRIPTION:展览 | 时间：2026.12.04 - 12.27 | 场馆：C罗博物馆 | 票价：￥117起 | 猫眼评分 7.0
+DESCRIPTION:展览 | 时间：2026.12.07 - 12.27 | 场馆：C罗博物馆 | 票价：￥117起 | 猫眼评分 7.5
 URL:https://www.gewara.com/detail/515404
 END:VEVENT
 BEGIN:VEVENT
-UID:c1819abd5075ad6f@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:3fd832e95a0d3f8a@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270104
 SUMMARY:EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】
 LOCATION:新世纪福音战士·30周年纪念活动-上海新世界E展空间
-DESCRIPTION:展览 | 时间：2026.12.04 - 2027.01.03 10:0 | 场馆：新世纪福音战士·30周年纪念活动-上海新
+DESCRIPTION:展览 | 时间：2026.12.07 - 2027.01.03 10:0 | 场馆：新世纪福音战士·30周年纪念活动-上海新
  世界E展空间 | 票价：￥79起 | 猫眼评分 0.0
 URL:https://www.gewara.com/detail/497705
 END:VEVENT
 BEGIN:VEVENT
-UID:01898fad4f6e44ce@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:887c70688a1bccaf@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270104
 SUMMARY:EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】
 LOCATION:新世纪福音战士·30周年纪念活动-上海新世界E展空间 南京西路2-68号(上海新世界城11楼)
-DESCRIPTION:展览 | 时间：2026.12.04 - 2027.01.03 10:0 | 场馆：新世纪福音战士·30周年纪念活动-上海新
- 世界E展空间 南京西路2-68号(上海新世界城11楼) | 票价：79.00元起 | 6人参加 4人感兴趣
+DESCRIPTION:展览 | 时间：2026.12.07 - 2027.01.03 10:0 | 场馆：新世纪福音战士·30周年纪念活动-上海新
+ 世界E展空间 南京西路2-68号(上海新世界城11楼) | 票价：79.00元起 | 6人参加 6人感兴趣
 URL:https://www.douban.com/event/38001772/
 END:VEVENT
 BEGIN:VEVENT
-UID:c5b2c7454d50db7a@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261226
-SUMMARY:K11爆款话剧｜沉浸式悬疑推理《致命发布会》高口碑｜一对一审讯｜全员互动｜高能反转｜亲自上台调查
-LOCATION:喜剧玩家
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.25 | 场馆：喜剧玩家 | 票价：￥30起 | 猫眼评分 9.9
-URL:https://www.gewara.com/detail/501018
-END:VEVENT
-BEGIN:VEVENT
-UID:797244a5217d9285@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20270103T213000
-SUMMARY:Norah/71/油百万领衔 普通话/沪语/英文脱口秀 by SpicyComedy
-LOCATION:SpicyComedy-新天地时尚一期店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 2027.01.03 19:30 | 场馆：SpicyComedy-新天地时尚一
- 期店 | 票价：￥120起 | 猫眼评分 9.8
-URL:https://www.gewara.com/detail/385818
-END:VEVENT
-BEGIN:VEVENT
-UID:0ca1e49401a6c6ef@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20270103T213000
-SUMMARY:Norah/71/油百万领衔 普通话/沪语/英文脱口秀 by SpicyComedy
-LOCATION:SpicyComedy-新天地时尚一期店 兴业路123弄6-7号3层南里食集北区14号
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 2027.01.03 19:30 | 场馆：SpicyComedy-新天地时尚一
- 期店 兴业路123弄6-7号3层南里食集北区14号 | 票价：120.0元起 | 13人参加 21人感兴趣
-URL:https://www.douban.com/event/36977803/
-END:VEVENT
-BEGIN:VEVENT
-UID:7e671abed7f4a473@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261213T213000
-SUMMARY:SNH48 星梦剧院公演
-LOCATION:SNH48星梦剧院 嘉兴路267号(近哈尔滨路)
-DESCRIPTION:音乐会 | 时间：2026.12.04 - 12.13 19:30 | 场馆：SNH48星梦剧院 嘉兴路267号(近哈尔滨路
- ) | 票价：118.00元起 | 9人参加 9人感兴趣
-URL:https://www.douban.com/event/37630552/
-END:VEVENT
-BEGIN:VEVENT
-UID:00de16a17389865a@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:abf47075d150c8c2@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:[周中特惠] 《我的世界-实境探险》
 LOCATION:我的世界·实境探险
-DESCRIPTION:展览 | 时间：2026.12.04 - 12.31 | 场馆：我的世界·实境探险 | 票价：￥128 | 猫眼评分 0.0
+DESCRIPTION:展览 | 时间：2026.12.07 - 12.31 | 场馆：我的世界·实境探险 | 票价：￥128 | 猫眼评分 0.0
 URL:https://www.gewara.com/detail/517990
 END:VEVENT
 BEGIN:VEVENT
-UID:021ca1df24511e47@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:97218628e41b75e4@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:[大笑喜剧] 南京东路店人民广场脱口秀周一至周日｜综艺卡司｜吐槽爆笑大会｜开心互动｜即兴之夜精品秀
 LOCATION:大笑脱口秀俱乐部-人民广场店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 | 场馆：大笑脱口秀俱乐部-人民广场店 | 票价：￥5起 | 猫眼评
- 分 9.9
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 14:0 | 场馆：大笑脱口秀俱乐部-人民广场店 | 票价：￥5起 
+ | 猫眼评分 9.9
 URL:https://www.gewara.com/detail/512575
 END:VEVENT
 BEGIN:VEVENT
-UID:0bec54cf4fc8d24e@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261220T213000
-SUMMARY:【上海必玩】惊悚鬼混沉浸式《开关SWITCH》
-LOCATION:惊悚鬼混沉浸式笑场《开关SWITCH》
-DESCRIPTION:展览 | 时间：2026.12.04 - 12.20 19:30 | 场馆：惊悚鬼混沉浸式笑场《开关SWITCH》 | 票价
- ：￥98起 | 猫眼评分 9.6
-URL:https://www.gewara.com/detail/395150
+UID:2fad594c7f2bd953@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270101
+SUMMARY:[大笑喜剧] 南京东路店人民广场脱口秀周一至周日｜综艺卡司｜吐槽爆笑大会｜开心互动｜即兴之夜精品秀
+LOCATION:大笑脱口秀俱乐部-人民广场店 南京东路792号第一百货商场c馆二楼
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 14:0 | 场馆：大笑脱口秀俱乐部-人民广场店 南京东路792号第
+ 一百货商场c馆二楼 | 票价：5.0元起 | 1人参加 0人感兴趣
+URL:https://www.douban.com/event/38105420/
 END:VEVENT
 BEGIN:VEVENT
-UID:6d02883964e36e70@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261220T213000
-SUMMARY:【上海必玩】惊悚鬼混沉浸式《开关SWITCH》
-LOCATION:惊悚鬼混沉浸式笑场《开关SWITCH》 西藏南路1号上海大世界2楼·B厅
-DESCRIPTION:展览 | 时间：2026.12.04 - 12.20 19:30 | 场馆：惊悚鬼混沉浸式笑场《开关SWITCH》 西藏南路
- 1号上海大世界2楼·B厅 | 票价：98.00元起 | 0人参加 4人感兴趣
-URL:https://www.douban.com/event/37473296/
+UID:2736f03481bb47f5@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T191500
+DTEND;TZID=Asia/Shanghai:20261231T211500
+SUMMARY:《花见小馆谋杀事件》环人广｜基尼斯话剧金榜｜沉浸式悬疑庭审剧｜层层反转｜推理戏剧｜超强阵容｜爆笑互动｜真人RPG游戏体验
+LOCATION:半笑空间 南京东路街道南京西路388号2层208-2、209单元
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.31 19:15 | 场馆：半笑空间 南京东路街道南京西路388号2层208
+ -2、209单元 | 票价：253.0元起 | 3人参加 4人感兴趣
+URL:https://www.douban.com/event/37895225/
 END:VEVENT
 BEGIN:VEVENT
-UID:e9ec5716735b8df0@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T143000
+UID:a71d5a0eb9dab600@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T143000
 DTEND;TZID=Asia/Shanghai:20261231T163000
 SUMMARY:【买一送一限量特惠】人民广场脱口秀【魔脱喜剧】周一至周日每天三场丨爆笑精品秀解压脱口秀喜剧大会
 LOCATION:魔脱喜剧-人民广场店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 14:30 | 场馆：魔脱喜剧-人民广场店 | 票价：￥5起 | 猫
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 14:30 | 场馆：魔脱喜剧-人民广场店 | 票价：￥5起 | 猫
  眼评分 9.9
 URL:https://www.gewara.com/detail/492451
 END:VEVENT
 BEGIN:VEVENT
-UID:823a28f1e80f73cb@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T143000
+UID:9462fec171433904@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T143000
 DTEND;TZID=Asia/Shanghai:20261231T163000
 SUMMARY:【买一送一限量特惠】人民广场脱口秀【魔脱喜剧】周一至周日每天三场丨爆笑精品秀解压脱口秀喜剧大会
 LOCATION:魔脱喜剧-人民广场店 南京西路388号仙乐斯广场406——人民广场地铁站11号口步行360米
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 14:30 | 场馆：魔脱喜剧-人民广场店 南京西路388号仙乐斯广
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 14:30 | 场馆：魔脱喜剧-人民广场店 南京西路388号仙乐斯广
  场406——人民广场地铁站11号口步行360米 | 票价：5.00元起 | 2人参加 1人感兴趣
 URL:https://www.douban.com/event/37896783/
 END:VEVENT
 BEGIN:VEVENT
-UID:ad4195a421bc412b@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
+UID:dae762fc528e6cf3@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
 DTEND;TZID=Asia/Shanghai:20261231T213000
 SUMMARY:【二狗推荐】一支麦爆笑脱口秀拼盘 | 上海站
 LOCATION:一支麦小剧场
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 19:30 | 场馆：一支麦小剧场 | 票价：￥88起 | 猫眼评分
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 19:30 | 场馆：一支麦小剧场 | 票价：￥88起 | 猫眼评分
   9.4
 URL:https://www.gewara.com/detail/471336
 END:VEVENT
 BEGIN:VEVENT
-UID:93113e75baa07257@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
+UID:c23d7b6a8886f640@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
 DTEND;TZID=Asia/Shanghai:20261231T213000
 SUMMARY:【二狗推荐】一支麦爆笑脱口秀拼盘 | 上海站
 LOCATION:一支麦小剧场 瑞金二路街道淮海中路939号巴黎春天3楼
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 19:30 | 场馆：一支麦小剧场 瑞金二路街道淮海中路939号巴黎
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 19:30 | 场馆：一支麦小剧场 瑞金二路街道淮海中路939号巴黎
  春天3楼 | 票价：108.00元起 | 4人参加 4人感兴趣
 URL:https://www.douban.com/event/37784890/
 END:VEVENT
 BEGIN:VEVENT
-UID:c85b45d2fcd3c727@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270104
-SUMMARY:【千场沉浸 入沪必看】罗生门悬疑音乐剧《FLAMES火焰》｜钢琴大提琴现场live伴奏
-LOCATION:缪时客·月光下小剧场
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 2027.01.03 | 场馆：缪时客·月光下小剧场 | 票价：￥199起 | 
- 猫眼评分 9.6
-URL:https://www.gewara.com/detail/488204
-END:VEVENT
-BEGIN:VEVENT
-UID:29c817cec985d36b@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270104
-SUMMARY:【奇幻·治愈】原创音乐剧《The Whisper》（再一次听见）
-LOCATION:星空间36号·SPACE Y·耶比剧场
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 2027.01.03 | 场馆：星空间36号·SPACE Y·耶比剧场 | 票价
- ：￥199起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/516728
-END:VEVENT
-BEGIN:VEVENT
-UID:127ae3a71d23a2bd@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270104
-SUMMARY:【收官最后5周】浸入式音乐秀《双城之战》Immersive Arcane
-LOCATION:浸入式音乐秀《双城之战》Immersive Arcane
-DESCRIPTION:话剧 | 时间：2026.12.04 - 2027.01.03 | 场馆：浸入式音乐秀《双城之战》Immersive Arc
- ane | 票价：￥380起 | 猫眼评分 9.7
-URL:https://www.gewara.com/detail/455744
-END:VEVENT
-BEGIN:VEVENT
-UID:ffa1d871da47c5b8@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261213T213000
-SUMMARY:【美国林肯爵士中心大师季】格莱美获奖拉丁爵士·Zaccai Curtis四重奏
-LOCATION:林肯爵士乐上海中心 Jazz at Lincoln Center Shanghai 南京东路139号4楼401一402
-DESCRIPTION:音乐会 | 时间：2026.12.04 - 12.13 19:30 | 场馆：林肯爵士乐上海中心 Jazz at Linco
- ln Center Shanghai 南京东路139号4楼401一402 | 票价：220.0元起 | 1人参加 0人感兴趣
-URL:https://www.douban.com/event/38158689/
-END:VEVENT
-BEGIN:VEVENT
-UID:2a4f47ccfa6b4a25@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261231T213000
+UID:372eb9ce525b867a@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270101
 SUMMARY:【肆笑】脱口秀综艺卡司丨小四爷/继业/林琛/吴鼎/翟小明/小橘/热8丨盲盒秀丨沪语&普通话@南京东路店
 LOCATION:肆笑喜剧脱口秀丨南京东路外滩店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 19:30 | 场馆：肆笑喜剧脱口秀丨南京东路外滩店 | 票价：￥9
- .9起 | 猫眼评分 9.8
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 19:0 | 场馆：肆笑喜剧脱口秀丨南京东路外滩店 | 票价：￥9.
+ 9起 | 猫眼评分 9.8
 URL:https://www.gewara.com/detail/376746
 END:VEVENT
 BEGIN:VEVENT
-UID:205aa37594915ad5@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261231T213000
+UID:31c162e31beed64b@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270101
 SUMMARY:【肆笑】脱口秀综艺卡司丨小四爷/继业/林琛/吴鼎/翟小明/小橘/热8丨盲盒秀丨沪语&普通话@南京东路店
 LOCATION:肆笑喜剧脱口秀丨南京东路外滩店 南京东路479号U479商场4楼
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 19:30 | 场馆：肆笑喜剧脱口秀丨南京东路外滩店 南京东路479
- 号U479商场4楼 | 票价：120.00元 | 7人参加 2人感兴趣
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 19:0 | 场馆：肆笑喜剧脱口秀丨南京东路外滩店 南京东路479号
+ U479商场4楼 | 票价：120.00元 | 7人参加 2人感兴趣
 URL:https://www.douban.com/event/36896098/
 END:VEVENT
 BEGIN:VEVENT
-UID:129eb48411cb1b5d@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:cc5238954b403cae@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:【肆笑喜剧】【贰叁叁】丨南京东路丨爆笑脱口秀丨开放麦 | 轻松解压丨情侣约会丨双人特惠
 LOCATION:U479剧场
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 | 场馆：U479剧场 | 票价：￥39起 | 猫眼评分 9.7
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 | 场馆：U479剧场 | 票价：￥29起 | 猫眼评分 9.7
 URL:https://www.gewara.com/detail/225986
 END:VEVENT
 BEGIN:VEVENT
-UID:cbe9c95ed1fb8d47@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:【魔都必打卡|五周年庆】四周年狂欢5折起！开心麻花喜剪吹沉浸剧场《疯狂理发店》
-LOCATION:疯狂理发店-开心麻花喜剪吹沉浸剧场
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.13 | 场馆：疯狂理发店-开心麻花喜剪吹沉浸剧场 | 票价：￥180起 |
-  猫眼评分 9.3
-URL:https://www.gewara.com/detail/452968
-END:VEVENT
-BEGIN:VEVENT
-UID:e4f181bcd845bd90@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
+UID:e1d327e7c254c113@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
 DTEND;TZID=Asia/Shanghai:20261213T213000
 SUMMARY:上海·爆笑悬疑喜剧《谋杀预告》 全新互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演
 LOCATION:adult SoDA 沉浸喜剧空间
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.13 19:30 | 场馆：adult SoDA 沉浸喜剧空间 | 票价：￥
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.13 19:30 | 场馆：adult SoDA 沉浸喜剧空间 | 票价：￥
  199起 | 猫眼评分 9.9
 URL:https://www.gewara.com/detail/516584
 END:VEVENT
 BEGIN:VEVENT
-UID:8197589b4711d43e@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
+UID:8bf5cf8ac911ef2d@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
 DTEND;TZID=Asia/Shanghai:20261213T213000
 SUMMARY:上海·爆笑悬疑喜剧《谋杀预告》 全新互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演
 LOCATION:adult SoDA 沉浸喜剧空间 局门路457号副楼2楼
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.13 19:30 | 场馆：adult SoDA 沉浸喜剧空间 局门路457
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.13 19:30 | 场馆：adult SoDA 沉浸喜剧空间 局门路457
  号副楼2楼 | 票价：199.0元起 | 2人参加 0人感兴趣
 URL:https://www.douban.com/event/38143718/
 END:VEVENT
 BEGIN:VEVENT
-UID:a1120439b787a047@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:3972d4e731ee5dcc@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:上海•爆笑沉浸悬疑喜剧《瞒天过海》丨第四封邀请函丨互动反转丨感官升级丨人性迷宫丨双子复仇全员投胎
 LOCATION:adult SoDA 沉浸喜剧空间
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.31 | 场馆：adult SoDA 沉浸喜剧空间 | 票价：￥30起 | 
- 猫眼评分 9.9
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.31 | 场馆：adult SoDA 沉浸喜剧空间 | 票价：￥199起 |
+  猫眼评分 9.9
 URL:https://www.gewara.com/detail/519826
 END:VEVENT
 BEGIN:VEVENT
-UID:21c6f0feb57cab81@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:96a135ad41895138@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270104
 SUMMARY:上海《魔法少女小圆》15周年纪念特展
 LOCATION:e展空间
-DESCRIPTION:展览 | 时间：2026.12.04 - 2027.01.03 | 场馆：e展空间 | 票价：￥98起 | 猫眼评分 9.7
+DESCRIPTION:展览 | 时间：2026.12.07 - 2027.01.03 | 场馆：e展空间 | 票价：￥98起 | 猫眼评分 9.7
 URL:https://www.gewara.com/detail/508724
 END:VEVENT
 BEGIN:VEVENT
-UID:04fa5b553b587c46@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:259cee8b3ee198d8@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:上海人民广场脱口秀｜喜剧部落精品场｜外滩网红周一到周日每天4场｜场场爆满｜轻松解压（人民广场店）
 LOCATION:咯吱喜剧商店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 | 场馆：咯吱喜剧商店 | 票价：￥69起 | 猫眼评分 9.9
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 | 场馆：咯吱喜剧商店 | 票价：￥69起 | 猫眼评分 9.9
 URL:https://www.gewara.com/detail/519891
 END:VEVENT
 BEGIN:VEVENT
-UID:4ecee72439bd4e40@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:中国农业银行一“农”情相伴，“益”路同行 市民公益场 梁祝·经典浪漫名曲音乐会
-LOCATION:上海保利大剧院
-DESCRIPTION:音乐会 | 时间：2026.12.04 | 场馆：上海保利大剧院 | 票价：￥30起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/514711
+UID:4863930306bcff56@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:上海音乐学院学科建设成果展演季暨2026上音歌剧院秋季演出季 上海音乐学院打击乐团《浪潮XI》专场音乐会
+LOCATION:上音歌剧院
+DESCRIPTION:音乐会 | 时间：2026.12.07 | 场馆：上音歌剧院 | 票价：￥30起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/520493
 END:VEVENT
 BEGIN:VEVENT
-UID:84831e1468795381@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261206
-SUMMARY:京剧《大唐贵妃》
-LOCATION:上海大歌剧院
-DESCRIPTION:戏曲 | 时间：2026.12.04 - 12.05 | 场馆：上海大歌剧院 | 票价：￥180起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/518668
-END:VEVENT
-BEGIN:VEVENT
-UID:8f1bc599dd7bae24@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:5c1de2cdcf243484@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:南京东路店 人民广场脱口秀周一至周日｜综艺卡司｜吐槽爆笑大会｜开心互动｜大笑喜剧-即兴之夜精品秀＞
 LOCATION:大笑脱口秀俱乐部-人民广场店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 | 场馆：大笑脱口秀俱乐部-人民广场店 | 票价：￥5起 | 猫眼评
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 | 场馆：大笑脱口秀俱乐部-人民广场店 | 票价：￥5起 | 猫眼评
  分 9.9
 URL:https://www.gewara.com/detail/520971
 END:VEVENT
 BEGIN:VEVENT
-UID:03de456771415680@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:579c6dbb157c84c1@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:南京东路店人民广场脱口秀周一至周日｜综艺卡司｜吐槽爆笑大会｜开心互动｜[大笑喜剧] 即兴之夜精品秀
 LOCATION:大笑脱口秀俱乐部-人民广场店 南京东路792号第一百货商场c馆二楼
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 14:0 | 场馆：大笑脱口秀俱乐部-人民广场店 南京东路792号第
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 14:0 | 场馆：大笑脱口秀俱乐部-人民广场店 南京东路792号第
  一百货商场c馆二楼 | 票价：5.0元起 | 1人参加 0人感兴趣
 URL:https://www.douban.com/event/38069986/
 END:VEVENT
 BEGIN:VEVENT
-UID:9d86ea23a05c05ae@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:1d5e5ef546848bbd@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261226
-SUMMARY:南京东路爆款悬疑话剧｜沉浸式互动剧本杀《孤岛逃生》｜全员追凶｜轮回式结构｜观众决定剧情走向｜8种结局｜i人友好
+SUMMARY:南京路爆款｜首创科幻沉浸式悬疑话剧《人工智能杀人案》｜平行时空｜轮回式结构｜孤岛逃生｜人类结局由你定义
 LOCATION:咯吱沉浸剧场
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.25 | 场馆：咯吱沉浸剧场 | 票价：￥30起 | 猫眼评分 9.9
-URL:https://www.gewara.com/detail/517371
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.25 | 场馆：咯吱沉浸剧场 | 票价：￥30起 | 猫眼评分 9.8
+URL:https://www.gewara.com/detail/517389
 END:VEVENT
 BEGIN:VEVENT
-UID:79fbb88bdb3d7e10@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270104
-SUMMARY:原创爆笑奇幻音乐剧《邦尼帮你》-来音乐剧的现场过生日吧
-LOCATION:邦尼剧场
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 2027.01.03 | 场馆：邦尼剧场 | 票价：￥199起 | 猫眼评分 9
- .9
-URL:https://www.gewara.com/detail/467399
-END:VEVENT
-BEGIN:VEVENT
-UID:469d253f3085ef23@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261227T213000
-SUMMARY:原版音乐剧《剧院魅影》四十周年上海告别季
-LOCATION:上海大剧院
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 12.27 19:30 | 场馆：上海大剧院 | 票价：￥380起 | 猫眼评分
-  0.0
-URL:https://www.gewara.com/detail/479752
-END:VEVENT
-BEGIN:VEVENT
-UID:6397eefdd2f6e872@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261227T213000
-SUMMARY:原版音乐剧《剧院魅影》四十周年上海告别季
-LOCATION:上海大剧院 南京东路街道人民大道300号(近人民广场)
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 12.27 19:30 | 场馆：上海大剧院 南京东路街道人民大道300号(近人
- 民广场) | 票价：280.0元起 | 4人参加 15人感兴趣
-URL:https://www.douban.com/event/37858471/
-END:VEVENT
-BEGIN:VEVENT
-UID:db025044ec95f53f@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:42afd35fcc8f0bf5@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:喜剧联盒国明星综艺卡司秀盲盒秀 | Storm/李文/Seven/于渤领衔@喜联空间
 LOCATION:喜联空间·新天地
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 16:0 | 场馆：喜联空间·新天地 | 票价：￥39起 | 猫眼评
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 19:0 | 场馆：喜联空间·新天地 | 票价：￥39起 | 猫眼评
  分 9.8
 URL:https://www.gewara.com/detail/467138
 END:VEVENT
 BEGIN:VEVENT
-UID:333a4b665a01932d@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:b6d1a272f3a9dcde@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:喜剧联盒国明星综艺卡司秀盲盒秀 | Storm/李文/Seven/于渤领衔@喜联空间
 LOCATION:喜联空间·新天地 湖滨路168号无限极荟2楼
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 16:0 | 场馆：喜联空间·新天地 湖滨路168号无限极荟2楼 |
-  票价：69.00元起 | 1人参加 1人感兴趣
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 19:0 | 场馆：喜联空间·新天地 湖滨路168号无限极荟2楼 |
+  票价：69.00元起 | 2人参加 1人感兴趣
 URL:https://www.douban.com/event/37743227/
 END:VEVENT
 BEGIN:VEVENT
-UID:6a5442704e60327c@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:大道文化出品 陈佩斯主演 话剧《惊梦》
-LOCATION:上海西岸大剧院
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.06 | 场馆：上海西岸大剧院 | 票价：￥180起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/507214
-END:VEVENT
-BEGIN:VEVENT
-UID:014c8ce4d3883c50@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
+UID:210adb53a311fff8@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
 DTEND;TZID=Asia/Shanghai:20270102T213000
 SUMMARY:年度超口碑黑马·环境式国潮悬疑剧 《聊斋·浮生窃》 推理探案｜多重反转｜悬疑互动｜高能奇幻破案
 LOCATION:星空间888号·惊喜剧场 淮海中路街道淮海中路99号大上海时代广场B1楼
-DESCRIPTION:话剧 | 时间：2026.12.04 - 2027.01.02 19:30 | 场馆：星空间888号·惊喜剧场 淮海中路街道
+DESCRIPTION:话剧 | 时间：2026.12.07 - 2027.01.02 19:30 | 场馆：星空间888号·惊喜剧场 淮海中路街道
  淮海中路99号大上海时代广场B1楼 | 票价：199.0元起 | 6人参加 4人感兴趣
 URL:https://www.douban.com/event/37868277/
 END:VEVENT
 BEGIN:VEVENT
-UID:cb46cdfbc8cfc472@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:开心麻花2026新喜剧秀《爆打人生四格》
-LOCATION:开心麻花 I 空间
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.13 | 场馆：开心麻花 I 空间 | 票价：￥139.04起 | 猫眼评
- 分 9.7
-URL:https://www.gewara.com/detail/517641
-END:VEVENT
-BEGIN:VEVENT
-UID:523f3afd460944d8@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:开心麻花2027贺岁音乐剧《英雄本色》—永不褪色的港影巅峰
-LOCATION:黄浦文化中心·大上海剧场
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 12.06 | 场馆：黄浦文化中心·大上海剧场 | 票价：￥180起 | 猫眼评
- 分 9.9
-URL:https://www.gewara.com/detail/513397
-END:VEVENT
-BEGIN:VEVENT
-UID:4a1307de5efcfb1e@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261228
-SUMMARY:开心麻花惊怂悬疑喜剧《出马》
-LOCATION:虹桥艺术中心
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.27 | 场馆：虹桥艺术中心 | 票价：￥180起 | 猫眼评分 9.7
-URL:https://www.gewara.com/detail/519023
-END:VEVENT
-BEGIN:VEVENT
-UID:33547183f00d8c6d@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261221
-SUMMARY:开心麻花爆笑奇谈大戏《开心聊斋·三生PLUS》
-LOCATION:上海艺海剧院
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.20 | 场馆：上海艺海剧院 | 票价：￥80起 | 猫眼评分 9.3
-URL:https://www.gewara.com/detail/516081
-END:VEVENT
-BEGIN:VEVENT
-UID:bcfd3f25e78e292b@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261213T213000
-SUMMARY:开心麻花首部惊悚爆笑戏剧《开心聊斋·三生沉浸版》
-LOCATION:开心麻花大三角剧场 龙腾大道2266号GateM西岸梦中心7栋3楼
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.13 19:30 | 场馆：开心麻花大三角剧场 龙腾大道2266号GateM
- 西岸梦中心7栋3楼 | 票价：180.0元起 | 1人参加 1人感兴趣
-URL:https://www.douban.com/event/37792831/
-END:VEVENT
-BEGIN:VEVENT
-UID:7687270415d49883@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261209T213000
-SUMMARY:德语原版音乐剧《路德维希二世：国王归来》
-LOCATION:上海文化广场 复兴中路597号
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 12.09 19:30 | 场馆：上海文化广场 复兴中路597号 | 票价：28
- 0.0元起 | 7人参加 1人感兴趣
-URL:https://www.douban.com/event/37902200/
-END:VEVENT
-BEGIN:VEVENT
-UID:4710c0ab9288779a@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270101
-SUMMARY:歌剧幻境——巴黎歌剧院沉浸式VR体验
-LOCATION:上海大歌剧院
-DESCRIPTION:展览 | 时间：2026.12.04 - 12.31 | 场馆：上海大歌剧院 | 票价：￥138起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/521006
-END:VEVENT
-BEGIN:VEVENT
-UID:e4826f344c7f7aba@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270201
-SUMMARY:沉浸式原创音乐剧《冈格尼尔》
-LOCATION:星空间25号·临窗小剧场
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 2027.01.31 | 场馆：星空间25号·临窗小剧场 | 票价：￥199起 
- | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/501047
-END:VEVENT
-BEGIN:VEVENT
-UID:eb65bf8dda596f0e@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261226
+UID:5a08a892bf18984d@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
+DTEND;TZID=Asia/Shanghai:20261225T213000
 SUMMARY:爆款巡演|烧脑推理沉浸式《罪恶滔天》戏剧节金奖|深度互动|高能反转|上台审讯|i人友好|团建聚会
 LOCATION:喜剧玩家
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.25 | 场馆：喜剧玩家 | 票价：￥30起 | 猫眼评分 9.9
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.25 19:30 | 场馆：喜剧玩家 | 票价：￥30起 | 猫眼评分 9.
+ 9
 URL:https://www.gewara.com/detail/490431
 END:VEVENT
 BEGIN:VEVENT
-UID:0f09a7a74623aa63@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:13c56c22c63a2afc@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
+DTEND;TZID=Asia/Shanghai:20261225T213000
+SUMMARY:爆款巡演|烧脑推理沉浸式《罪恶滔天》戏剧节金奖|深度互动|高能反转|上台审讯|i人友好|团建聚会
+LOCATION:喜剧玩家 淮海中路300号B3层喜剧玩家
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.25 19:30 | 场馆：喜剧玩家 淮海中路300号B3层喜剧玩家 | 票
+ 价：30.00元起 | 3人参加 1人感兴趣
+URL:https://www.douban.com/event/37893077/
+END:VEVENT
+BEGIN:VEVENT
+UID:97cd165b69376972@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270101
 SUMMARY:爆笑悬疑喜剧《神机庙算》高口碑热销｜致命惊悚博弈｜智斗骗局谁是赢家？
 LOCATION:加场戏剧
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.31 | 场馆：加场戏剧 | 票价：￥99起 | 猫眼评分 9.9
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.31 | 场馆：加场戏剧 | 票价：￥99起 | 猫眼评分 9.8
 URL:https://www.gewara.com/detail/514665
 END:VEVENT
 BEGIN:VEVENT
-UID:6d3f90c9f76b5be1@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261231T213000
-SUMMARY:玫瑰奇迹·沉浸式近景魔术秀！Jason·林冠廷·饼饼·Laurn专场！见证奇迹！相约浪漫！
-LOCATION:玫瑰奇迹·沉浸式魔术剧场
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 19:30 | 场馆：玫瑰奇迹·沉浸式魔术剧场 | 票价：￥150起
-  | 猫眼评分 9.8
-URL:https://www.gewara.com/detail/432003
+UID:4e25195f2c040a07@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:维也纳古典乐派——上海音乐学院交响乐团专场音乐会
+LOCATION:贺绿汀音乐厅
+DESCRIPTION:音乐会 | 时间：2026.12.07 | 场馆：贺绿汀音乐厅 | 票价：￥30起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/522587
 END:VEVENT
 BEGIN:VEVENT
-UID:386b587df33b2bdd@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261231T213000
-SUMMARY:玫瑰奇迹·沉浸式近景魔术秀！Jason·林冠廷·饼饼·Laurn专场！见证奇迹！相约浪漫！
-LOCATION:玫瑰奇迹·沉浸式魔术剧场 徐家汇路268号Luone凯德晶萃广场L5-13
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 19:30 | 场馆：玫瑰奇迹·沉浸式魔术剧场 徐家汇路268号Lu
- one凯德晶萃广场L5-13 | 票价：218.00元 | 2人参加 1人感兴趣
-URL:https://www.douban.com/event/37593360/
-END:VEVENT
-BEGIN:VEVENT
-UID:15a376e6a199e5e4@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:田原@不可能三角「迷你彩虹」2026巡演 上海站
-LOCATION:CAVE ART VENUE洞穴艺术现场 IMShanghai长宁国际LG-37
-DESCRIPTION:话剧 | 时间：2026.12.04 20:0 | 场馆：CAVE ART VENUE洞穴艺术现场 IMShanghai长宁
- 国际LG-37 | 票价：180.0元起 | 2人参加 0人感兴趣
-URL:https://www.douban.com/event/38100826/
-END:VEVENT
-BEGIN:VEVENT
-UID:bb417fc3c58837b0@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261206T213000
-SUMMARY:童漠男脱口秀专场《寻找王医生·北下关特别版》丨笑果出品@上海
-LOCATION:交通银行前滩31演艺中心 高青西路777号
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.06 19:30 | 场馆：交通银行前滩31演艺中心 高青西路777号 |
-  票价：220.0元起 | 1人参加 0人感兴趣
-URL:https://www.douban.com/event/38055684/
-END:VEVENT
-BEGIN:VEVENT
-UID:489d40e011bce943@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:第54届不熟艺术书展上海站
-LOCATION:上海世博展览馆 国展路1099号
-DESCRIPTION:展览 | 时间：2026.12.04 09:0 | 场馆：上海世博展览馆 国展路1099号 | 票价：29.00元 | 1人
- 参加 1人感兴趣
-URL:https://www.douban.com/event/37904063/
-END:VEVENT
-BEGIN:VEVENT
-UID:6bf0f4e909216761@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270104
-SUMMARY:耿子博导演作品 环境式沉浸舞蹈剧场《夜访德古拉》
-LOCATION:星空间5号·山眠剧场
-DESCRIPTION:舞蹈 | 时间：2026.12.04 - 2027.01.03 | 场馆：星空间5号·山眠剧场 | 票价：￥199起 | 猫
- 眼评分 9.8
-URL:https://www.gewara.com/detail/503760
-END:VEVENT
-BEGIN:VEVENT
-UID:ff2941427dee91a9@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:舞剧《碧海沧澜》
-LOCATION:上海东方艺术中心
-DESCRIPTION:舞蹈 | 时间：2026.12.04 - 12.06 | 场馆：上海东方艺术中心 | 票价：￥180起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/519356
-END:VEVENT
-BEGIN:VEVENT
-UID:2e1f3b10dc417b0f@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270101
+UID:b9a2ab9246ed0ecf@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T143000
+DTEND;TZID=Asia/Shanghai:20261231T163000
 SUMMARY:限量特惠买一送一丨人民广场脱口秀丨魔脱喜剧丨周一至周日每天三场丨爆笑精品秀解压脱口秀喜剧大会
 LOCATION:魔脱喜剧-人民广场店
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 | 场馆：魔脱喜剧-人民广场店 | 票价：￥5起 | 猫眼评分 9.
- 9
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 14:30 | 场馆：魔脱喜剧-人民广场店 | 票价：￥5起 | 猫
+ 眼评分 9.9
 URL:https://www.gewara.com/detail/509248
 END:VEVENT
 BEGIN:VEVENT
-UID:4cf0fb5858dd19ff@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
+UID:9c3c9cf9451fd4aa@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T143000
+DTEND;TZID=Asia/Shanghai:20261231T163000
+SUMMARY:限量特惠买一送一丨人民广场脱口秀丨魔脱喜剧丨周一至周日每天三场丨爆笑精品秀解压脱口秀喜剧大会
+LOCATION:魔脱喜剧-人民广场店 南京西路388号仙乐斯广场406——人民广场地铁站11号口步行360米
+DESCRIPTION:脱口秀 | 时间：2026.12.07 - 12.31 14:30 | 场馆：魔脱喜剧-人民广场店 南京西路388号仙乐斯广
+ 场406——人民广场地铁站11号口步行360米 | 票价：5.0元起 | 0人参加 1人感兴趣
+URL:https://www.douban.com/event/38074995/
+END:VEVENT
+BEGIN:VEVENT
+UID:a49e5baa67a4cdf3@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261215
 SUMMARY:零距离！互动破案！《暴雨将至2》环境式悬疑剧
 LOCATION:喜梦盒剧场
-DESCRIPTION:话剧 | 时间：2026.12.04 - 12.14 | 场馆：喜梦盒剧场 | 票价：￥198起 | 猫眼评分 9.9
+DESCRIPTION:话剧 | 时间：2026.12.07 - 12.14 | 场馆：喜梦盒剧场 | 票价：￥198起 | 猫眼评分 9.9
 URL:https://www.gewara.com/detail/505375
 END:VEVENT
 BEGIN:VEVENT
-UID:0a7d51c92e72efd5@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261213T213000
-SUMMARY:音乐剧《本杰明‧巴顿奇事》
-LOCATION:上海共舞台
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 12.13 19:30 | 场馆：上海共舞台 | 票价：￥180起 | 猫眼评分
-  9.6
-URL:https://www.gewara.com/detail/437922
-END:VEVENT
-BEGIN:VEVENT
-UID:e4edfc310fbc4f6b@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261204T193000
-DTEND;TZID=Asia/Shanghai:20261213T213000
-SUMMARY:音乐剧《本杰明‧巴顿奇事》
-LOCATION:上海共舞台 延安东路433号
-DESCRIPTION:音乐剧 | 时间：2026.12.04 - 12.13 19:30 | 场馆：上海共舞台 延安东路433号 | 票价：180
- .0元起 | 3人参加 1人感兴趣
-URL:https://www.douban.com/event/37683782/
-END:VEVENT
-BEGIN:VEVENT
-UID:620fea46d22a9510@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270101
-SUMMARY:魔术脱口秀丨超沉浸微剧场「奇遇剧场」沉浸式解压爆笑近景魔术主题秀《旮旯秀》
-LOCATION:魔术旮旯俱乐部
-DESCRIPTION:脱口秀 | 时间：2026.12.04 - 12.31 | 场馆：魔术旮旯俱乐部 | 票价：￥30起 | 猫眼评分 9.8
-URL:https://www.gewara.com/detail/511734
-END:VEVENT
-BEGIN:VEVENT
-UID:42a14edd7a476ff7@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:黄梅戏《名伶余三胜》
-LOCATION:宛平剧院
-DESCRIPTION:戏曲 | 时间：2026.12.04 | 场馆：宛平剧院 | 票价：￥180起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/520130
-END:VEVENT
-BEGIN:VEVENT
-UID:cd336eca4770e1c8@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:2026东方市民音乐会：神奇的管风琴之旅——马丁·施梅丁管风琴音乐会
-LOCATION:上海东方艺术中心
-DESCRIPTION:音乐会 | 时间：2026.12.05 | 场馆：上海东方艺术中心 | 票价：￥50起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/481020
-END:VEVENT
-BEGIN:VEVENT
-UID:56190c8b382b331a@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261205T193000
-DTEND;TZID=Asia/Shanghai:20261206T213000
-SUMMARY:ACE COMBAT 三十周年纪念交响音乐会
-LOCATION:北外滩友邦大剧院 东大名路889号
-DESCRIPTION:音乐会 | 时间：2026.12.05 - 12.06 19:30 | 场馆：北外滩友邦大剧院 东大名路889号 | 票价：
- 180.0元起 | 1人参加 0人感兴趣
-URL:https://www.douban.com/event/38107414/
-END:VEVENT
-BEGIN:VEVENT
-UID:e87406321da1afdb@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:CACG动漫游戏展
-LOCATION:上海环球港B2-同人创作市集·二次元动漫展
-DESCRIPTION:展览 | 时间：2026.12.05 - 12.06 | 场馆：上海环球港B2-同人创作市集·二次元动漫展 | 票价：￥36
- 起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/515670
-END:VEVENT
-BEGIN:VEVENT
-UID:538fbad3cb21481f@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:“多厨狂喜”白金交响乐团音乐会
-LOCATION:上海东方艺术中心
-DESCRIPTION:音乐会 | 时间：2026.12.05 | 场馆：上海东方艺术中心 | 票价：￥99起 | 猫眼评分 9.7
-URL:https://www.gewara.com/detail/517871
-END:VEVENT
-BEGIN:VEVENT
-UID:3eb0b576a3dd9a0f@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270131
-SUMMARY:〈环人广必吃榜〉双女主原创音乐剧《连璧》
-LOCATION:星空间407号·她剧场
-DESCRIPTION:音乐剧 | 时间：2026.12.05 - 2027.01.30 | 场馆：星空间407号·她剧场 | 票价：￥199起 |
-  猫眼评分 9.4
-URL:https://www.gewara.com/detail/396827
-END:VEVENT
-BEGIN:VEVENT
-UID:5809e318cfbc9427@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:《严凤英母团·女驸马 — 安庆黄梅 原味呈现》
-LOCATION:天蟾逸夫舞台
-DESCRIPTION:戏曲 | 时间：2026.12.05 | 场馆：天蟾逸夫舞台 | 票价：￥100起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/493145
-END:VEVENT
-BEGIN:VEVENT
-UID:02e9925a716e8f4c@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:《怪谈 2.0》惊悚悬疑沉浸剧场｜灵异｜反转｜校园
-LOCATION:佑林高中怪谈剧场 西藏南路1号大世界3楼·B2厅
-DESCRIPTION:话剧 | 时间：2026.12.05 - 12.06 15:0 | 场馆：佑林高中怪谈剧场 西藏南路1号大世界3楼·B2厅 
- | 票价：188.0元起 | 2人参加 0人感兴趣
-URL:https://www.douban.com/event/37620651/
-END:VEVENT
-BEGIN:VEVENT
-UID:7151e3f807a86daa@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270104
-SUMMARY:『爆笑互动』【浦东航头店】本地话脱口秀 · 周然专场【银河喜剧】
-LOCATION:GALAXY COMEDY
-DESCRIPTION:脱口秀 | 时间：2026.12.05 - 2027.01.03 | 场馆：GALAXY COMEDY | 票价：￥158起
-  | 猫眼评分 9.8
-URL:https://www.gewara.com/detail/474054
-END:VEVENT
-BEGIN:VEVENT
-UID:9286d3e427efacc6@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270104
-SUMMARY:『爆笑互动』【静安大悦城】上海话脱口秀丨上海人专属 · 笑侃80 · 90【银河喜剧】
-LOCATION:银河喜剧脱口秀-静安大悦城店
-DESCRIPTION:脱口秀 | 时间：2026.12.05 - 2027.01.03 | 场馆：银河喜剧脱口秀-静安大悦城店 | 票价：￥99起
-  | 猫眼评分 9.8
-URL:https://www.gewara.com/detail/360881
-END:VEVENT
-BEGIN:VEVENT
-UID:2428f1fe6d26996b@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261214
-SUMMARY:【39.9元秒杀】开心麻花爆笑舞台剧《飞谎腾达》
-LOCATION:开心麻花剧场-上海南翔印象城MEGA店
-DESCRIPTION:话剧 | 时间：2026.12.05 - 12.13 | 场馆：开心麻花剧场-上海南翔印象城MEGA店 | 票价：￥39.9
- 起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/515560
-END:VEVENT
-BEGIN:VEVENT
-UID:f46ffdd84f8948cc@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270103
-SUMMARY:【全男班街舞舞剧】沉浸式驻场SHOW MUSICAL《洗车行》
-LOCATION:沉浸式全男班流行舞秀<洗车行>叶音导演 星空间
-DESCRIPTION:舞蹈 | 时间：2026.12.05 - 2027.01.02 | 场馆：沉浸式全男班流行舞秀<洗车行>叶音导演 星空间 |
-  票价：￥299起 | 猫眼评分 9.5
-URL:https://www.gewara.com/detail/443853
-END:VEVENT
-BEGIN:VEVENT
-UID:bef50c8e43ffd1d1@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261220
-SUMMARY:【百联西郊】弹琴说书——古琴 on the way
-LOCATION:飞来飞去的棉花糖99号·九坛酒戏剧艺术空间 仙霞西路88号百联西郊购物中心4楼0034
-DESCRIPTION:音乐会 | 时间：2026.12.05 - 12.19 15:0 | 场馆：飞来飞去的棉花糖99号·九坛酒戏剧艺术空间 仙霞
- 西路88号百联西郊购物中心4楼0034 | 票价：120.00元起 | 0人参加 2人感兴趣
-URL:https://www.douban.com/event/37440355/
-END:VEVENT
-BEGIN:VEVENT
-UID:e299c8ae2cef26d5@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261220
-SUMMARY:【百联西郊】沉浸式古琴疗愈体验《黑暗听古琴》
-LOCATION:飞来飞去的棉花糖99号·九坛酒戏剧艺术空间 仙霞西路88号百联西郊购物中心4楼0034
-DESCRIPTION:音乐会 | 时间：2026.12.05 - 12.19 19:0 | 场馆：飞来飞去的棉花糖99号·九坛酒戏剧艺术空间 仙霞
- 西路88号百联西郊购物中心4楼0034 | 票价：120.0元起 | 2人参加 0人感兴趣
-URL:https://www.douban.com/event/37598824/
-END:VEVENT
-BEGIN:VEVENT
-UID:51a74d355b2d2ea5@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261205T193000
-DTEND;TZID=Asia/Shanghai:20261212T213000
-SUMMARY:【颜值剧场|周末好去处】开心麻花超养眼爆笑喜剧《空降未婚妻》
-LOCATION:开心麻花L空间 翔殷路1099号合生汇综合广场B1城市集市
-DESCRIPTION:话剧 | 时间：2026.12.05 - 12.12 19:30 | 场馆：开心麻花L空间 翔殷路1099号合生汇综合广场B
- 1城市集市 | 票价：99.0元起 | 1人参加 0人感兴趣
-URL:https://www.douban.com/event/37611107/
-END:VEVENT
-BEGIN:VEVENT
-UID:c3bb6c38999c89b9@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:互动魔术秀《魔法段子铺》
-LOCATION:九棵树（上海）未来艺术中心
-DESCRIPTION:戏曲 | 时间：2026.12.05 | 场馆：九棵树（上海）未来艺术中心 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/518319
-END:VEVENT
-BEGIN:VEVENT
-UID:902152d898bd7dbc@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270125
-SUMMARY:古影沉浸式互动游戏剧场 《1941·新和医院》
-LOCATION:古影沉浸式互动游戏剧场 《1941·新和医院》
-DESCRIPTION:展览 | 时间：2026.12.05 - 2027.01.24 | 场馆：古影沉浸式互动游戏剧场 《1941·新和医院》 |
-  票价：￥696起 | 猫眼评分 9.5
-URL:https://www.gewara.com/detail/382799
-END:VEVENT
-BEGIN:VEVENT
-UID:ca2e66462b6b64eb@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270102
-SUMMARY:奇妙嘿夜“爱乐之城”“自由探戈”世界影视作品曲目LALALAND钢琴&小提琴&大提琴演奏
-LOCATION:【奇妙嘿夜】-精品烛光音乐会
-DESCRIPTION:音乐会 | 时间：2026.12.05 - 2027.01.01 | 场馆：【奇妙嘿夜】-精品烛光音乐会 | 票价：￥98起
-  | 猫眼评分 9.8
-URL:https://www.gewara.com/detail/521569
-END:VEVENT
-BEGIN:VEVENT
-UID:dfbc981f7f9c716a@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270102
-SUMMARY:奇妙嘿夜烛光音乐会“海上钢琴师”&“汉斯季默”曲目钢琴&小提琴&大提琴三重奏百年历史建筑主题
-LOCATION:【奇妙嘿夜】-精品烛光音乐会
-DESCRIPTION:音乐会 | 时间：2026.12.05 - 2027.01.01 | 场馆：【奇妙嘿夜】-精品烛光音乐会 | 票价：￥98起
-  | 猫眼评分 9.9
-URL:https://www.gewara.com/detail/521582
-END:VEVENT
-BEGIN:VEVENT
-UID:8fce772dc980b63c@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261205T191500
-DTEND;TZID=Asia/Shanghai:20261205T211500
-SUMMARY:无声之声——张楚晗音画钢琴独奏音乐会
-LOCATION:上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路)
-DESCRIPTION:音乐会 | 时间：2026.12.05 19:15 | 场馆：上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 
- | 票价：80.0元起 | 1人参加 0人感兴趣
-URL:https://www.douban.com/event/38137205/
-END:VEVENT
-BEGIN:VEVENT
-UID:520efba85dbababd@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:昆剧《牡丹亭》
-LOCATION:兰心大戏院
-DESCRIPTION:戏曲 | 时间：2026.12.05 | 场馆：兰心大戏院 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/503208
-END:VEVENT
-BEGIN:VEVENT
-UID:e24fa8895e62f0e3@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261205T194500
-DTEND;TZID=Asia/Shanghai:20261205T214500
-SUMMARY:未来大师：巴赫×苏轼 跨时空的邂逅——匡俊宏吉他独奏音乐会
-LOCATION:上海东方艺术中心 丁香路425号(近世纪大道)
-DESCRIPTION:音乐会 | 时间：2026.12.05 19:45 | 场馆：上海东方艺术中心 丁香路425号(近世纪大道) | 票价：80
- .0元起 | 0人参加 1人感兴趣
-URL:https://www.douban.com/event/37645274/
-END:VEVENT
-BEGIN:VEVENT
-UID:447ba5455cdd0e46@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261226
-SUMMARY:沉浸式越剧《牡丹亭》｜海上梨园驻场版
-LOCATION:豫园·海上梨园
-DESCRIPTION:戏曲 | 时间：2026.12.05 - 12.25 | 场馆：豫园·海上梨园 | 票价：￥199起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/520713
-END:VEVENT
-BEGIN:VEVENT
-UID:f8bae8b90e739928@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261205T193000
-DTEND;TZID=Asia/Shanghai:20261205T213000
-SUMMARY:海之花王添翼邓丽君金曲演唱会
-LOCATION:宛平剧院 中山南二路859号
-DESCRIPTION:音乐会 | 时间：2026.12.05 19:30 | 场馆：宛平剧院 中山南二路859号 | 票价：120.0元起 | 0
- 人参加 1人感兴趣
-URL:https://www.douban.com/event/37881894/
-END:VEVENT
-BEGIN:VEVENT
-UID:04b3dfb8e0b83b4e@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:海派新喜剧《欢乐三抢一》
-LOCATION:上海保利云间剧院
-DESCRIPTION:戏曲 | 时间：2026.12.05 | 场馆：上海保利云间剧院 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/507812
-END:VEVENT
-BEGIN:VEVENT
-UID:283222e4a0c2c6ae@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:滑稽舞台剧《72国房客》
-LOCATION:临港演艺中心
-DESCRIPTION:戏曲 | 时间：2026.12.05 | 场馆：临港演艺中心 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/514537
-END:VEVENT
-BEGIN:VEVENT
-UID:1b4189ec62aae6de@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270104
-SUMMARY:耿子博导演作品 环境式沉浸舞蹈剧场《九尾古董店》
-LOCATION:环境式沉浸舞蹈剧场《九尾古董店》
-DESCRIPTION:舞蹈 | 时间：2026.12.05 - 2027.01.03 | 场馆：环境式沉浸舞蹈剧场《九尾古董店》 | 票价：￥20
- 0起 | 猫眼评分 9.5
-URL:https://www.gewara.com/detail/381114
-END:VEVENT
-BEGIN:VEVENT
-UID:04cb85da0440108b@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261205T143000
-DTEND;TZID=Asia/Shanghai:20270103T163000
+UID:7c24afb3b6a8dda6@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261207T193000
+DTEND;TZID=Asia/Shanghai:20270103T213000
 SUMMARY:音乐剧《时光代理人》
 LOCATION:【时光剧场】音乐剧《时光代理人》 西藏南路一号大世界二楼E厅
-DESCRIPTION:音乐剧 | 时间：2026.12.05 - 2027.01.03 14:30 | 场馆：【时光剧场】音乐剧《时光代理人》 西
+DESCRIPTION:音乐剧 | 时间：2026.12.07 - 2027.01.03 19:30 | 场馆：【时光剧场】音乐剧《时光代理人》 西
  藏南路一号大世界二楼E厅 | 票价：299.00元起 | 8人参加 8人感兴趣
 URL:https://www.douban.com/event/36314185/
 END:VEVENT
 BEGIN:VEVENT
-UID:44b6628f7ca2a697@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20270125
-SUMMARY:【跨年场99元特惠】环境式原创音乐剧《梅尔泉 Mute Spring》
-LOCATION:星空间63号·叙界空间
-DESCRIPTION:音乐剧 | 时间：2026.12.06 - 2027.01.24 | 场馆：星空间63号·叙界空间 | 票价：￥99起 | 
- 猫眼评分 9.3
-URL:https://www.gewara.com/detail/428876
+UID:5a31124afee71c78@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:DRUMK男团沉浸式舞剧《M境》
+LOCATION:北外滩友邦大剧院
+DESCRIPTION:舞蹈 | 时间：2026.12.08 | 场馆：北外滩友邦大剧院 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/514155
 END:VEVENT
 BEGIN:VEVENT
-UID:0083dcd7f2c58243@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261206T143000
-DTEND;TZID=Asia/Shanghai:20261206T163000
-SUMMARY:一个人的古典——叙事的焰火安娜·盖纽申涅钢琴独奏音乐会
+UID:ee2f9f50a3915642@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261208T193000
+DTEND;TZID=Asia/Shanghai:20270103T213000
+SUMMARY:Norah/71/油百万领衔 普通话/沪语/英文脱口秀 by SpicyComedy
+LOCATION:SpicyComedy-新天地时尚一期店
+DESCRIPTION:脱口秀 | 时间：2026.12.08 - 2027.01.03 19:30 | 场馆：SpicyComedy-新天地时尚一
+ 期店 | 票价：￥120起 | 猫眼评分 9.8
+URL:https://www.gewara.com/detail/385818
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2ca813a60f3747@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261208T193000
+DTEND;TZID=Asia/Shanghai:20270103T213000
+SUMMARY:Norah/71/油百万领衔 普通话/沪语/英文脱口秀 by SpicyComedy
+LOCATION:SpicyComedy-新天地时尚一期店 兴业路123弄6-7号3层南里食集北区14号
+DESCRIPTION:脱口秀 | 时间：2026.12.08 - 2027.01.03 19:30 | 场馆：SpicyComedy-新天地时尚一
+ 期店 兴业路123弄6-7号3层南里食集北区14号 | 票价：120.0元起 | 13人参加 22人感兴趣
+URL:https://www.douban.com/event/36977803/
+END:VEVENT
+BEGIN:VEVENT
+UID:5341c220cdc5ff38@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270103
+SUMMARY:【全男班街舞舞剧】沉浸式驻场SHOW MUSICAL《洗车行》
+LOCATION:沉浸式全男班流行舞秀<洗车行>叶音导演 星空间
+DESCRIPTION:舞蹈 | 时间：2026.12.08 - 2027.01.02 | 场馆：沉浸式全男班流行舞秀<洗车行>叶音导演 星空间 |
+  票价：￥299起 | 猫眼评分 9.5
+URL:https://www.gewara.com/detail/443853
+END:VEVENT
+BEGIN:VEVENT
+UID:be76a3152bf8632d@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270201
+SUMMARY:原创爆笑奇幻音乐剧《邦尼帮你》-来音乐剧的现场过生日吧
+LOCATION:邦尼剧场
+DESCRIPTION:音乐剧 | 时间：2026.12.08 - 2027.01.31 | 场馆：邦尼剧场 | 票价：￥199起 | 猫眼评分 9
+ .9
+URL:https://www.gewara.com/detail/467399
+END:VEVENT
+BEGIN:VEVENT
+UID:7c0b30e749369093@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261208T193000
+DTEND;TZID=Asia/Shanghai:20261227T213000
+SUMMARY:原版音乐剧《剧院魅影》四十周年上海告别季
+LOCATION:上海大剧院
+DESCRIPTION:音乐剧 | 时间：2026.12.08 - 12.27 19:30 | 场馆：上海大剧院 | 票价：￥380起 | 猫眼评分
+  0.0
+URL:https://www.gewara.com/detail/479752
+END:VEVENT
+BEGIN:VEVENT
+UID:4bbcf1ef9233e190@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261208T193000
+DTEND;TZID=Asia/Shanghai:20261227T213000
+SUMMARY:原版音乐剧《剧院魅影》四十周年上海告别季
 LOCATION:上海大剧院 南京东路街道人民大道300号(近人民广场)
-DESCRIPTION:音乐会 | 时间：2026.12.06 14:30 | 场馆：上海大剧院 南京东路街道人民大道300号(近人民广场) | 票
- 价：100.0元起 | 2人参加 0人感兴趣
-URL:https://www.douban.com/event/38046641/
+DESCRIPTION:音乐剧 | 时间：2026.12.08 - 12.27 19:30 | 场馆：上海大剧院 南京东路街道人民大道300号(近人
+ 民广场) | 票价：280.0元起 | 4人参加 15人感兴趣
+URL:https://www.douban.com/event/37858471/
 END:VEVENT
 BEGIN:VEVENT
-UID:e07a389358b6f189@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:中国建设银行嘉定支行艺术普及 善建者行·月月有戏 婺剧《三打白骨精》
-LOCATION:上海保利大剧院
-DESCRIPTION:戏曲 | 时间：2026.12.06 | 场馆：上海保利大剧院 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/516109
+UID:58bf1b556a4ee637@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261208T193000
+DTEND;TZID=Asia/Shanghai:20261209T213000
+SUMMARY:德语原版音乐剧《路德维希二世：国王归来》
+LOCATION:上海文化广场 复兴中路597号
+DESCRIPTION:音乐剧 | 时间：2026.12.08 - 12.09 19:30 | 场馆：上海文化广场 复兴中路597号 | 票价：28
+ 0.0元起 | 8人参加 1人感兴趣
+URL:https://www.douban.com/event/37902200/
 END:VEVENT
 BEGIN:VEVENT
-UID:d998c11e0a248490@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;TZID=Asia/Shanghai:20261206T193000
-DTEND;TZID=Asia/Shanghai:20261206T213000
-SUMMARY:亚历山大·康托洛夫钢琴独奏音乐会
-LOCATION:凯迪拉克-上海音乐厅 延安东路523号(近西藏南路)
-DESCRIPTION:音乐会 | 时间：2026.12.06 19:30 | 场馆：凯迪拉克-上海音乐厅 延安东路523号(近西藏南路) | 票价
- ：180.0元起 | 2人参加 0人感兴趣
-URL:https://www.douban.com/event/38108296/
+UID:a783ee3e5623e608@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270101
+SUMMARY:歌剧幻境——巴黎歌剧院沉浸式VR体验
+LOCATION:上海大歌剧院
+DESCRIPTION:展览 | 时间：2026.12.08 - 12.31 | 场馆：上海大歌剧院 | 票价：￥138起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/521006
+END:VEVENT
+BEGIN:VEVENT
+UID:04d12dd74f315edd@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270201
+SUMMARY:沉浸式原创音乐剧《冈格尼尔》
+LOCATION:星空间25号·临窗小剧场
+DESCRIPTION:音乐剧 | 时间：2026.12.08 - 2027.01.31 | 场馆：星空间25号·临窗小剧场 | 票价：￥199起 
+ | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/501047
+END:VEVENT
+BEGIN:VEVENT
+UID:1a66aad2c6268e92@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261208T193000
+DTEND;TZID=Asia/Shanghai:20261213T213000
+SUMMARY:音乐剧《本杰明‧巴顿奇事》
+LOCATION:上海共舞台
+DESCRIPTION:音乐剧 | 时间：2026.12.08 - 12.13 19:30 | 场馆：上海共舞台 | 票价：￥180起 | 猫眼评分
+  9.6
+URL:https://www.gewara.com/detail/437922
+END:VEVENT
+BEGIN:VEVENT
+UID:70a702c5ee07a222@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261208T193000
+DTEND;TZID=Asia/Shanghai:20261213T213000
+SUMMARY:音乐剧《本杰明‧巴顿奇事》
+LOCATION:上海共舞台 延安东路433号
+DESCRIPTION:音乐剧 | 时间：2026.12.08 - 12.13 19:30 | 场馆：上海共舞台 延安东路433号 | 票价：180
+ .0元起 | 3人参加 1人感兴趣
+URL:https://www.douban.com/event/37683782/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a86245e19c0069e@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:2026上海国际医药化工设备及技术展览会
+LOCATION:上海浦东新国博览中心
+DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 08:0 | 场馆：上海浦东新国博览中心 | 票价：免费 | 1人参加
+  0人感兴趣
+URL:https://www.douban.com/event/38034975/
+END:VEVENT
+BEGIN:VEVENT
+UID:2486084fe1925ce2@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:2026上海国际工业余热回收利用技术创新展览会
+LOCATION:上海浦东新国博览中心
+DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 08:0 | 场馆：上海浦东新国博览中心 | 票价：免费 | 1人参加
+  0人感兴趣
+URL:https://www.douban.com/event/38034968/
 END:VEVENT
 BEGIN:VEVENT
 UID:85f97ff93f0a004d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261212
 SUMMARY:2026上海国际智能安防展览会-ISE安博会
@@ -1582,8 +1047,19 @@ DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 06:0 | 场馆：上海新国际
 URL:https://www.douban.com/event/37679076/
 END:VEVENT
 BEGIN:VEVENT
+UID:fee8de5b994e55b8@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:2026全球智能家居展暨上海国际智能家居展览会
+LOCATION:上海浦东新国博览中心
+DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 08:0 | 场馆：上海浦东新国博览中心 | 票价：免费 | 1人参加
+  0人感兴趣
+URL:https://www.douban.com/event/38035039/
+END:VEVENT
+BEGIN:VEVENT
 UID:894eee746132d80d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261212
 SUMMARY:2026全球消费电子展暨上海国际消费电子及家电展览会
@@ -1593,8 +1069,19 @@ DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 08:0 | 场馆：上海浦东新
 URL:https://www.douban.com/event/38035040/
 END:VEVENT
 BEGIN:VEVENT
+UID:013ca5a2a26e2efe@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:2026全球物联网大会暨上海国际物联网产业生态博览会-物联网展
+LOCATION:上海浦东新国博览中心
+DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 08:0 | 场馆：上海浦东新国博览中心 | 票价：免费 | 1人参加
+  0人感兴趣
+URL:https://www.douban.com/event/38035053/
+END:VEVENT
+BEGIN:VEVENT
 UID:58fc271055edd625@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;TZID=Asia/Shanghai:20261209T103000
 DTEND;TZID=Asia/Shanghai:20261230T123000
 SUMMARY:Fotografiska展览通票 | 周三爵士之夜
@@ -1605,7 +1092,7 @@ URL:https://www.gewara.com/detail/384912
 END:VEVENT
 BEGIN:VEVENT
 UID:10d24ac90ad6d97f@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;TZID=Asia/Shanghai:20261209T103000
 DTEND;TZID=Asia/Shanghai:20261230T123000
 SUMMARY:Fotografiska展览通票 | 周三爵士之夜
@@ -1615,29 +1102,213 @@ DESCRIPTION:展览 | 时间：2026.12.09 - 12.30 10:30 | 场馆：Fotografiska�
 URL:https://www.douban.com/event/36976894/
 END:VEVENT
 BEGIN:VEVENT
-UID:47d35b848359f8c9@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:bbf64d81ff88a3fb@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261209T193000
+DTEND;TZID=Asia/Shanghai:20261213T213000
+SUMMARY:SNH48 星梦剧院公演
+LOCATION:SNH48星梦剧院 嘉兴路267号(近哈尔滨路)
+DESCRIPTION:音乐会 | 时间：2026.12.09 - 12.13 19:30 | 场馆：SNH48星梦剧院 嘉兴路267号(近哈尔滨路
+ ) | 票价：118.00元起 | 9人参加 9人感兴趣
+URL:https://www.douban.com/event/37630552/
+END:VEVENT
+BEGIN:VEVENT
+UID:fce654e217b20bf5@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261209T193000
+DTEND;TZID=Asia/Shanghai:20261220T213000
+SUMMARY:【上海必玩】惊悚鬼混沉浸式《开关SWITCH》
+LOCATION:惊悚鬼混沉浸式笑场《开关SWITCH》
+DESCRIPTION:展览 | 时间：2026.12.09 - 12.20 19:30 | 场馆：惊悚鬼混沉浸式笑场《开关SWITCH》 | 票价
+ ：￥98起 | 猫眼评分 9.6
+URL:https://www.gewara.com/detail/395150
+END:VEVENT
+BEGIN:VEVENT
+UID:cd261a49040f6b7f@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261209T193000
+DTEND;TZID=Asia/Shanghai:20261220T213000
+SUMMARY:【上海必玩】惊悚鬼混沉浸式《开关SWITCH》
+LOCATION:惊悚鬼混沉浸式笑场《开关SWITCH》 西藏南路1号上海大世界2楼·B厅
+DESCRIPTION:展览 | 时间：2026.12.09 - 12.20 19:30 | 场馆：惊悚鬼混沉浸式笑场《开关SWITCH》 西藏南路
+ 1号上海大世界2楼·B厅 | 票价：98.00元起 | 0人参加 4人感兴趣
+URL:https://www.douban.com/event/37473296/
+END:VEVENT
+BEGIN:VEVENT
+UID:040d2f85a617478c@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270201
+SUMMARY:【千场沉浸 入沪必看】罗生门悬疑音乐剧《FLAMES火焰》｜钢琴大提琴现场live伴奏
+LOCATION:缪时客·月光下小剧场
+DESCRIPTION:音乐剧 | 时间：2026.12.09 - 2027.01.31 | 场馆：缪时客·月光下小剧场 | 票价：￥199起 | 
+ 猫眼评分 9.6
+URL:https://www.gewara.com/detail/488204
+END:VEVENT
+BEGIN:VEVENT
+UID:7faa779c51aadb69@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270104
+SUMMARY:【奇幻·治愈】原创音乐剧《The Whisper》（再一次听见）
+LOCATION:星空间36号·SPACE Y·耶比剧场
+DESCRIPTION:音乐剧 | 时间：2026.12.09 - 2027.01.03 | 场馆：星空间36号·SPACE Y·耶比剧场 | 票价
+ ：￥199起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/516728
+END:VEVENT
+BEGIN:VEVENT
+UID:dd2f78d80d05590b@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270101
+SUMMARY:【年度金奖】高口碑必看!环境式光影艺术悬疑剧《禁忌的色彩》
+LOCATION:RAYGAME CLUB·剧场
+DESCRIPTION:话剧 | 时间：2026.12.09 - 12.31 | 场馆：RAYGAME CLUB·剧场 | 票价：￥131.6起 |
+  猫眼评分 9.7
+URL:https://www.gewara.com/detail/391445
+END:VEVENT
+BEGIN:VEVENT
+UID:4fbfb576955a8f37@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270104
+SUMMARY:【收官最后5周】浸入式音乐秀《双城之战》Immersive Arcane
+LOCATION:浸入式音乐秀《双城之战》Immersive Arcane
+DESCRIPTION:话剧 | 时间：2026.12.09 - 2027.01.03 | 场馆：浸入式音乐秀《双城之战》Immersive Arc
+ ane | 票价：￥380起 | 猫眼评分 9.7
+URL:https://www.gewara.com/detail/455744
+END:VEVENT
+BEGIN:VEVENT
+UID:9ee30afbcad91c7e@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261209T193000
+DTEND;TZID=Asia/Shanghai:20261213T213000
+SUMMARY:【美国林肯爵士中心大师季】格莱美获奖拉丁爵士·Zaccai Curtis四重奏
+LOCATION:林肯爵士乐上海中心 Jazz at Lincoln Center Shanghai 南京东路139号4楼401一402
+DESCRIPTION:音乐会 | 时间：2026.12.09 - 12.13 19:30 | 场馆：林肯爵士乐上海中心 Jazz at Linco
+ ln Center Shanghai 南京东路139号4楼401一402 | 票价：220.0元起 | 1人参加 0人感兴趣
+URL:https://www.douban.com/event/38158689/
+END:VEVENT
+BEGIN:VEVENT
+UID:2019e12c2e52e31b@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270125
+SUMMARY:【跨年场99元特惠】环境式原创音乐剧《梅尔泉 Mute Spring》
+LOCATION:星空间63号·叙界空间
+DESCRIPTION:音乐剧 | 时间：2026.12.09 - 2027.01.24 | 场馆：星空间63号·叙界空间 | 票价：￥99起 | 
+ 猫眼评分 9.3
+URL:https://www.gewara.com/detail/428876
+END:VEVENT
+BEGIN:VEVENT
+UID:909bed737624bde5@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270104
+SUMMARY:【魔都必打卡|五周年庆】四周年狂欢5折起！开心麻花喜剪吹沉浸剧场《疯狂理发店》
+LOCATION:疯狂理发店-开心麻花喜剪吹沉浸剧场
+DESCRIPTION:话剧 | 时间：2026.12.09 - 2027.01.03 | 场馆：疯狂理发店-开心麻花喜剪吹沉浸剧场 | 票价：￥1
+ 80起 | 猫眼评分 9.3
+URL:https://www.gewara.com/detail/452968
+END:VEVENT
+BEGIN:VEVENT
+UID:47d35b848359f8c9@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261209T193000
+DTEND;TZID=Asia/Shanghai:20261218T213000
 SUMMARY:圣彼得堡艾夫曼芭蕾舞团《罪与罚》《叶甫盖尼·奥涅金》《安娜·卡列尼娜》三部曲
 LOCATION:上海大歌剧院
-DESCRIPTION:舞蹈 | 时间：2026.12.09 - 12.18 | 场馆：上海大歌剧院 | 票价：￥180起 | 猫眼评分 0.0
+DESCRIPTION:舞蹈 | 时间：2026.12.09 - 12.18 19:30 | 场馆：上海大歌剧院 | 票价：￥180起 | 猫眼评分
+  0.0
 URL:https://www.gewara.com/detail/517119
 END:VEVENT
 BEGIN:VEVENT
+UID:1603a9b4567be133@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261209T193000
+DTEND;TZID=Asia/Shanghai:20261218T213000
+SUMMARY:圣彼得堡艾夫曼芭蕾舞团《罪与罚》《叶甫盖尼·奥涅金》《安娜·卡列尼娜》三部曲
+LOCATION:上海大歌剧院 上钢新村街道世博文化公园内
+DESCRIPTION:话剧 | 时间：2026.12.09 - 12.18 19:30 | 场馆：上海大歌剧院 上钢新村街道世博文化公园内 | 票
+ 价：180.0元起 | 1人参加 1人感兴趣
+URL:https://www.douban.com/event/38148289/
+END:VEVENT
+BEGIN:VEVENT
+UID:c69f0c981e58c8b5@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261228
+SUMMARY:开心麻花惊怂悬疑喜剧《出马》
+LOCATION:虹桥艺术中心
+DESCRIPTION:话剧 | 时间：2026.12.09 - 12.27 | 场馆：虹桥艺术中心 | 票价：￥180起 | 猫眼评分 9.7
+URL:https://www.gewara.com/detail/519023
+END:VEVENT
+BEGIN:VEVENT
+UID:a8e4fcf1199adef2@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261221
+SUMMARY:开心麻花爆笑奇谈大戏《开心聊斋·三生PLUS》
+LOCATION:上海艺海剧院
+DESCRIPTION:话剧 | 时间：2026.12.09 - 12.20 | 场馆：上海艺海剧院 | 票价：￥80起 | 猫眼评分 9.3
+URL:https://www.gewara.com/detail/516081
+END:VEVENT
+BEGIN:VEVENT
+UID:018bb1d1d1abdd69@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261209T193000
+DTEND;TZID=Asia/Shanghai:20261209T213000
+SUMMARY:扬·利谢茨基钢琴独奏音乐会
+LOCATION:上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路)
+DESCRIPTION:音乐会 | 时间：2026.12.09 19:30 | 场馆：上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 
+ | 票价：180.0元起 | 1人参加 0人感兴趣
+URL:https://www.douban.com/event/38077013/
+END:VEVENT
+BEGIN:VEVENT
 UID:24e299d8e332d02a@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;TZID=Asia/Shanghai:20261209T073000
 DTEND;TZID=Asia/Shanghai:20261211T093000
 SUMMARY:欢迎访问:2026上海机器人全产业链大会-报名通道
 LOCATION:上海新国际博览中心
-DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 07:30 | 场馆：上海新国际博览中心 | 票价：免费 | 4人参加
+DESCRIPTION:展览 | 时间：2026.12.09 - 12.11 07:30 | 场馆：上海新国际博览中心 | 票价：免费 | 6人参加
   0人感兴趣
 URL:https://www.douban.com/event/38001606/
 END:VEVENT
 BEGIN:VEVENT
+UID:eea6bc91f2c7469b@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:沪剧《抢亲奇缘》
+LOCATION:天蟾逸夫舞台
+DESCRIPTION:戏曲 | 时间：2026.12.09 | 场馆：天蟾逸夫舞台 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/512459
+END:VEVENT
+BEGIN:VEVENT
+UID:0651e561cee3915f@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261211
+SUMMARY:舞剧《五星出东方》
+LOCATION:大零号湾文化艺术中心
+DESCRIPTION:舞蹈 | 时间：2026.12.09 - 12.10 | 场馆：大零号湾文化艺术中心 | 票价：￥100起 | 猫眼评分 0
+ .0
+URL:https://www.gewara.com/detail/506918
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1058199494aaf4@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261213
+SUMMARY:趣听喜剧｜爆笑盲盒脱口秀 12月
+LOCATION:上海西岸大剧院
+DESCRIPTION:脱口秀 | 时间：2026.12.09 - 12.12 | 场馆：上海西岸大剧院 | 票价：￥0起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/522440
+END:VEVENT
+BEGIN:VEVENT
 UID:fc9e242d1ac39649@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;TZID=Asia/Shanghai:20261210T193000
 DTEND;TZID=Asia/Shanghai:20270102T213000
 SUMMARY:「71特别秀」沪语/普通话脱口秀•SpicyComedy
@@ -1648,7 +1319,7 @@ URL:https://www.gewara.com/detail/417820
 END:VEVENT
 BEGIN:VEVENT
 UID:1c92069309b497f1@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;TZID=Asia/Shanghai:20261210T193000
 DTEND;TZID=Asia/Shanghai:20270102T213000
 SUMMARY:「71特别秀」沪语/普通话脱口秀•SpicyComedy
@@ -1659,7 +1330,7 @@ URL:https://www.douban.com/event/37756152/
 END:VEVENT
 BEGIN:VEVENT
 UID:46f3b0cf109015c9@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270301
 SUMMARY:「ART SHANGHAI 欧洲国家珍藏展」情以载物：法国宫廷御窑塞弗尔的求臻之旅，1740-1900
@@ -1670,7 +1341,7 @@ URL:https://www.gewara.com/detail/522487
 END:VEVENT
 BEGIN:VEVENT
 UID:7629da0861a4376a@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261213
 SUMMARY:孟川脱口秀专场《好不好》｜快乐共暖出品@上海
@@ -1679,8 +1350,19 @@ DESCRIPTION:脱口秀 | 时间：2026.12.10 - 12.12 | 场馆：美琪大戏院 |
 URL:https://www.gewara.com/detail/518745
 END:VEVENT
 BEGIN:VEVENT
+UID:c8d7ca3570f90a99@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261210T193000
+DTEND;TZID=Asia/Shanghai:20261231T213000
+SUMMARY:玫瑰奇迹·沉浸式近景魔术秀！Jason·林冠廷·饼饼·Laurn专场！见证奇迹！相约浪漫！
+LOCATION:玫瑰奇迹·沉浸式魔术剧场 徐家汇路268号Luone凯德晶萃广场L5-13
+DESCRIPTION:脱口秀 | 时间：2026.12.10 - 12.31 19:30 | 场馆：玫瑰奇迹·沉浸式魔术剧场 徐家汇路268号Lu
+ one凯德晶萃广场L5-13 | 票价：218.00元 | 2人参加 1人感兴趣
+URL:https://www.douban.com/event/37593360/
+END:VEVENT
+BEGIN:VEVENT
 UID:ecb39c59bc89da33@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270101
 SUMMARY:71/Norah领衔 精选脱口秀拼盘 by SpicyComedy
@@ -1690,8 +1372,18 @@ DESCRIPTION:脱口秀 | 时间：2026.12.11 - 12.31 | 场馆：SpicyComedy-滨�
 URL:https://www.gewara.com/detail/431629
 END:VEVENT
 BEGIN:VEVENT
+UID:a6de5159b47b8486@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:《权力的游戏》超燃史诗冬日交响音乐会
+LOCATION:上海东方艺术中心
+DESCRIPTION:音乐会 | 时间：2026.12.11 | 场馆：上海东方艺术中心 | 票价：￥100起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/509536
+END:VEVENT
+BEGIN:VEVENT
 UID:988917e42b9d63b9@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270101
 SUMMARY:【热8嘎三五】沪语互动秀｜肆笑喜剧@南京东路店
@@ -1701,18 +1393,73 @@ DESCRIPTION:脱口秀 | 时间：2026.12.11 - 12.31 | 场馆：肆笑喜剧脱�
 URL:https://www.gewara.com/detail/465311
 END:VEVENT
 BEGIN:VEVENT
-UID:7a60f73732eba591@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:7e0d35ac5ebcca12@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261211T191500
+DTEND;TZID=Asia/Shanghai:20261211T211500
+SUMMARY:上交室内乐 4：风与键的编年史丨上海交响乐团音乐季
+LOCATION:上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路)
+DESCRIPTION:音乐会 | 时间：2026.12.11 19:15 | 场馆：上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 
+ | 票价：120.0元 | 1人参加 0人感兴趣
+URL:https://www.douban.com/event/37899875/
+END:VEVENT
+BEGIN:VEVENT
+UID:97cbc684a3f323c8@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270101
+SUMMARY:原创沉浸式荒诞音乐剧《破墙》
+LOCATION:星空间129号·夭蛾剧场
+DESCRIPTION:音乐剧 | 时间：2026.12.11 - 12.31 | 场馆：星空间129号·夭蛾剧场 | 票价：￥159.2起 | 猫
+ 眼评分 8.8
+URL:https://www.gewara.com/detail/451677
+END:VEVENT
+BEGIN:VEVENT
+UID:c6f51c747a6e687a@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
-SUMMARY:国风奇幻舞剧《上元诀》
-LOCATION:人民大舞台
-DESCRIPTION:舞蹈 | 时间：2026.12.11 - 12.13 | 场馆：人民大舞台 | 票价：￥144起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/520404
+SUMMARY:开心麻花2026新喜剧秀《爆打人生四格》
+LOCATION:开心麻花 I 空间
+DESCRIPTION:脱口秀 | 时间：2026.12.11 - 12.13 | 场馆：开心麻花 I 空间 | 票价：￥139.04起 | 猫眼评
+ 分 9.7
+URL:https://www.gewara.com/detail/517641
+END:VEVENT
+BEGIN:VEVENT
+UID:ef4fbfb96b2fc2f9@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261211T193000
+DTEND;TZID=Asia/Shanghai:20261213T213000
+SUMMARY:开心麻花首部惊悚爆笑戏剧《开心聊斋·三生沉浸版》
+LOCATION:开心麻花大三角剧场 龙腾大道2266号GateM西岸梦中心7栋3楼
+DESCRIPTION:话剧 | 时间：2026.12.11 - 12.13 19:30 | 场馆：开心麻花大三角剧场 龙腾大道2266号GateM
+ 西岸梦中心7栋3楼 | 票价：180.0元起 | 1人参加 1人感兴趣
+URL:https://www.douban.com/event/37792831/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e477619e9a9e5b8@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261211T193000
+DTEND;TZID=Asia/Shanghai:20261211T213000
+SUMMARY:斯蒂芬·霍夫钢琴独奏音乐会
+LOCATION:凯迪拉克-上海音乐厅 延安东路523号(近西藏南路)
+DESCRIPTION:音乐会 | 时间：2026.12.11 19:30 | 场馆：凯迪拉克-上海音乐厅 延安东路523号(近西藏南路) | 票价
+ ：80.0元起 | 1人参加 0人感兴趣
+URL:https://www.douban.com/event/38099693/
+END:VEVENT
+BEGIN:VEVENT
+UID:134135b88b16bdf1@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:越剧《皇帝告状》
+LOCATION:天蟾逸夫舞台
+DESCRIPTION:戏曲 | 时间：2026.12.11 | 场馆：天蟾逸夫舞台 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/521628
 END:VEVENT
 BEGIN:VEVENT
 UID:02d902923cfd0ba5@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:DDK剧团喜剧专场｜全国巡演第一站｜上海站
@@ -1722,7 +1469,7 @@ URL:https://www.gewara.com/detail/517669
 END:VEVENT
 BEGIN:VEVENT
 UID:446b52ab31ce7f85@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:“上海阿婆”—舒悦滑稽专场
@@ -1731,18 +1478,19 @@ DESCRIPTION:戏曲 | 时间：2026.12.12 | 场馆：兰心大戏院 | 票价：�
 URL:https://www.gewara.com/detail/515243
 END:VEVENT
 BEGIN:VEVENT
-UID:24e056585ae2b2e1@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:e0f310a6540e0612@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:《维也纳－柏林爱乐音乐家合奏团音乐会》
-LOCATION:上海大歌剧院
-DESCRIPTION:音乐会 | 时间：2026.12.12 | 场馆：上海大歌剧院 | 票价：￥280起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/518418
+DTEND;VALUE=DATE:20270131
+SUMMARY:〈环人广必吃榜〉双女主原创音乐剧《连璧》
+LOCATION:星空间407号·她剧场
+DESCRIPTION:音乐剧 | 时间：2026.12.12 - 2027.01.30 | 场馆：星空间407号·她剧场 | 票价：￥199起 |
+  猫眼评分 9.4
+URL:https://www.gewara.com/detail/396827
 END:VEVENT
 BEGIN:VEVENT
 UID:78af50ed0018bab9@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270102
 SUMMARY:「Norah's Spicy Show•辣手秀」英文/沪语脱口秀•SpicyComedy特别秀
@@ -1753,7 +1501,7 @@ URL:https://www.gewara.com/detail/514467
 END:VEVENT
 BEGIN:VEVENT
 UID:43c821325c45a5c9@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261227
 SUMMARY:「一人一首成名曲」超燃回忆杀丨带爸妈听老歌丨80年代沉浸式音乐现场丨怀旧金曲丨新天地必看《时光唱片》
@@ -1763,8 +1511,30 @@ DESCRIPTION:音乐会 | 时间：2026.12.12 - 12.26 | 场馆：高笑喜剧·New
 URL:https://www.gewara.com/detail/499385
 END:VEVENT
 BEGIN:VEVENT
+UID:1024c484c5d9a01b@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270104
+SUMMARY:『爆笑互动』【浦东航头店】本地话脱口秀 · 周然专场【银河喜剧】
+LOCATION:GALAXY COMEDY
+DESCRIPTION:脱口秀 | 时间：2026.12.12 - 2027.01.03 | 场馆：GALAXY COMEDY | 票价：￥158起
+  | 猫眼评分 9.8
+URL:https://www.gewara.com/detail/474054
+END:VEVENT
+BEGIN:VEVENT
+UID:5105bada09468580@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:【39.9元秒杀】开心麻花爆笑舞台剧《飞谎腾达》
+LOCATION:开心麻花剧场-上海南翔印象城MEGA店
+DESCRIPTION:话剧 | 时间：2026.12.12 - 12.13 | 场馆：开心麻花剧场-上海南翔印象城MEGA店 | 票价：￥39.9
+ 起 | 猫眼评分 9.0
+URL:https://www.gewara.com/detail/515560
+END:VEVENT
+BEGIN:VEVENT
 UID:c74f3a5779e2381e@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:上海蝴蝶效应国风动漫游戏展
@@ -1775,7 +1545,7 @@ URL:https://www.gewara.com/detail/521114
 END:VEVENT
 BEGIN:VEVENT
 UID:d8120a0fa6b1e8b4@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270110
 SUMMARY:京剧《霸王别姬》
@@ -1785,8 +1555,74 @@ DESCRIPTION:戏曲 | 时间：2026.12.12 - 2027.01.09 | 场馆：豫园·海上�
 URL:https://www.gewara.com/detail/516790
 END:VEVENT
 BEGIN:VEVENT
+UID:0c4e801c763da405@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270125
+SUMMARY:古影沉浸式互动游戏剧场 《1941·新和医院》
+LOCATION:古影沉浸式互动游戏剧场 《1941·新和医院》
+DESCRIPTION:展览 | 时间：2026.12.12 - 2027.01.24 | 场馆：古影沉浸式互动游戏剧场 《1941·新和医院》 |
+  票价：￥696起 | 猫眼评分 9.6
+URL:https://www.gewara.com/detail/382799
+END:VEVENT
+BEGIN:VEVENT
+UID:008ad364719e8161@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:吕雅芬《夜上海》海派金曲演唱会
+LOCATION:上海长滩音乐厅 富锦东路68号
+DESCRIPTION:音乐会 | 时间：2026.12.12 19:0 | 场馆：上海长滩音乐厅 富锦东路68号 | 票价：99.0元起 | 1人
+ 参加 0人感兴趣
+URL:https://www.douban.com/event/38052832/
+END:VEVENT
+BEGIN:VEVENT
+UID:33ad3491ab997eb9@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270102
+SUMMARY:奇妙嘿夜“爱乐之城”“自由探戈”世界影视作品曲目LALALAND钢琴&小提琴&大提琴演奏
+LOCATION:【奇妙嘿夜】-精品烛光音乐会
+DESCRIPTION:音乐会 | 时间：2026.12.12 - 2027.01.01 | 场馆：【奇妙嘿夜】-精品烛光音乐会 | 票价：￥198
+ 起 | 猫眼评分 9.9
+URL:https://www.gewara.com/detail/521569
+END:VEVENT
+BEGIN:VEVENT
+UID:b321429de6228c45@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270102
+SUMMARY:奇妙嘿夜烛光音乐会LALALAND爱乐之城-世界影视作品曲目钢琴&小提琴&大提琴演奏
+LOCATION:【奇妙嘿夜】-精品烛光音乐会
+DESCRIPTION:音乐会 | 时间：2026.12.12 - 2027.01.01 | 场馆：【奇妙嘿夜】-精品烛光音乐会 | 票价：￥198
+ 起 | 猫眼评分 9.8
+URL:https://www.gewara.com/detail/520066
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4c5e43a04fe83d@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270102
+SUMMARY:奇妙嘿夜烛光音乐会“海上钢琴师”&“汉斯季默”曲目钢琴&小提琴&大提琴三重奏百年历史建筑主题
+LOCATION:【奇妙嘿夜】-精品烛光音乐会
+DESCRIPTION:音乐会 | 时间：2026.12.12 - 2027.01.01 | 场馆：【奇妙嘿夜】-精品烛光音乐会 | 票价：￥198
+ 起 | 猫眼评分 9.9
+URL:https://www.gewara.com/detail/521582
+END:VEVENT
+BEGIN:VEVENT
+UID:01a0c8435aea11e4@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:杂技剧《西湖传说·白蛇》第五届长三角城市戏剧季
+LOCATION:黄浦文化中心·大上海剧场
+DESCRIPTION:戏曲 | 时间：2026.12.12 - 12.13 | 场馆：黄浦文化中心·大上海剧场 | 票价：￥99起 | 猫眼评分 
+ 0.0
+URL:https://www.gewara.com/detail/507133
+END:VEVENT
+BEGIN:VEVENT
 UID:205b5961415334dc@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:漆漆脱口秀专场《区区爱而已》｜快乐共暖@上海
@@ -1795,8 +1631,19 @@ DESCRIPTION:脱口秀 | 时间：2026.12.12 | 场馆：宛平剧院 | 票价：�
 URL:https://www.gewara.com/detail/518742
 END:VEVENT
 BEGIN:VEVENT
+UID:80b6e5344f95b492@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270104
+SUMMARY:耿子博导演作品 环境式沉浸舞蹈剧场《夜访德古拉》
+LOCATION:星空间5号·山眠剧场
+DESCRIPTION:舞蹈 | 时间：2026.12.12 - 2027.01.03 | 场馆：星空间5号·山眠剧场 | 票价：￥199起 | 猫
+ 眼评分 9.8
+URL:https://www.gewara.com/detail/503760
+END:VEVENT
+BEGIN:VEVENT
 UID:b62b90878bdc834e@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:肢体剧场《34°》
@@ -1805,8 +1652,19 @@ DESCRIPTION:舞蹈 | 时间：2026.12.12 - 12.13 | 场馆：上海国际舞蹈�
 URL:https://www.gewara.com/detail/521029
 END:VEVENT
 BEGIN:VEVENT
+UID:9529a8329b465f83@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261212T193000
+DTEND;TZID=Asia/Shanghai:20261212T213000
+SUMMARY:舞夜巴黎——苏萌与费利西安·布吕吉他与手风琴音乐会
+LOCATION:凯迪拉克-上海音乐厅 延安东路523号(近西藏南路)
+DESCRIPTION:音乐会 | 时间：2026.12.12 19:30 | 场馆：凯迪拉克-上海音乐厅 延安东路523号(近西藏南路) | 票价
+ ：80.0元起 | 2人参加 0人感兴趣
+URL:https://www.douban.com/event/38068441/
+END:VEVENT
+BEGIN:VEVENT
 UID:bdb2290876474e4c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:越剧《盘妻索妻》
@@ -1815,8 +1673,19 @@ DESCRIPTION:戏曲 | 时间：2026.12.12 | 场馆：天蟾逸夫舞台 | 票价�
 URL:https://www.gewara.com/detail/521629
 END:VEVENT
 BEGIN:VEVENT
+UID:1045e609e3b160f3@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261213T191500
+DTEND;TZID=Asia/Shanghai:20261213T211500
+SUMMARY:“如歌钢琴独奏系列” 真理的告白——陈必先钢琴独奏音乐会
+LOCATION:上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路)
+DESCRIPTION:音乐会 | 时间：2026.12.13 19:15 | 场馆：上海交响乐团音乐厅 湖南路街道复兴中路1380号(近宝庆路) 
+ | 票价：100.0元起 | 3人参加 0人感兴趣
+URL:https://www.douban.com/event/38003333/
+END:VEVENT
+BEGIN:VEVENT
 UID:0d61056b01f606ac@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:《哈利的奇幻世界》经典魔幻电影金曲音乐会
@@ -1826,7 +1695,7 @@ URL:https://www.gewara.com/detail/516138
 END:VEVENT
 BEGIN:VEVENT
 UID:f066fc03063c1a4e@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:《魔法的世界》经典幻想电影音乐会
@@ -1835,8 +1704,19 @@ DESCRIPTION:音乐会 | 时间：2026.12.13 | 场馆：保利上海城市剧院 
 URL:https://www.gewara.com/detail/515245
 END:VEVENT
 BEGIN:VEVENT
+UID:402509a69b2985e4@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261220
+SUMMARY:「时代的旋律」超燃回忆杀丨带爸妈听老歌丨80年代沉浸式音乐现场丨怀旧金曲丨致敬经典奔赴旧日芳华《时光唱片》
+LOCATION:喜剧玩家 淮海中路300号B3层喜剧玩家
+DESCRIPTION:音乐会 | 时间：2026.12.13 - 12.19 13:0 | 场馆：喜剧玩家 淮海中路300号B3层喜剧玩家 | 票
+ 价：30.00元起 | 0人参加 2人感兴趣
+URL:https://www.douban.com/event/37975091/
+END:VEVENT
+BEGIN:VEVENT
 UID:701273a944f91992@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270103
 SUMMARY:『爆笑互动』【静安大悦城】上海话脱口秀 · 周然专场【银河喜剧】
@@ -1847,7 +1727,7 @@ URL:https://www.gewara.com/detail/318780
 END:VEVENT
 BEGIN:VEVENT
 UID:62f56e37e804cf20@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:古典乐巨匠之夜：贝多芬传世经典音乐会《命运交响曲》
@@ -1857,7 +1737,7 @@ URL:https://www.gewara.com/detail/510943
 END:VEVENT
 BEGIN:VEVENT
 UID:19b61800bbfc5b7c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270125
 SUMMARY:昆曲《牡丹亭·游园惊梦》
@@ -1867,8 +1747,39 @@ DESCRIPTION:戏曲 | 时间：2026.12.13 - 2027.01.24 | 场馆：豫园·海上�
 URL:https://www.gewara.com/detail/516804
 END:VEVENT
 BEGIN:VEVENT
+UID:48b30f86cabec9b6@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;TZID=Asia/Shanghai:20261214T193000
+DTEND;TZID=Asia/Shanghai:20261214T213000
+SUMMARY:LAYLiVE躺平音乐会-世界上每一个伟大的发明都源自一次思考或一场梦境
+LOCATION:林肯爵士乐上海中心 Jazz at Lincoln Center Shanghai 南京东路139号4楼401一402
+DESCRIPTION:音乐会 | 时间：2026.12.14 19:30 | 场馆：林肯爵士乐上海中心 Jazz at Lincoln Cente
+ r Shanghai 南京东路139号4楼401一402 | 票价：120.0元起 | 1人参加 0人感兴趣
+URL:https://www.douban.com/event/37758441/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c2d8a2bb26c7cca@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261221
+SUMMARY:英文原版话剧《肖申克的救赎》
+LOCATION:美琪大戏院
+DESCRIPTION:话剧 | 时间：2026.12.15 - 12.20 | 场馆：美琪大戏院 | 票价：￥280起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/511881
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee257f8c78b7ed7@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:越剧《三看御妹》
+LOCATION:宛平剧院
+DESCRIPTION:戏曲 | 时间：2026.12.15 | 场馆：宛平剧院 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/514717
+END:VEVENT
+BEGIN:VEVENT
 UID:20f18b563c7e6ed3@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270104
 SUMMARY:音乐剧《梦断花都》（电影《红磨坊》改编）Moulin Rouge！The Musical
@@ -1879,7 +1790,7 @@ URL:https://www.gewara.com/detail/477429
 END:VEVENT
 BEGIN:VEVENT
 UID:562211b9cb2bef05@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261221
 SUMMARY:12/17-12/20 凡几10周年"Big Little Celebration"生诞市集
@@ -1890,18 +1801,18 @@ URL:https://www.gewara.com/detail/519751
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6ecb545b4a09a5@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270104
 SUMMARY:【悬疑巅峰之作】音乐剧《嫌疑人X的献身》-【跨年演出季-缪时客出品】
 LOCATION:黄浦文化中心·大上海剧场
 DESCRIPTION:音乐剧 | 时间：2026.12.18 - 2027.01.03 | 场馆：黄浦文化中心·大上海剧场 | 票价：￥180起 
- | 猫眼评分 8.0
+ | 猫眼评分 8.2
 URL:https://www.gewara.com/detail/513480
 END:VEVENT
 BEGIN:VEVENT
 UID:4d36b3e931a08512@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:史依弘领衔 京剧《霸王别姬》
@@ -1911,7 +1822,7 @@ URL:https://www.gewara.com/detail/507409
 END:VEVENT
 BEGIN:VEVENT
 UID:5ab9142e36bcb900@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270104
 SUMMARY:国际冰演 Shine On Ice 2026-Dream
@@ -1922,7 +1833,7 @@ URL:https://www.gewara.com/detail/521058
 END:VEVENT
 BEGIN:VEVENT
 UID:63a995564ad03165@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20280515
 SUMMARY:想象现实——蓬皮杜中心典藏展（五）
@@ -1932,8 +1843,18 @@ DESCRIPTION:展览 | 时间：2026.12.18 - 2028.05.14 | 场馆：上海西岸美
 URL:https://www.gewara.com/detail/519854
 END:VEVENT
 BEGIN:VEVENT
+UID:1e6fd8da1dc31c49@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261226
+SUMMARY:沉浸式越剧《牡丹亭》｜海上梨园驻场版
+LOCATION:豫园·海上梨园
+DESCRIPTION:戏曲 | 时间：2026.12.18 - 12.25 | 场馆：豫园·海上梨园 | 票价：￥199起 | 猫眼评分 9.6
+URL:https://www.gewara.com/detail/520713
+END:VEVENT
+BEGIN:VEVENT
 UID:77278b3d63f0f105@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261220
 SUMMARY:滑稽舞台剧《72国房客》
@@ -1943,7 +1864,7 @@ URL:https://www.gewara.com/detail/511873
 END:VEVENT
 BEGIN:VEVENT
 UID:ff69a61eaf6609e0@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 SUMMARY:舞剧《咏春》
@@ -1952,18 +1873,29 @@ DESCRIPTION:舞蹈 | 时间：2026.12.18 - 12.20 | 场馆：上海大歌剧院 |
 URL:https://www.gewara.com/detail/511245
 END:VEVENT
 BEGIN:VEVENT
-UID:7ef4d972067086f5@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:那些年我们一起听过的歌-时光音乐会
-LOCATION:保利上海城市剧院
-DESCRIPTION:音乐会 | 时间：2026.12.18 | 场馆：保利上海城市剧院 | 票价：￥50起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/516977
+UID:a35690b69048e688@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:2026中西经典交响音乐会——《梁祝》
+LOCATION:上海东方艺术中心·音乐厅
+DESCRIPTION:音乐会 | 时间：2026.12.19 | 场馆：上海东方艺术中心·音乐厅 | 票价：￥79起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/518134
+END:VEVENT
+BEGIN:VEVENT
+UID:87fd98ea9f36feed@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270202
+SUMMARY:《一人之下》XR沉浸互动主题展·上海站
+LOCATION:一人之下·XR沉浸互动主题展·上海站
+DESCRIPTION:展览 | 时间：2026.12.19 - 2027.02.01 | 场馆：一人之下·XR沉浸互动主题展·上海站 | 票价：￥
+ 138起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/520185
 END:VEVENT
 BEGIN:VEVENT
 UID:e20e22003db79527@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270101
 SUMMARY:『爆笑互动』【静安大悦城】野师傅丨小马哥丨上海话纯享版丨野师傅拉缸秀丨【银河喜剧】
@@ -1974,7 +1906,7 @@ URL:https://www.gewara.com/detail/447358
 END:VEVENT
 BEGIN:VEVENT
 UID:456148b568c86c9d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:耿子博导演作品 舞蹈剧场《北斗》
@@ -1984,7 +1916,7 @@ URL:https://www.gewara.com/detail/519331
 END:VEVENT
 BEGIN:VEVENT
 UID:4fa39036ede76505@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20270104
 SUMMARY:【7.5折早鸟票】维也纳皇家交响乐团2027新年音乐会--上海站
@@ -1995,7 +1927,7 @@ URL:https://www.gewara.com/detail/490529
 END:VEVENT
 BEGIN:VEVENT
 UID:2f148bece25f14fb@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026年中国小剧场戏曲展演——越剧《御史来也》
@@ -2005,7 +1937,7 @@ URL:https://www.gewara.com/detail/520415
 END:VEVENT
 BEGIN:VEVENT
 UID:6bc86b19bd780dd6@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
 SUMMARY:中篇评弹《沪上烟火》（上）
@@ -2015,7 +1947,7 @@ URL:https://www.gewara.com/detail/522644
 END:VEVENT
 BEGIN:VEVENT
 UID:a007db498142f8e5@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261228
 SUMMARY:俄罗斯芭蕾国家剧院《胡桃夹子》
@@ -2025,7 +1957,7 @@ URL:https://www.gewara.com/detail/509593
 END:VEVENT
 BEGIN:VEVENT
 UID:91deacf41020fec4@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
 SUMMARY:俄罗斯鞑靼国家模范剧院芭蕾舞剧《胡桃夹子》交响乐团现场伴奏版
@@ -2034,19 +1966,8 @@ DESCRIPTION:舞蹈 | 时间：2026.12.24 - 12.25 | 场馆：上海东方艺术�
 URL:https://www.gewara.com/detail/498758
 END:VEVENT
 BEGIN:VEVENT
-UID:da90def3a28fdfb4@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20270104
-SUMMARY:开心麻花沉浸式互动悬疑喜剧《庄园疯人夜》
-LOCATION:开心麻花大三角剧场
-DESCRIPTION:话剧 | 时间：2026.12.24 - 2027.01.03 | 场馆：开心麻花大三角剧场 | 票价：￥108起 | 猫眼
- 评分 0.0
-URL:https://www.gewara.com/detail/521769
-END:VEVENT
-BEGIN:VEVENT
 UID:4e9f336a7b3c78a4@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
 SUMMARY:梁海源脱口秀专场《天才的三个夜晚》｜笑果出品@上海
@@ -2055,8 +1976,19 @@ DESCRIPTION:脱口秀 | 时间：2026.12.24 - 12.25 | 场馆：美琪大戏院 |
 URL:https://www.gewara.com/detail/515340
 END:VEVENT
 BEGIN:VEVENT
+UID:278c1aa22f05de9e@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270104
+SUMMARY:耿子博导演作品 环境式沉浸舞蹈剧场《九尾古董店》
+LOCATION:环境式沉浸舞蹈剧场《九尾古董店》
+DESCRIPTION:舞蹈 | 时间：2026.12.24 - 2027.01.03 | 场馆：环境式沉浸舞蹈剧场《九尾古董店》 | 票价：￥20
+ 0起 | 猫眼评分 9.5
+URL:https://www.gewara.com/detail/381114
+END:VEVENT
+BEGIN:VEVENT
 UID:9941f837b5edf10b@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261228
 SUMMARY:芭蕾舞剧《胡桃夹子》
@@ -2066,7 +1998,7 @@ URL:https://www.gewara.com/detail/519062
 END:VEVENT
 BEGIN:VEVENT
 UID:0378f2a0e338b51c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:2026年中国小剧场戏曲展演——歌仔戏《青蛙记》
@@ -2076,7 +2008,7 @@ URL:https://www.gewara.com/detail/520429
 END:VEVENT
 BEGIN:VEVENT
 UID:fe5c2028f51e657c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:交响音画《红楼梦·回响》
@@ -2086,7 +2018,7 @@ URL:https://www.gewara.com/detail/517802
 END:VEVENT
 BEGIN:VEVENT
 UID:a499aa6cf4c5326d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:俄罗斯帝国芭蕾舞团芭蕾舞剧《天鹅湖》
@@ -2095,8 +2027,19 @@ DESCRIPTION:舞蹈 | 时间：2026.12.25 | 场馆：保利上海城市剧院 | �
 URL:https://www.gewara.com/detail/499568
 END:VEVENT
 BEGIN:VEVENT
+UID:0c10714381ff7f16@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270103
+SUMMARY:油百万沪语脱口秀专场《抓紧辰光》•SpicyComedy
+LOCATION:SpicyComedy-新天地时尚一期店
+DESCRIPTION:脱口秀 | 时间：2026.12.25 - 2027.01.02 | 场馆：SpicyComedy-新天地时尚一期店 | 票
+ 价：￥188 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/522736
+END:VEVENT
+BEGIN:VEVENT
 UID:c880470e3e26de3e@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 SUMMARY:独脚戏《石库门的笑声》
@@ -2106,7 +2049,7 @@ URL:https://www.gewara.com/detail/516504
 END:VEVENT
 BEGIN:VEVENT
 UID:aa012ae1b478b38c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 SUMMARY:维也纳皇家爱乐乐团新年音乐会
@@ -2117,7 +2060,7 @@ URL:https://www.gewara.com/detail/486961
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd5f786f82a337b@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:2026年中国小剧场戏曲展演——沪剧《封锁》
@@ -2126,18 +2069,8 @@ DESCRIPTION:戏曲 | 时间：2026.12.26 | 场馆：宛平剧院 | 票价：￥1
 URL:https://www.gewara.com/detail/521641
 END:VEVENT
 BEGIN:VEVENT
-UID:87dfb52addd7b85a@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:《爱乐之城》浪漫烛光音乐会
-LOCATION:久事·上海商城剧院
-DESCRIPTION:音乐会 | 时间：2026.12.26 | 场馆：久事·上海商城剧院 | 票价：￥90起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/518874
-END:VEVENT
-BEGIN:VEVENT
 UID:5d16e66e578466b4@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:上海越剧院 越剧《红楼梦》
@@ -2147,7 +2080,7 @@ URL:https://www.gewara.com/detail/519896
 END:VEVENT
 BEGIN:VEVENT
 UID:276fa00473ff2766@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:京剧全本《武松》
@@ -2157,7 +2090,7 @@ URL:https://www.gewara.com/detail/522846
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed307cbeb42b8ab@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:俄罗斯帝国芭蕾舞团芭蕾舞剧《吉赛尔》
@@ -2167,7 +2100,7 @@ URL:https://www.gewara.com/detail/499608
 END:VEVENT
 BEGIN:VEVENT
 UID:0fdf10a2ae27658d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:俄罗斯帝国芭蕾舞团芭蕾舞剧《胡桃夹子》
@@ -2177,7 +2110,7 @@ URL:https://www.gewara.com/detail/499588
 END:VEVENT
 BEGIN:VEVENT
 UID:08be17822da90ad9@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:俄罗斯芭蕾国家剧院《天鹅湖》
@@ -2187,7 +2120,7 @@ URL:https://www.gewara.com/detail/509592
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ac6c8e046dc28b@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:俄罗斯鞑靼国家模范剧院芭蕾舞剧《天鹅湖》交响乐团现场伴奏版
@@ -2197,7 +2130,7 @@ URL:https://www.gewara.com/detail/498757
 END:VEVENT
 BEGIN:VEVENT
 UID:a401f7c6399dd452@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:2026年中国小剧场戏曲展演——京剧《惜·姣》
@@ -2206,28 +2139,28 @@ DESCRIPTION:戏曲 | 时间：2026.12.27 | 场馆：宛平剧院 | 票价：￥1
 URL:https://www.gewara.com/detail/522019
 END:VEVENT
 BEGIN:VEVENT
-UID:07dd09e476be3def@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:e5eeb6250c941e1b@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:2027上海儿童新年音乐会（交响演唱版）
-LOCATION:上海东方艺术中心
-DESCRIPTION:音乐会 | 时间：2026.12.27 | 场馆：上海东方艺术中心 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/509130
+SUMMARY:《加勒比海盗》超燃史诗影视经典音乐会——Orpheus欧洲俄耳甫斯乐团
+LOCATION:美琪大戏院
+DESCRIPTION:音乐会 | 时间：2026.12.27 | 场馆：美琪大戏院 | 票价：￥50起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/522564
 END:VEVENT
 BEGIN:VEVENT
-UID:a6385c4e0855f24e@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:8d826a08da5caba4@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:乐启新程·2027世界名曲新年音乐会-上海站
-LOCATION:兰心大戏院
-DESCRIPTION:音乐会 | 时间：2026.12.27 | 场馆：兰心大戏院 | 票价：￥72起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/519246
+SUMMARY:《爱乐之城》浪漫旋律传奇金曲音乐会
+LOCATION:外高桥文化艺术中心
+DESCRIPTION:音乐会 | 时间：2026.12.27 | 场馆：外高桥文化艺术中心 | 票价：￥48起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/521608
 END:VEVENT
 BEGIN:VEVENT
 UID:6b3e61f2b7b599f8@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:俄罗斯鞑靼国家模范剧院芭蕾舞剧《舞姬》交响乐团现场伴奏版
@@ -2237,7 +2170,7 @@ URL:https://www.gewara.com/detail/499571
 END:VEVENT
 BEGIN:VEVENT
 UID:cfd908302f215adb@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:2026年中国小剧场戏曲展演——秦腔《龙兴寺》
@@ -2247,7 +2180,7 @@ URL:https://www.gewara.com/detail/520428
 END:VEVENT
 BEGIN:VEVENT
 UID:a7ca38c7fbc43f13@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:2026年中国小剧场戏曲展演——越剧《清·照》
@@ -2256,18 +2189,8 @@ DESCRIPTION:戏曲 | 时间：2026.12.29 | 场馆：宛平剧院 | 票价：￥1
 URL:https://www.gewara.com/detail/520427
 END:VEVENT
 BEGIN:VEVENT
-UID:fb3f0cd6fcc16ae6@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:《笑傲江湖》2027新年金庸武侠国风交响音乐会
-LOCATION:上海东方艺术中心
-DESCRIPTION:音乐会 | 时间：2026.12.29 | 场馆：上海东方艺术中心 | 票价：￥126起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/515446
-END:VEVENT
-BEGIN:VEVENT
 UID:c0d47f9b32551cbe@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270112
 SUMMARY:环境式音乐剧《民国奇探：弄影》
@@ -2278,7 +2201,7 @@ URL:https://www.gewara.com/detail/521031
 END:VEVENT
 BEGIN:VEVENT
 UID:2cdbe26f2b8c0e2d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:越剧《甄嬛》（上本）
@@ -2288,7 +2211,7 @@ URL:https://www.gewara.com/detail/521496
 END:VEVENT
 BEGIN:VEVENT
 UID:8d81fa710afd18e6@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:2027上海新年交响音乐会
@@ -2298,7 +2221,7 @@ URL:https://www.gewara.com/detail/516429
 END:VEVENT
 BEGIN:VEVENT
 UID:bef9e9b60f09257a@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:「仅朋友可见：脱友盲盒秀」 脱口秀|笑果出品@上海
@@ -2309,7 +2232,7 @@ URL:https://www.gewara.com/detail/504569
 END:VEVENT
 BEGIN:VEVENT
 UID:fcfb92d8dd529130@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:上海大歌剧院2027新年音乐会
@@ -2318,19 +2241,18 @@ DESCRIPTION:音乐会 | 时间：2026.12.31 | 场馆：上海大歌剧院 | 票�
 URL:https://www.gewara.com/detail/522793
 END:VEVENT
 BEGIN:VEVENT
-UID:6d755b69df656790@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:27cb52846c95f0aa@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270104
-SUMMARY:意大利安东尼亚诺小合唱团2027新年音乐会
-LOCATION:上音歌剧院
-DESCRIPTION:音乐会 | 时间：2026.12.31 - 2027.01.03 | 场馆：上音歌剧院 | 票价：￥180起 | 猫眼评分 
- 0.0
-URL:https://www.gewara.com/detail/517411
+DTEND;VALUE=DATE:20270101
+SUMMARY:滴水湖 2027 新年音乐会
+LOCATION:临港演艺中心
+DESCRIPTION:音乐会 | 时间：2026.12.31 | 场馆：临港演艺中心 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/520162
 END:VEVENT
 BEGIN:VEVENT
 UID:f74416c73d2129ed@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:维也纳施特劳斯乐团2027新年音乐会
@@ -2340,7 +2262,7 @@ URL:https://www.gewara.com/detail/486771
 END:VEVENT
 BEGIN:VEVENT
 UID:5901702a84b24e77@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:维也纳春之声交响乐团新年音乐会-上海站
@@ -2351,7 +2273,7 @@ URL:https://www.gewara.com/detail/490899
 END:VEVENT
 BEGIN:VEVENT
 UID:71b465a8fcad350c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270104
 SUMMARY:西班牙国宝级舞团 马德里弗拉门戈舞团《卡门》
@@ -2362,7 +2284,7 @@ URL:https://www.gewara.com/detail/497426
 END:VEVENT
 BEGIN:VEVENT
 UID:f7abcb66522a7530@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:越剧《甄嬛》（下本）
@@ -2372,7 +2294,7 @@ URL:https://www.gewara.com/detail/521497
 END:VEVENT
 BEGIN:VEVENT
 UID:2cd1421f9d94d28d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:闪耀2027——上海音乐厅新年音乐会：维也纳约翰施特劳斯管弦乐团®
@@ -2382,7 +2304,7 @@ URL:https://www.gewara.com/detail/509310
 END:VEVENT
 BEGIN:VEVENT
 UID:71e82f3d409d389c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270103
 SUMMARY:阿根廷国宝级探戈舞团《魅影暗舞2 布宜诺斯艾利斯》 Tango 2 Buenos Aires
@@ -2392,8 +2314,18 @@ DESCRIPTION:舞蹈 | 时间：2026.12.31 - 2027.01.02 | 场馆：上海国际舞
 URL:https://www.gewara.com/detail/511645
 END:VEVENT
 BEGIN:VEVENT
+UID:4c68c3a529ec2be3@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:2027上海新年音乐会丨上海交响乐团音乐季
+LOCATION:上海交响乐团音乐厅
+DESCRIPTION:音乐会 | 时间：2027.01.01 | 场馆：上海交响乐团音乐厅 | 票价：￥180起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/521590
+END:VEVENT
+BEGIN:VEVENT
 UID:739c93bf6b4dbd77@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:《爱·永恒》理查德·克莱德曼钢琴音乐会-上海站
@@ -2402,18 +2334,28 @@ DESCRIPTION:音乐会 | 时间：2027.01.01 | 场馆：国家会展中心（上�
 URL:https://www.gewara.com/detail/497189
 END:VEVENT
 BEGIN:VEVENT
-UID:60650cb33d744b5f@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:14fb3962cd7c6d10@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:快乐共暖脱口秀朋友季｜贾耗、哈哈曹、林琛等｜快乐共暖@上海
-LOCATION:大零号湾文化艺术中心
-DESCRIPTION:脱口秀 | 时间：2027.01.01 | 场馆：大零号湾文化艺术中心 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/520441
+DTEND;VALUE=DATE:20270103
+SUMMARY:李世博导演、杭州演艺集团 舞剧《花妖》
+LOCATION:上海保利大剧院
+DESCRIPTION:舞蹈 | 时间：2027.01.01 - 01.02 | 场馆：上海保利大剧院 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/523918
+END:VEVENT
+BEGIN:VEVENT
+UID:cb2429c4c934a820@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:老舍经典话剧《茶馆》专属版
+LOCATION:保利上海城市剧院
+DESCRIPTION:话剧 | 时间：2027.01.01 - 01.03 | 场馆：保利上海城市剧院 | 票价：￥48起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/521272
 END:VEVENT
 BEGIN:VEVENT
 UID:36bcb9b4ae5e893f@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:谭盾《太空贝多芬》2027新年音乐会
@@ -2423,7 +2365,7 @@ URL:https://www.gewara.com/detail/520583
 END:VEVENT
 BEGIN:VEVENT
 UID:bc6bafdb6bc36d6e@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:越剧《梁山伯与祝英台》
@@ -2433,7 +2375,7 @@ URL:https://www.gewara.com/detail/519859
 END:VEVENT
 BEGIN:VEVENT
 UID:cb6c39c87e759b8a@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:原创芭蕾舞剧《白毛女》
@@ -2443,7 +2385,7 @@ URL:https://www.gewara.com/detail/519617
 END:VEVENT
 BEGIN:VEVENT
 UID:3036ad60a319f80f@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:1月3日·毛豆脱口秀专场《就差一点》|乐式Lemode@上海
@@ -2452,48 +2394,18 @@ DESCRIPTION:脱口秀 | 时间：2027.01.03 | 场馆：九棵树（上海）未�
 URL:https://www.gewara.com/detail/520843
 END:VEVENT
 BEGIN:VEVENT
-UID:63b67421c7e208c9@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270201
-SUMMARY:话剧《莎士比亚的罗朱》
-LOCATION:茉莉花剧场
-DESCRIPTION:话剧 | 时间：2027.01.08 - 01.31 | 场馆：茉莉花剧场 | 票价：￥280起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/516375
-END:VEVENT
-BEGIN:VEVENT
-UID:f09c5e5e495d683d@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:52705197ffec34a3@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270116
-SUMMARY:《爱乐之城》—经典电影金曲交响音乐会
-LOCATION:上海东方艺术中心
-DESCRIPTION:音乐会 | 时间：2027.01.09 - 01.15 | 场馆：上海东方艺术中心 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/518972
-END:VEVENT
-BEGIN:VEVENT
-UID:2a033948467061f7@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270111
-SUMMARY:舞剧《李清照》
-LOCATION:上海保利云间剧院
-DESCRIPTION:舞蹈 | 时间：2027.01.09 - 01.10 | 场馆：上海保利云间剧院 | 票价：￥80起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/516696
-END:VEVENT
-BEGIN:VEVENT
-UID:20ddbd75690f970e@play-in-shanghai
-DTSTAMP:20261204T001406Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:《后来•遇见》籁之音歌行合唱团流行经典歌曲合唱音乐会
-LOCATION:上海东方艺术中心
-DESCRIPTION:音乐会 | 时间：2027.01.10 | 场馆：上海东方艺术中心 | 票价：￥100起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/516329
+DTEND;VALUE=DATE:20270110
+SUMMARY:韩再芬领衔主演黄梅戏《女驸马》
+LOCATION:美琪大戏院
+DESCRIPTION:戏曲 | 时间：2027.01.09 | 场馆：美琪大戏院 | 票价：￥280起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/514509
 END:VEVENT
 BEGIN:VEVENT
 UID:084a07d831c9c0b2@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270114
 SUMMARY:“桃李熠熠”第十四届“桃李杯”原创作品全国巡演·上海站
@@ -2503,7 +2415,7 @@ URL:https://www.gewara.com/detail/521028
 END:VEVENT
 BEGIN:VEVENT
 UID:b430d14ea071dee6@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270125
 SUMMARY:舞台剧《繁花》三部曲
@@ -2513,7 +2425,7 @@ URL:https://www.gewara.com/detail/521640
 END:VEVENT
 BEGIN:VEVENT
 UID:2356f56ccc3369ef@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:《足尖上的200年》——芭蕾明星精品荟萃
@@ -2522,8 +2434,29 @@ DESCRIPTION:舞蹈 | 时间：2027.01.15 - 01.17 | 场馆：上海东方艺术�
 URL:https://www.gewara.com/detail/522218
 END:VEVENT
 BEGIN:VEVENT
+UID:a9b6a318a5496488@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:鼓神降临-当代爵士鼓宗师·格莱美奖得主· Steve Gadd内地首演
+LOCATION:久事·上海商城剧院
+DESCRIPTION:音乐会 | 时间：2027.01.15 - 01.16 | 场馆：久事·上海商城剧院 | 票价：￥280起 | 猫眼评分 0
+ .0
+URL:https://www.gewara.com/detail/518017
+END:VEVENT
+BEGIN:VEVENT
+UID:9b0994a1b7279847@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:【肆笑精选秀】何广智领衔 | 故人 | 江波 | 李卉 | 丁木 | 王捧场 | 行航 | 小橘@北外滩来福士店
+LOCATION:肆笑喜剧脱口秀-北外滩来福士店
+DESCRIPTION:脱口秀 | 时间：2027.01.16 | 场馆：肆笑喜剧脱口秀-北外滩来福士店 | 票价：￥199起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/434157
+END:VEVENT
+BEGIN:VEVENT
 UID:9c8b3981f0ae210b@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270125
 SUMMARY:双女主宿命悬疑音乐剧《一万零一夜》
@@ -2532,8 +2465,18 @@ DESCRIPTION:音乐剧 | 时间：2027.01.16 - 01.24 | 场馆：黄浦剧场·中
 URL:https://www.gewara.com/detail/521108
 END:VEVENT
 BEGIN:VEVENT
+UID:30951eb20966bce7@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:杂技剧《战上海》
+LOCATION:大零号湾文化艺术中心
+DESCRIPTION:戏曲 | 时间：2027.01.16 | 场馆：大零号湾文化艺术中心 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/522771
+END:VEVENT
+BEGIN:VEVENT
 UID:e2e4258697fc5e4e@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:舞剧《永不消逝的电波》
@@ -2542,18 +2485,28 @@ DESCRIPTION:舞蹈 | 时间：2027.01.16 | 场馆：上海大歌剧院 | 票价�
 URL:https://www.gewara.com/detail/520445
 END:VEVENT
 BEGIN:VEVENT
-UID:76141be6168dae67@play-in-shanghai
-DTSTAMP:20261204T001406Z
+UID:baf14e76bb8ed367@play-in-shanghai
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:鼓神降临-当代爵士鼓宗师·格莱美奖得主· Steve Gadd内地首演
-LOCATION:久事·上海商城剧院
-DESCRIPTION:音乐会 | 时间：2027.01.16 | 场馆：久事·上海商城剧院 | 票价：￥280起 | 猫眼评分 0.0
-URL:https://www.gewara.com/detail/518017
+SUMMARY:邱瑞脱口秀专场《泡沫之下》| 快乐共暖@上海
+LOCATION:美琪大戏院
+DESCRIPTION:脱口秀 | 时间：2027.01.16 | 场馆：美琪大戏院 | 票价：￥150起 | 猫眼评分 9.2
+URL:https://www.gewara.com/detail/498781
+END:VEVENT
+BEGIN:VEVENT
+UID:767a7b413e2119cd@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:维也纳皇家交响乐团2027新年音乐会
+LOCATION:北外滩友邦大剧院
+DESCRIPTION:音乐会 | 时间：2027.01.20 | 场馆：北外滩友邦大剧院 | 票价：￥78起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/505134
 END:VEVENT
 BEGIN:VEVENT
 UID:1ad896f940448093@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270201
 SUMMARY:法语原版音乐剧《巴黎圣母院》
@@ -2563,7 +2516,7 @@ URL:https://www.gewara.com/detail/508810
 END:VEVENT
 BEGIN:VEVENT
 UID:a05a2f015e50af9a@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:现代京剧《龙潭英杰》
@@ -2573,7 +2526,7 @@ URL:https://www.gewara.com/detail/522847
 END:VEVENT
 BEGIN:VEVENT
 UID:50f03b9f228a21e4@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:杨丽萍作品2026版《平潭映象》——两岸共创超民俗海洋题材舞台剧
@@ -2583,7 +2536,7 @@ URL:https://www.gewara.com/detail/520408
 END:VEVENT
 BEGIN:VEVENT
 UID:5783c0237e65f15f@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:1月30-31日·黑灯单口喜剧专场《先上车》|乐式Lemode@上海
@@ -2593,7 +2546,7 @@ URL:https://www.gewara.com/detail/520844
 END:VEVENT
 BEGIN:VEVENT
 UID:b41fd7c72a0ba07c@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:2027马克西姆“边界II”古典跨界钢琴演奏会-上海站
@@ -2603,7 +2556,7 @@ URL:https://www.gewara.com/detail/515771
 END:VEVENT
 BEGIN:VEVENT
 UID:9d22981c393c162a@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:江西文演·陆川导演作品 舞剧《天工开物》
@@ -2612,8 +2565,18 @@ DESCRIPTION:舞蹈 | 时间：2027.01.30 - 01.31 | 场馆：上海西岸大剧�
 URL:https://www.gewara.com/detail/516150
 END:VEVENT
 BEGIN:VEVENT
+UID:4dd8f642481fef4f@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:沪剧《红灯记》
+LOCATION:上海保利云间剧院
+DESCRIPTION:戏曲 | 时间：2027.01.30 | 场馆：上海保利云间剧院 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/514745
+END:VEVENT
+BEGIN:VEVENT
 UID:b22531d077ded026@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270210
 SUMMARY:上海笑天地—《 海派滑稽名家大咖会 · 九棵树新春专场》（免费接驳车）
@@ -2624,12 +2587,32 @@ URL:https://www.gewara.com/detail/518491
 END:VEVENT
 BEGIN:VEVENT
 UID:3c7545b0562d7092@play-in-shanghai
-DTSTAMP:20261204T001406Z
+DTSTAMP:20261207T065451Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:西班牙格拉纳达弗拉明戈舞团舞剧《歌剧魅影》
 LOCATION:上海大剧院
 DESCRIPTION:舞蹈 | 时间：2027.02.10 | 场馆：上海大剧院 | 票价：￥80起 | 猫眼评分 0.0
 URL:https://www.gewara.com/detail/516213
+END:VEVENT
+BEGIN:VEVENT
+UID:ce47afdbcdf9d93d@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:新概念婺剧《孙悟空三打白骨精》
+LOCATION:北外滩友邦大剧院
+DESCRIPTION:戏曲 | 时间：2027.02.12 | 场馆：北外滩友邦大剧院 | 票价：￥80起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/519732
+END:VEVENT
+BEGIN:VEVENT
+UID:d79213b521599582@play-in-shanghai
+DTSTAMP:20261207T065451Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:舞蹈剧场《生命之旅》
+LOCATION:海心剧院
+DESCRIPTION:舞蹈 | 时间：2027.02.19 - 02.20 | 场馆：海心剧院 | 票价：￥180起 | 猫眼评分 0.0
+URL:https://www.gewara.com/detail/520567
 END:VEVENT
 END:VCALENDAR
